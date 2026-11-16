@@ -53,6 +53,15 @@ It should be excluded from the model features in the data modelling phase.
 import os                          # works with folders and file paths
 import numpy as np                 # numbers and maths (e.g. log, infinity)
 import pandas as pd                # tables (DataFrames) - our main tool for the data
+import matplotlib                  # chart engine (settings only)
+
+# CHART WINDOWS: False = charts are only saved as PNG files in the "figures" folder, so no
+# windows pop up (best when running the whole script). Set to True if you want every chart
+# to open on screen as well (e.g. when running cell by cell in Spyder / VS Code Interactive).
+SHOW_PLOTS = False
+if not SHOW_PLOTS:
+    matplotlib.use("Agg")          # "no window" backend - must be set before importing pyplot
+
 import matplotlib.pyplot as plt    # drawing charts
 import seaborn as sns              # nicer-looking charts built on matplotlib
 
@@ -62,11 +71,11 @@ try:
 except ImportError:
     display = print
 
-# Folder where the project and the CSV file are saved = the folder this script is in
-# (works on any computer). If __file__ does not exist (some IDE "run cell" modes),
-# fall back to the current working directory.
+# Folder where the project and the CSV file are saved = the project root, i.e. the
+# parent of the "src" folder this script is in (works on any computer). If __file__
+# does not exist (some IDE "run cell" modes), fall back to the current working directory.
 try:
-    FOLDER = os.path.dirname(os.path.abspath(__file__))
+    FOLDER = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 except NameError:
     FOLDER = os.getcwd()
 
@@ -96,10 +105,15 @@ sns.set_theme(style="whitegrid")
 
 
 def save(name):
-    """Helper: fit the chart neatly, save it as a PNG in the figures folder, then show it."""
+    """Helper: fit the chart neatly, save it as a PNG in the figures folder, then show it
+    only if SHOW_PLOTS is True (otherwise close it so memory is freed and no window opens)."""
     plt.tight_layout()
     plt.savefig(os.path.join(FIG_DIR, name + ".png"), bbox_inches="tight")
-    plt.show()
+    print(f"Saved chart: figures/{name}.png")
+    if SHOW_PLOTS:
+        plt.show()
+    else:
+        plt.close()
 
 
 # %% 1. Load the data
