@@ -28,7 +28,7 @@ We explored 41,352 bicycle thefts reported to the Toronto Police Service between
 
 The most important finding is that very few stolen bikes are ever returned: only 406 bikes (0.98%) were recovered, while 97.4% remained stolen and 1.6% had an unknown outcome. 
 This makes the data heavily imbalanced, which we will need to handle when building our prediction model. 
-Thefts follow clear patterns in time and place. They peak in July and around 6 pm, and they reached about 3,800 a year between 2017 and 2020 before falling to roughly 1,900 in 2025. 
+Thefts follow clear patterns in time and place. They peak in July and around 6 pm, and they reached about 3,800 a year between 2017 and 2020 before falling to roughly 2,100 in 2025.
 Most bikes are stolen outside (29%) or from apartments (25%), and theft is concentrated downtown, with Yonge-Bay Corridor recording the most thefts (2,477). 
 Mountain bikes are the most commonly stolen type, and electric bike thefts rose sharply after 2020. The median stolen bike is worth $700.
 
@@ -41,6 +41,9 @@ There are also hidden missing values: 1,950 bikes listed at $0, 5,558 with an un
 Some values are impossible or confusing, including a negative bike cost and 68 bikes valued above $10,000. 
 BIKE_SPEED mixes two meanings: for normal bikes it records the number of gears, but for 1,228 bikes, mostly e-bikes and scooters, it records the top speed in km/h (most often 32 km/h, Ontario’s legal e-bike limit). 
 Finally, the 41,352 records come from only 37,173 police reports, so some reports include more than one bike.
+PRIMARY_OFFENCE is also a problem: it holds non-theft offences (assault, arson, etc.) and 463 "PROPERTY - FOUND" records
+(403 of them with STATUS = UNKNOWN, 42 RECOVERED), so the offence label is tied to the outcome (target leakage).
+It should be excluded from the model features in the data modelling phase.
 
 """
 
@@ -50,6 +53,15 @@ Finally, the 41,352 records come from only 37,173 police reports, so some report
 import os                          # works with folders and file paths
 import numpy as np                 # numbers and maths (e.g. log, infinity)
 import pandas as pd                # tables (DataFrames) - our main tool for the data
+import matplotlib                  # chart engine (settings only)
+
+# CHART WINDOWS: False = charts are only saved as PNG files in the "figures" folder, so no
+# windows pop up (best when running the whole script). Set to True if you want every chart
+# to open on screen as well (e.g. when running cell by cell in Spyder / VS Code Interactive).
+SHOW_PLOTS = False
+if not SHOW_PLOTS:
+    matplotlib.use("Agg")          # "no window" backend - must be set before importing pyplot
+
 import matplotlib.pyplot as plt    # drawing charts
 import seaborn as sns              # nicer-looking charts built on matplotlib
 
@@ -59,8 +71,13 @@ try:
 except ImportError:
     display = print
 
-# Folder where the project and the CSV file are saved
-FOLDER = r"E:\COMP309\Group Project"
+# Folder where the project and the CSV file are saved = the project root, i.e. the
+# parent of the "src" folder this script is in (works on any computer). If __file__
+# does not exist (some IDE "run cell" modes), fall back to the current working directory.
+try:
+    FOLDER = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+except NameError:
+    FOLDER = os.getcwd()
 
 # Look inside the folder and list every .csv file
 csv_files = [f for f in os.listdir(FOLDER) if f.lower().endswith(".csv")]
@@ -88,10 +105,15 @@ sns.set_theme(style="whitegrid")
 
 
 def save(name):
-    """Helper: fit the chart neatly, save it as a PNG in the figures folder, then show it."""
+    """Helper: fit the chart neatly, save it as a PNG in the figures folder, then show it
+    only if SHOW_PLOTS is True (otherwise close it so memory is freed and no window opens)."""
     plt.tight_layout()
     plt.savefig(os.path.join(FIG_DIR, name + ".png"), bbox_inches="tight")
-    plt.show()
+    print(f"Saved chart: figures/{name}.png")
+    if SHOW_PLOTS:
+        plt.show()
+    else:
+        plt.close()
 
 
 # %% 1. Load the data
@@ -303,8 +325,12 @@ if len(missing):
 print("Hidden missing values:")
 print("  BIKE_COST == 0        :", (df["BIKE_COST"] == 0).sum())          # cost not known
 print("  LAT/LONG == 0         :", (df["LAT_WGS84"] == 0).sum())          # location not known
-print("  BIKE_COLOUR unknown   :", df["BIKE_COLOUR"].astype(str).str.upper().isin(["UNKNOWN", "NSA", "?", "UNK"]).sum())
+# NOTE: BIKE_COLOUR uses short codes (BLK, GRY, ...). It has no "unknown" code - unknown
+# colours are real empty cells (counted in Part A) - but OTH = "other" is a vague value.
+# BIKE_MAKE uses UK / UNKNOWN MAKE for unknown and OT / OTHER / OTHE for "other brand".
+print("  BIKE_COLOUR 'OTH'/'MUL' (other/multi):", df["BIKE_COLOUR"].astype(str).str.upper().isin(["OTH", "MUL"]).sum())
 print("  BIKE_MAKE unknown     :", df["BIKE_MAKE"].astype(str).str.upper().isin(["UNKNOWN", "UNKNOWN MAKE", "?", "UK"]).sum())
+print("  BIKE_MAKE 'other'     :", df["BIKE_MAKE"].astype(str).str.upper().isin(["OT", "OTHER", "OTHE"]).sum())
 
 # Part C - impossible or suspicious values
 print("\nOther data problems:")
@@ -312,6 +338,14 @@ print("  Negative bike cost    :", (df["BIKE_COST"] < 0).sum())
 print("  Bike cost over $10,000:", (df["BIKE_COST"] > 10000).sum())
 print(f"  Rows: {len(df):,} but police reports (EVENT_UNIQUE_ID): {df['EVENT_UNIQUE_ID'].nunique():,}"
       "  -> some reports include more than one bike")
+
+# Part E - PRIMARY_OFFENCE: has non-theft offences and is tied to the outcome (target leakage)
+# "PROPERTY - FOUND" rows are bikes found by police, so this column "knows" the outcome.
+# Plan for Checkpoint 2: do NOT use PRIMARY_OFFENCE as a model feature.
+print("\nPRIMARY_OFFENCE values:")
+display(df["PRIMARY_OFFENCE"].value_counts().head(10).to_frame())
+print("PRIMARY_OFFENCE vs STATUS (offences with most recovered bikes):")
+display(pd.crosstab(df["PRIMARY_OFFENCE"], df["STATUS"]).sort_values("RECOVERED", ascending=False).head(5))
 
 # Part D - BIKE_SPEED means two different things
 # For normal bikes it is the NUMBER OF GEARS (about 1-30).
