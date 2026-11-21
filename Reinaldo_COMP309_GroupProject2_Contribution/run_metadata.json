@@ -1,0 +1,44 @@
+{
+  "completed_at_local": "2026-11-16T17:23:50.482224-05:00",
+  "python_version": "3.12.16",
+  "versions": {
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "dataset": "data/Bicycle_Thefts_Open_Data.csv",
+  "dataset_sha256": "0f3f225bf9407b23063bf4e59a11389e82b3809c3626f999f16a3fe623e7f988",
+  "source_shape": [
+    41411,
+    35
+  ],
+  "excluded_rows": 654,
+  "candidate_count": 13,
+  "seed": 42,
+  "features": [
+    "OCC_YEAR",
+    "OCC_HOUR",
+    "BIKE_COST",
+    "BIKE_SPEED",
+    "OCC_MONTH",
+    "OCC_DOW",
+    "BIKE_TYPE",
+    "BIKE_COLOUR",
+    "LOCATION_TYPE",
+    "PREMISES_TYPE",
+    "NEIGHBOURHOOD_158"
+  ],
+  "recommended": "Random Forest",
+  "quality": {
+    "dataset_name": "Bicycle_Thefts_Open_Data_-8919999175893776292.csv",
+    "negative_cost_count": 1,
+    "invalid_speed_count": 421
+  },
+  "elapsed_seconds": 13.342190400000163,
+  "event_overlap": 0,
+  "resampled_rows": 0,
+  "test_used_for_selection": false,
+  "deployment_ready": false,
+  "serialized_model": null
+}

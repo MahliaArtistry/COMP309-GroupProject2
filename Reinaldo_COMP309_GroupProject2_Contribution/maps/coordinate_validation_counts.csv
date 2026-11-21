@@ -1,0 +1,7 @@
+coordinate_check,STATUS,records
+valid,RECOVERED,402
+valid,STOLEN,40002
+valid,UNKNOWN,638
+zero_coordinate,RECOVERED,5
+zero_coordinate,STOLEN,348
+zero_coordinate,UNKNOWN,16

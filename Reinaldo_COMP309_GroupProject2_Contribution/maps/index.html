@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Reinaldo — COMP309 bicycle theft maps</title>
+    <style>body{margin:0;background:#f1f5f7;color:#193743;font:16px/1.6 Arial}
+    main{max-width:980px;margin:50px auto;padding:0 24px}h1{font-size:36px;line-height:1.2}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
+    article{background:white;padding:25px;border-radius:14px;border:1px solid #d8e2e7}
+    a{color:#007c91}.button{display:inline-block;color:white;background:#007c91;
+    border-radius:7px;padding:10px 16px;text-decoration:none}img{width:100%;border-radius:8px}
+    small{color:#526c76}.kicker{color:#007c91;letter-spacing:2px;font-size:12px}</style></head>
+    <body><main><div class="kicker">COMP309 · GROUP PROJECT #2 · REINALDO</div>
+    <h1>Toronto bicycle theft maps</h1>
+    <p>Explore the geographic distribution of reported bicycle records and their recovery status.</p>
+    <p><b>Basemap: OpenFreeMap Positron.</b> Properly attributed vector maps; no API key.
+    Internet and WebGL required. The blocked OpenStreetMap public tile endpoint is no longer used.</p>
+    <p><b>41,042</b> valid geographic records · <b>369</b> excluded zero-coordinate records · all years in source snapshot</p>
+    <div class="cards"><article><h2>Bicycle theft heatmap</h2>
+    <p>All valid records, including UNKNOWN status. Weighted locations show relative reported density.</p>
+    <a class="button" href="bicycle_theft_heatmap.html">Open interactive heatmap →</a>
+    <p><a href="bicycle_theft_heatmap_presentation.png">Presentation PNG</a></p>
+    <p><a href="package_heatmap_preview.jpg">Packaged map browser preview</a></p>
+    <img src="bicycle_theft_heatmap_presentation.png" alt="Static grid density summary"></article>
+    <article><h2>Recovery status map</h2><p>STOLEN and RECOVERED layers with record-weighted clusters and aggregated cell counts.</p>
+    <a class="button" href="recovery_status_map.html">Open interactive status map →</a>
+    <p><a href="recovery_status_presentation.png">Presentation PNG</a></p>
+    <p><a href="package_status_preview.jpg">Packaged map browser preview</a></p>
+    <img src="recovery_status_presentation.png" alt="Static status grid summaries"></article></div>
+    <h2>Read the maps carefully</h2><p>Police coordinates are approximate and deliberately displaced for privacy.
+    Dense reporting does not automatically mean greater theft risk or recovery probability.
+    RECOVERED points refer to theft occurrence locations, not necessarily recovery locations.</p>
+    <p>These are bicycle-record counts, not unique event counts. No records are sampled.
+    HTML maps require internet for map assets and basemap tiles. PNG summaries work offline.</p>
+    <small>Data: <a href="https://services.arcgis.com/S9th0jAJ7bqgIRjw/ArcGIS/rest/services/Bicycle_Thefts_Open_Data/FeatureServer/0">Toronto Police Service Open Data</a>.
+    Methodology and measured exclusions: <a href="Map_Methodology.md">Map_Methodology.md</a>.</small>
+    </main></body></html>

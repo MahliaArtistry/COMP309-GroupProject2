@@ -1,0 +1,252 @@
+encoded_feature,importance
+numeric__BIKE_COST,0.5708182584654673
+numeric__OCC_YEAR,0.10616151613658871
+categorical__BIKE_TYPE_MT,0.07992435946400575
+categorical__OCC_MONTH_October,0.06014886455819057
+"categorical__LOCATION_TYPE_Streets, Roads, Highways (Bicycle Path, Private Road)",0.04884072014417148
+categorical__BIKE_COLOUR_WHI,0.04084966653271149
+categorical__BIKE_COLOUR_BLK,0.03999219811765519
+categorical__OCC_DOW_Wednesday,0.032640484425804785
+categorical__NEIGHBOURHOOD_158_Yonge-Bay Corridor (170),0.02062393215540482
+categorical__OCC_MONTH_February,0.0
+categorical__OCC_MONTH_April,0.0
+categorical__OCC_MONTH_June,0.0
+categorical__OCC_MONTH_July,0.0
+categorical__OCC_MONTH_January,0.0
+categorical__OCC_MONTH_March,0.0
+categorical__OCC_MONTH_September,0.0
+categorical__OCC_DOW_Friday,0.0
+categorical__OCC_MONTH_May,0.0
+categorical__OCC_MONTH_November,0.0
+categorical__OCC_DOW_Saturday,0.0
+categorical__OCC_DOW_Monday,0.0
+categorical__OCC_DOW_Thursday,0.0
+categorical__OCC_DOW_Sunday,0.0
+categorical__OCC_DOW_Tuesday,0.0
+categorical__BIKE_TYPE_BM,0.0
+categorical__OCC_MONTH_August,0.0
+numeric__BIKE_SPEED,0.0
+categorical__BIKE_TYPE_FO,0.0
+categorical__BIKE_TYPE_OT,0.0
+categorical__BIKE_TYPE_RG,0.0
+categorical__BIKE_TYPE_RC,0.0
+categorical__BIKE_TYPE_TO,0.0
+categorical__BIKE_TYPE_TR,0.0
+categorical__BIKE_TYPE_infrequent_sklearn,0.0
+categorical__BIKE_TYPE_SC,0.0
+categorical__BIKE_COLOUR_BGE,0.0
+categorical__BIKE_COLOUR_BLKBLU,0.0
+categorical__BIKE_COLOUR_BLKGRN,0.0
+categorical__BIKE_COLOUR_BLKGRY,0.0
+categorical__BIKE_COLOUR_BLKONG,0.0
+categorical__BIKE_COLOUR_BLKRED,0.0
+categorical__BIKE_COLOUR_BLKSIL,0.0
+categorical__BIKE_COLOUR_BLKWHI,0.0
+categorical__BIKE_COLOUR_BLKYEL,0.0
+categorical__BIKE_COLOUR_BLU,0.0
+categorical__BIKE_COLOUR_BLUBLK,0.0
+categorical__BIKE_COLOUR_BLUWHI,0.0
+categorical__BIKE_COLOUR_BRN,0.0
+categorical__BIKE_COLOUR_BRZ,0.0
+categorical__BIKE_COLOUR_CPR,0.0
+categorical__BIKE_COLOUR_CRM,0.0
+categorical__BIKE_COLOUR_DBL,0.0
+categorical__BIKE_COLOUR_DGR,0.0
+categorical__BIKE_COLOUR_GLD,0.0
+categorical__BIKE_COLOUR_GRN,0.0
+categorical__BIKE_COLOUR_GRNBLK,0.0
+categorical__BIKE_COLOUR_GRY,0.0
+categorical__BIKE_TYPE_EL,0.0
+categorical__OCC_MONTH_December,0.0
+categorical__BIKE_COLOUR_GRYWHI,0.0
+categorical__BIKE_COLOUR_GRYRED,0.0
+categorical__BIKE_COLOUR_MRN,0.0
+categorical__BIKE_COLOUR_LBL,0.0
+categorical__BIKE_COLOUR_Missing,0.0
+categorical__BIKE_COLOUR_ONG,0.0
+categorical__BIKE_COLOUR_OTH,0.0
+categorical__BIKE_COLOUR_LGR,0.0
+categorical__BIKE_COLOUR_PLE,0.0
+categorical__BIKE_COLOUR_PNK,0.0
+categorical__BIKE_COLOUR_REDBLK,0.0
+categorical__BIKE_COLOUR_RED,0.0
+categorical__BIKE_COLOUR_REDWHI,0.0
+categorical__BIKE_COLOUR_SIL,0.0
+categorical__BIKE_COLOUR_TAN,0.0
+categorical__BIKE_COLOUR_MUL,0.0
+categorical__BIKE_COLOUR_WHIBLK,0.0
+categorical__BIKE_COLOUR_WHIBLU,0.0
+categorical__BIKE_COLOUR_WHIRED,0.0
+categorical__BIKE_COLOUR_YEL,0.0
+categorical__BIKE_COLOUR_infrequent_sklearn,0.0
+"categorical__LOCATION_TYPE_Apartment (Rooming House, Condo)",0.0
+"categorical__LOCATION_TYPE_Bank And Other Financial Institutions (Money Mart, Tsx)",0.0
+categorical__LOCATION_TYPE_Bar / Restaurant,0.0
+"categorical__LOCATION_TYPE_Commercial Dwelling Unit (Hotel, Motel, B & B, Short Term Rental)",0.0
+"categorical__LOCATION_TYPE_Construction Site (Warehouse, Trailer, Shed)",0.0
+categorical__LOCATION_TYPE_Convenience Stores,0.0
+"categorical__LOCATION_TYPE_Gas Station (Self, Full, Attached Convenience)",0.0
+categorical__LOCATION_TYPE_Go Station,0.0
+"categorical__LOCATION_TYPE_Group Homes (Non-Profit, Halfway House, Social Agency)",0.0
+categorical__LOCATION_TYPE_Homeless Shelter / Mission,0.0
+categorical__BIKE_COLOUR_TRQ,0.0
+"categorical__LOCATION_TYPE_Hospital / Institutions / Medical Facilities (Clinic, Dentist, Morgue)",0.0
+categorical__LOCATION_TYPE_Nursing Home,0.0
+"categorical__LOCATION_TYPE_Other Commercial / Corporate Places (For Profit, Warehouse, Corp. Bldg",0.0
+"categorical__LOCATION_TYPE_Open Areas (Lakes, Parks, Rivers)",0.0
+"categorical__LOCATION_TYPE_Parking Lots (Apt., Commercial Or Non-Commercial)",0.0
+categorical__LOCATION_TYPE_Pharmacy,0.0
+"categorical__LOCATION_TYPE_Private Property Structure (Pool, Shed, Detached Garage)",0.0
+"categorical__LOCATION_TYPE_Other Non Commercial / Corporate Places (Non-Profit, Gov'T, Firehall)",0.0
+"categorical__LOCATION_TYPE_Religious Facilities (Synagogue, Church, Convent, Mosque)",0.0
+categorical__LOCATION_TYPE_Schools During Supervised Activity,0.0
+categorical__LOCATION_TYPE_Schools During Un-Supervised Activity,0.0
+"categorical__LOCATION_TYPE_Single Home, House (Attach Garage, Cottage, Mobile)",0.0
+categorical__LOCATION_TYPE_Ttc Subway Station,0.0
+categorical__LOCATION_TYPE_Universities / Colleges,0.0
+categorical__LOCATION_TYPE_Unknown,0.0
+categorical__LOCATION_TYPE_infrequent_sklearn,0.0
+categorical__PREMISES_TYPE_Apartment,0.0
+categorical__PREMISES_TYPE_Commercial,0.0
+categorical__PREMISES_TYPE_Educational,0.0
+categorical__PREMISES_TYPE_House,0.0
+categorical__PREMISES_TYPE_Other,0.0
+categorical__PREMISES_TYPE_Outside,0.0
+categorical__PREMISES_TYPE_Transit,0.0
+categorical__NEIGHBOURHOOD_158_Agincourt South-Malvern West (128),0.0
+categorical__NEIGHBOURHOOD_158_Alderwood (20),0.0
+categorical__NEIGHBOURHOOD_158_Annex (95),0.0
+categorical__NEIGHBOURHOOD_158_Avondale (153),0.0
+categorical__NEIGHBOURHOOD_158_Banbury-Don Mills (42),0.0
+categorical__NEIGHBOURHOOD_158_Bathurst Manor (34),0.0
+categorical__NEIGHBOURHOOD_158_Bay-Cloverhill (169),0.0
+categorical__NEIGHBOURHOOD_158_Bayview Village (52),0.0
+numeric__OCC_HOUR,0.0
+categorical__NEIGHBOURHOOD_158_Bedford Park-Nortown (39),0.0
+categorical__NEIGHBOURHOOD_158_Bendale-Glen Andrew (156),0.0
+categorical__NEIGHBOURHOOD_158_Black Creek (24),0.0
+categorical__NEIGHBOURHOOD_158_Birchcliffe-Cliffside (122),0.0
+categorical__NEIGHBOURHOOD_158_Briar Hill-Belgravia (108),0.0
+categorical__NEIGHBOURHOOD_158_Bridle Path-Sunnybrook-York Mills (41),0.0
+categorical__NEIGHBOURHOOD_158_Broadview North (57),0.0
+categorical__NEIGHBOURHOOD_158_Blake-Jones (69),0.0
+categorical__NEIGHBOURHOOD_158_Cabbagetown-South St.James Town (71),0.0
+categorical__NEIGHBOURHOOD_158_Caledonia-Fairbank (109),0.0
+categorical__NEIGHBOURHOOD_158_Casa Loma (96),0.0
+categorical__NEIGHBOURHOOD_158_Church-Wellesley (167),0.0
+categorical__NEIGHBOURHOOD_158_Clairlea-Birchmount (120),0.0
+categorical__NEIGHBOURHOOD_158_Clanton Park (33),0.0
+categorical__NEIGHBOURHOOD_158_Cliffcrest (123),0.0
+categorical__NEIGHBOURHOOD_158_Brookhaven-Amesbury (30),0.0
+categorical__NEIGHBOURHOOD_158_Danforth (66),0.0
+categorical__NEIGHBOURHOOD_158_Danforth East York (59),0.0
+categorical__NEIGHBOURHOOD_158_Don Valley Village (47),0.0
+categorical__NEIGHBOURHOOD_158_Dorset Park (126),0.0
+categorical__NEIGHBOURHOOD_158_Dovercourt Village (172),0.0
+categorical__NEIGHBOURHOOD_158_Downsview (155),0.0
+categorical__NEIGHBOURHOOD_158_Downtown Yonge East (168),0.0
+categorical__NEIGHBOURHOOD_158_Dufferin Grove (83),0.0
+categorical__NEIGHBOURHOOD_158_East End-Danforth (62),0.0
+categorical__NEIGHBOURHOOD_158_East Willowdale (152),0.0
+categorical__NEIGHBOURHOOD_158_Edenbridge-Humber Valley (9),0.0
+categorical__NEIGHBOURHOOD_158_Eglinton East (138),0.0
+categorical__NEIGHBOURHOOD_158_Elms-Old Rexdale (5),0.0
+categorical__NEIGHBOURHOOD_158_Englemount-Lawrence (32),0.0
+categorical__NEIGHBOURHOOD_158_Etobicoke City Centre (159),0.0
+categorical__NEIGHBOURHOOD_158_Corso Italia-Davenport (92),0.0
+categorical__NEIGHBOURHOOD_158_Fenside-Parkwoods (150),0.0
+categorical__NEIGHBOURHOOD_158_Flemingdon Park (44),0.0
+categorical__NEIGHBOURHOOD_158_Forest Hill North (102),0.0
+categorical__NEIGHBOURHOOD_158_Forest Hill South (101),0.0
+categorical__NEIGHBOURHOOD_158_Fort York-Liberty Village (163),0.0
+categorical__NEIGHBOURHOOD_158_Glenfield-Jane Heights (25),0.0
+categorical__NEIGHBOURHOOD_158_Golfdale-Cedarbrae-Woburn (141),0.0
+categorical__NEIGHBOURHOOD_158_Greenwood-Coxwell (65),0.0
+categorical__NEIGHBOURHOOD_158_Harbourfront-CityPlace (165),0.0
+categorical__NEIGHBOURHOOD_158_Henry Farm (53),0.0
+categorical__NEIGHBOURHOOD_158_High Park North (88),0.0
+categorical__NEIGHBOURHOOD_158_High Park-Swansea (87),0.0
+categorical__NEIGHBOURHOOD_158_Highland Creek (134),0.0
+categorical__NEIGHBOURHOOD_158_Hillcrest Village (48),0.0
+categorical__NEIGHBOURHOOD_158_Humber Bay Shores (161),0.0
+categorical__NEIGHBOURHOOD_158_Humber Summit (21),0.0
+categorical__NEIGHBOURHOOD_158_Humewood-Cedarvale (106),0.0
+categorical__NEIGHBOURHOOD_158_Islington (158),0.0
+categorical__NEIGHBOURHOOD_158_Junction Area (90),0.0
+categorical__NEIGHBOURHOOD_158_Junction-Wallace Emerson (171),0.0
+categorical__NEIGHBOURHOOD_158_Keelesdale-Eglinton West (110),0.0
+categorical__NEIGHBOURHOOD_158_Kennedy Park (124),0.0
+categorical__NEIGHBOURHOOD_158_Kensington-Chinatown (78),0.0
+categorical__NEIGHBOURHOOD_158_Kingsview Village-The Westway (6),0.0
+categorical__NEIGHBOURHOOD_158_Kingsway South (15),0.0
+categorical__NEIGHBOURHOOD_158_L'Amoreaux West (147),0.0
+categorical__NEIGHBOURHOOD_158_Lambton Baby Point (114),0.0
+categorical__NEIGHBOURHOOD_158_Lansing-Westgate (38),0.0
+categorical__NEIGHBOURHOOD_158_Lawrence Park North (105),0.0
+categorical__NEIGHBOURHOOD_158_Lawrence Park South (103),0.0
+categorical__NEIGHBOURHOOD_158_Leaside-Bennington (56),0.0
+categorical__NEIGHBOURHOOD_158_Etobicoke West Mall (13),0.0
+categorical__NEIGHBOURHOOD_158_Little Portugal (84),0.0
+categorical__NEIGHBOURHOOD_158_Long Branch (19),0.0
+categorical__NEIGHBOURHOOD_158_Markland Wood (12),0.0
+categorical__NEIGHBOURHOOD_158_Malvern East (146),0.0
+categorical__NEIGHBOURHOOD_158_Moss Park (73),0.0
+categorical__NEIGHBOURHOOD_158_Mount Dennis (115),0.0
+categorical__NEIGHBOURHOOD_158_Mount Olive-Silverstone-Jamestown (2),0.0
+categorical__NEIGHBOURHOOD_158_Mimico-Queensway (160),0.0
+categorical__NEIGHBOURHOOD_158_NSA,0.0
+categorical__NEIGHBOURHOOD_158_New Toronto (18),0.0
+categorical__NEIGHBOURHOOD_158_Newtonbrook East (50),0.0
+categorical__NEIGHBOURHOOD_158_Newtonbrook West (36),0.0
+categorical__NEIGHBOURHOOD_158_North Riverdale (68),0.0
+categorical__NEIGHBOURHOOD_158_North St.James Town (74),0.0
+categorical__NEIGHBOURHOOD_158_North Toronto (173),0.0
+categorical__NEIGHBOURHOOD_158_Mount Pleasant East (99),0.0
+categorical__NEIGHBOURHOOD_158_Oakdale-Beverley Heights (154),0.0
+categorical__NEIGHBOURHOOD_158_Oakridge (121),0.0
+categorical__NEIGHBOURHOOD_158_Oakwood Village (107),0.0
+categorical__NEIGHBOURHOOD_158_Old East York (58),0.0
+categorical__NEIGHBOURHOOD_158_Palmerston-Little Italy (80),0.0
+categorical__NEIGHBOURHOOD_158_Parkwoods-O'Connor Hills (149),0.0
+categorical__NEIGHBOURHOOD_158_Playter Estates-Danforth (67),0.0
+categorical__NEIGHBOURHOOD_158_Pleasant View (46),0.0
+categorical__NEIGHBOURHOOD_158_Regent Park (72),0.0
+categorical__NEIGHBOURHOOD_158_Rockcliffe-Smythe (111),0.0
+categorical__NEIGHBOURHOOD_158_Roncesvalles (86),0.0
+categorical__NEIGHBOURHOOD_158_Rosedale-Moore Park (98),0.0
+categorical__NEIGHBOURHOOD_158_Runnymede-Bloor West Village (89),0.0
+categorical__NEIGHBOURHOOD_158_Scarborough Village (139),0.0
+categorical__NEIGHBOURHOOD_158_South Eglinton-Davisville (174),0.0
+categorical__NEIGHBOURHOOD_158_O'Connor-Parkview (54),0.0
+categorical__NEIGHBOURHOOD_158_South Parkdale (85),0.0
+categorical__NEIGHBOURHOOD_158_South Riverdale (70),0.0
+categorical__NEIGHBOURHOOD_158_St.Andrew-Windfields (40),0.0
+categorical__NEIGHBOURHOOD_158_St Lawrence-East Bayfront-The Islands (166),0.0
+categorical__NEIGHBOURHOOD_158_Tam O'Shanter-Sullivan (118),0.0
+categorical__NEIGHBOURHOOD_158_Taylor-Massey (61),0.0
+categorical__NEIGHBOURHOOD_158_The Beaches (63),0.0
+categorical__NEIGHBOURHOOD_158_Stonegate-Queensway (16),0.0
+categorical__NEIGHBOURHOOD_158_Trinity-Bellwoods (81),0.0
+categorical__NEIGHBOURHOOD_158_University (79),0.0
+categorical__NEIGHBOURHOOD_158_Wellington Place (164),0.0
+categorical__NEIGHBOURHOOD_158_West Hill (136),0.0
+categorical__NEIGHBOURHOOD_158_West Humber-Clairville (1),0.0
+categorical__NEIGHBOURHOOD_158_West Queen West (162),0.0
+categorical__NEIGHBOURHOOD_158_West Rouge (143),0.0
+categorical__NEIGHBOURHOOD_158_Thorncliffe Park (55),0.0
+categorical__NEIGHBOURHOOD_158_Westminster-Branson (35),0.0
+categorical__NEIGHBOURHOOD_158_Weston (113),0.0
+categorical__NEIGHBOURHOOD_158_Wexford/Maryvale (119),0.0
+categorical__NEIGHBOURHOOD_158_Weston-Pelham Park (91),0.0
+categorical__NEIGHBOURHOOD_158_Willowridge-Martingrove-Richview (7),0.0
+categorical__NEIGHBOURHOOD_158_Woburn North (142),0.0
+categorical__NEIGHBOURHOOD_158_Woodbine Corridor (64),0.0
+categorical__NEIGHBOURHOOD_158_Willowdale West (37),0.0
+categorical__NEIGHBOURHOOD_158_Woodbine-Lumsden (60),0.0
+categorical__NEIGHBOURHOOD_158_Wychwood (94),0.0
+categorical__NEIGHBOURHOOD_158_Yonge-Doris (151),0.0
+categorical__NEIGHBOURHOOD_158_Yonge-Eglinton (100),0.0
+categorical__NEIGHBOURHOOD_158_Yonge-St.Clair (97),0.0
+categorical__NEIGHBOURHOOD_158_York University Heights (27),0.0
+categorical__NEIGHBOURHOOD_158_Yorkdale-Glen Park (31),0.0
+categorical__NEIGHBOURHOOD_158_infrequent_sklearn,0.0
