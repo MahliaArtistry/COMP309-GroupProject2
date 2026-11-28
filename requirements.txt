@@ -1,0 +1,18 @@
+# Python packages for the analysis scripts (src/) and the Flask backend (backend/).
+# Tested with Python 3.13 (Anaconda). Install:  pip install -r requirements.txt
+#
+# scikit-learn is pinned on purpose: backend/model/model.pkl was saved with 1.7.2, and a
+# pickled model should be loaded with the same scikit-learn version it was saved with.
+scikit-learn==1.7.2
+imbalanced-learn==0.14.0
+pandas==2.3.3
+numpy==2.3.5
+scipy==1.16.3
+statsmodels==0.14.5
+matplotlib==3.10.6
+seaborn==0.13.2
+plotly==6.3.0
+flask==3.1.2
+requests==2.32.5
+pillow==12.0.0
+ipython==9.7.0

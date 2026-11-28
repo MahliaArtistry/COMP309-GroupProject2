@@ -58,7 +58,7 @@ import matplotlib                  # chart engine (settings only)
 # CHART WINDOWS: False = charts are only saved as PNG files in the "figures" folder, so no
 # windows pop up (best when running the whole script). Set to True if you want every chart
 # to open on screen as well (e.g. when running cell by cell in Spyder / VS Code Interactive).
-SHOW_PLOTS = False
+SHOW_PLOTS = True
 if not SHOW_PLOTS:
     matplotlib.use("Agg")          # "no window" backend - must be set before importing pyplot
 
@@ -77,23 +77,25 @@ except ImportError:
 try:
     FOLDER = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 except NameError:
-    FOLDER = os.getcwd()
+    FOLDER = os.getcwd()                      # running cell by cell: use the folder you are in
+    if os.path.basename(FOLDER).lower() == "src":
+        FOLDER = os.path.dirname(FOLDER)          # ...but the project folder, not src/
 
 # Look inside the folder and list every .csv file
-csv_files = [f for f in os.listdir(FOLDER) if f.lower().endswith(".csv")]
+csv_files = [f for f in os.listdir(os.path.join(FOLDER, "data")) if f.lower().endswith(".csv")]
 print("CSV files found in folder:", csv_files)
 
 # Stop with a clear message if there is no CSV in the folder
 if not csv_files:
-    raise FileNotFoundError(f"No CSV file in {FOLDER} - move the downloaded dataset into this folder.")
+    raise FileNotFoundError(f"No CSV file in {FOLDER}\\data - put the downloaded dataset in the data folder.")
 
 # If there are several CSVs, prefer the one with "bicycle" or "bike" in its name
 bike_files = [f for f in csv_files if "bicycle" in f.lower() or "bike" in f.lower()]
-CSV_PATH = os.path.join(FOLDER, (bike_files or csv_files)[0])
+CSV_PATH = os.path.join(FOLDER, "data", (bike_files or csv_files)[0])
 print("Using:", CSV_PATH)
 
 # Create a "figures" folder to save every chart (useful for the slides / report)
-FIG_DIR = os.path.join(FOLDER, "figures")
+FIG_DIR = os.path.join(FOLDER, "figures", "v1")
 os.makedirs(FIG_DIR, exist_ok=True)
 
 # Show more columns and wider tables in the console
@@ -108,7 +110,7 @@ def save(name):
     """Helper: fit the chart neatly, save it as a PNG in the figures folder, then show it
     only if SHOW_PLOTS is True (otherwise close it so memory is freed and no window opens)."""
     plt.tight_layout()
-    plt.savefig(os.path.join(FIG_DIR, name + ".png"), bbox_inches="tight")
+    plt.savefig(os.path.join(FIG_DIR, name + ".png"), bbox_inches="tight", dpi=100)   # fixed size on any screen
     print(f"Saved chart: figures/{name}.png")
     if SHOW_PLOTS:
         plt.show()
@@ -473,21 +475,122 @@ for ax in axes:
 save("05_location")
 
 # QUESTION: Where in the city do thefts happen, and where are bikes recovered?
-# MAP: plot every theft by its longitude (x) and latitude (y).
+# MAP: plot every theft on a REAL street map of Toronto.
 # Keep only points inside Toronto (this removes 0 / wrong coordinates).
 # NOTE: police moved each location to the nearest intersection for privacy,
 #       which is why the dots line up along streets.
 geo = df[df["LAT_WGS84"].between(43.5, 44) & df["LONG_WGS84"].between(-79.7, -79.1)]
-plt.figure(figsize=(10, 8))
+
+# --- (a) PNG for the report: theft dots on top of a street map ---------------------
+# The street map is made of small square images ("tiles", 256 x 256 pixels) from
+# OpenStreetMap. Web maps use the "Web Mercator" grid: at zoom level Z
+# the world is 2^Z tiles wide. We work out which tiles cover Toronto, download them once
+# (they are saved in data/_map_tiles so the next run needs no internet), glue them into
+# one picture, and draw the thefts on top using the same tile grid.
+import math, io, requests
+from PIL import Image
+
+ZOOM = 12                                    # 12 = whole city, streets still visible
+TILE_URL = "https://tile.openstreetmap.org/{z}/{x}/{y}.png"   # free, no account needed
+TILE_DIR = os.path.join(FOLDER, "data", "_map_tiles")
+
+
+def to_tile(lon, lat, z=ZOOM):
+    """Longitude / latitude -> position on the tile grid (Web Mercator formula)."""
+    n = 2 ** z
+    x = (lon + 180) / 360 * n
+    y = (1 - np.arcsinh(np.tan(np.radians(lat))) / math.pi) / 2 * n
+    return x, y
+
+
+def get_tile(x, y, z=ZOOM):
+    """One map tile as an image: from the local folder if saved before, else download it."""
+    path = os.path.join(TILE_DIR, f"{z}_{x}_{y}.png")
+    if not os.path.exists(path):
+        os.makedirs(TILE_DIR, exist_ok=True)
+        r = requests.get(TILE_URL.format(z=z, x=x, y=y),
+                         headers={"User-Agent": "COMP309-student-project/1.0"}, timeout=20)
+        r.raise_for_status()
+        with open(path, "wb") as f:
+            f.write(r.content)
+    return Image.open(path).convert("RGB")
+
+
+gx, gy = to_tile(geo["LONG_WGS84"].values, geo["LAT_WGS84"].values)   # every theft on the grid
+x0, x1 = int(gx.min()), int(gx.max())        # tiles needed, left to right
+y0, y1 = int(gy.min()), int(gy.max())        # tiles needed, top to bottom
+try:
+    street_map = Image.new("RGB", ((x1 - x0 + 1) * 256, (y1 - y0 + 1) * 256))
+    for tx in range(x0, x1 + 1):
+        for ty in range(y0, y1 + 1):
+            street_map.paste(get_tile(tx, ty), ((tx - x0) * 256, (ty - y0) * 256))
+    have_map = True
+except Exception as error:                   # no internet the first time -> plain dots
+    print("Street map not available (", error, ") - drawing the dots without it.")
+    have_map = False
+
+rec = geo["RECOVERED"].values == 1
+plt.figure(figsize=(12, 9))
+if have_map:
+    # extent = where the glued picture sits on the tile grid (left, right, bottom, top)
+    plt.imshow(street_map, extent=(x0, x1 + 1, y1 + 1, y0), alpha=0.55)   # faded so dots stand out
 # Grey dots = not recovered (small and see-through, because there are so many)
-plt.scatter(geo[geo.RECOVERED == 0]["LONG_WGS84"], geo[geo.RECOVERED == 0]["LAT_WGS84"],
-            s=2, alpha=0.15, color="grey", label="Not recovered")
-# Green dots = recovered (bigger so they stand out)
-plt.scatter(geo[geo.RECOVERED == 1]["LONG_WGS84"], geo[geo.RECOVERED == 1]["LAT_WGS84"],
-            s=12, color="#27ae60", label="Recovered")
-plt.title("Map of bicycle thefts in Toronto"); plt.xlabel("Longitude"); plt.ylabel("Latitude")
-plt.legend(markerscale=3)
+plt.scatter(gx[~rec], gy[~rec], s=2, alpha=0.2, color="#555555", label="Not recovered")
+# Green dots = recovered (bigger, with a dark edge, so they stand out)
+plt.scatter(gx[rec], gy[rec], s=22, color="#27ae60", edgecolor="black", linewidth=0.4,
+            label="Recovered")
+plt.xlim(gx.min() - 0.15, gx.max() + 0.15)
+plt.ylim(gy.max() + 0.15, gy.min() - 0.15)  # tile rows count downwards, so flip the y axis
+plt.axis("off")                              # grid numbers mean nothing to the reader
+plt.title("Bicycle thefts in Toronto (green = recovered)")
+plt.legend(markerscale=2, loc="lower right", frameon=True)
+plt.figtext(0.99, 0.01, "Map: © OpenStreetMap contributors", ha="right", fontsize=8)
 save("06_map")
+
+# --- (b) Interactive map (HTML): zoom in and hover over a dot to see its details ----
+# SAFE / OFFLINE design: the HTML file contains EVERYTHING it needs - the plotly code
+# and the same street-map picture used for the PNG above (already saved on this
+# computer). Opening it makes NO internet requests, so no outside server sees who looks
+# at the map or where, and it works with no connection (presentation room, firewall).
+# (Live web maps such as map_style="open-street-map" are blocked by OpenStreetMap when
+# opened from a file, and send every view to a third-party server - so we do not use them.)
+import plotly.graph_objects as go
+
+hover_cols = [c for c in ["PREMISES_TYPE", "BIKE_MAKE", "BIKE_TYPE", "BIKE_COST"] if c in geo]
+fig_map = go.Figure()
+for label, mask, colour, size in [("Not recovered", ~rec, "rgba(85,85,85,0.35)", 3),
+                                  ("Recovered", rec, "#27ae60", 7)]:   # recovered drawn last = on top
+    part = geo[mask]
+    fig_map.add_trace(go.Scattergl(
+        x=gx[mask], y=gy[mask], mode="markers", name=label,
+        marker=dict(size=size, color=colour,
+                    line=dict(width=0.5, color="black") if label == "Recovered" else dict(width=0)),
+        customdata=part[hover_cols].astype(str).values,
+        hovertemplate="<br>".join(f"{c}: %{{customdata[{i}]}}" for i, c in enumerate(hover_cols))
+                      + f"<extra>{label}</extra>"))
+if have_map:
+    # the street map sits UNDER the dots, on the same tile grid as the PNG
+    fig_map.add_layout_image(source=street_map, xref="x", yref="y", x=x0, y=y0,
+                             sizex=x1 + 1 - x0, sizey=y1 + 1 - y0, sizing="stretch",
+                             layer="below", opacity=0.55)
+fig_map.update_xaxes(visible=False, range=[gx.min() - 0.15, gx.max() + 0.15])
+fig_map.update_yaxes(visible=False, range=[gy.max() + 0.15, gy.min() - 0.15],   # rows count down
+                     scaleanchor="x")                                             # keep the map's shape
+fig_map.update_layout(title="Bicycle thefts in Toronto (interactive, works offline) - "
+                            "scroll to zoom, hover a dot for details",
+                      height=800, plot_bgcolor="white", dragmode="pan",
+                      legend=dict(x=0.99, y=0.01, xanchor="right", yanchor="bottom"),
+                      annotations=[dict(text="Map: © OpenStreetMap contributors", showarrow=False,
+                                        xref="paper", yref="paper", x=1, y=-0.03, font_size=10)])
+html_path = os.path.join(FIG_DIR, "06_map_interactive.html")
+# include_plotlyjs=True puts plotly's code INSIDE the file (no download from a website);
+# scrollZoom lets the mouse wheel zoom; displaylogo hides the plotly link.
+fig_map.write_html(html_path, include_plotlyjs=True,
+                   config={"scrollZoom": True, "displaylogo": False})
+print("Saved interactive map:", html_path)
+if SHOW_PLOTS:
+    import webbrowser
+    webbrowser.open("file:///" + html_path.replace("\\", "/"))
 
 
 # %% 9. What bikes are stolen?

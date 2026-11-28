@@ -1,0 +1,40 @@
+{
+  "selected_features": [
+    "BIKE_TYPE",
+    "BIKE_MAKE",
+    "BIKE_COLOUR",
+    "OCC_MONTH",
+    "OCC_DOW",
+    "LOG_BIKE_COST",
+    "BIKE_GEARS",
+    "SPEED_IS_KMH",
+    "OCC_HOUR",
+    "HOUR_SIN",
+    "HOUR_COS",
+    "OCC_YEAR",
+    "LOG_REPORT_DELAY"
+  ],
+  "categorical": [
+    "BIKE_TYPE",
+    "BIKE_MAKE",
+    "BIKE_COLOUR",
+    "OCC_MONTH",
+    "OCC_DOW"
+  ],
+  "numeric": [
+    "LOG_BIKE_COST",
+    "BIKE_GEARS",
+    "SPEED_IS_KMH",
+    "OCC_HOUR",
+    "HOUR_SIN",
+    "HOUR_COS",
+    "OCC_YEAR",
+    "LOG_REPORT_DELAY"
+  ],
+  "feature_set": "Bike + time",
+  "imbalance_strategy": "Random undersampling",
+  "random_state": 42,
+  "rows_train": 32475,
+  "rows_test": 8089,
+  "recovered_rate_train": 0.00841
+}

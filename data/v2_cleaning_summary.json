@@ -1,0 +1,210 @@
+{
+  "rows_loaded": 41411,
+  "rows_2014_on": 41352,
+  "unknown_rows": 652,
+  "unknown_found_or_possession": 492,
+  "unknown_real_thefts": 160,
+  "unknown_tests": [
+    {
+      "feature": "OCC_YEAR",
+      "test": "chi-square",
+      "statistic": 36.7,
+      "p_value": 0.0002,
+      "different? (p < 0.05)": "yes"
+    },
+    {
+      "feature": "PREMISES_TYPE",
+      "test": "chi-square",
+      "statistic": 25.1,
+      "p_value": 0.0003,
+      "different? (p < 0.05)": "yes"
+    },
+    {
+      "feature": "BIKE_TYPE",
+      "test": "chi-square",
+      "statistic": 19.6,
+      "p_value": 0.0756,
+      "different? (p < 0.05)": "no"
+    },
+    {
+      "feature": "OCC_MONTH",
+      "test": "chi-square",
+      "statistic": 10.6,
+      "p_value": 0.477,
+      "different? (p < 0.05)": "no"
+    },
+    {
+      "feature": "BIKE_COST",
+      "test": "Mann-Whitney U",
+      "statistic": 1632202.0,
+      "p_value": 0.0595,
+      "different? (p < 0.05)": "no"
+    }
+  ],
+  "duplicate_rows_identical": 970,
+  "duplicate_extra_copies": 506,
+  "rows_model": 40270,
+  "recovered": 294,
+  "rows_without_found": 40564,
+  "leakage_check": {
+    "by_type": {
+      "found / possession record": {
+        "bikes": 136,
+        "recovered": 78,
+        "rate": 57.35
+      },
+      "police-initiated record": {
+        "bikes": 294,
+        "recovered": 34,
+        "rate": 11.56
+      },
+      "theft report": {
+        "bikes": 40270,
+        "recovered": 294,
+        "rate": 0.73
+      }
+    },
+    "police_removed": 294,
+    "police_recovered": 34,
+    "top_police": [
+      {
+        "offence": "FTC PROBATION ORDER",
+        "bikes": 56,
+        "recovered": 7
+      },
+      {
+        "offence": "PROPERTY - RECOVERED",
+        "bikes": 10,
+        "recovered": 7
+      },
+      {
+        "offence": "DRUG - POSS METH (SCHD I)",
+        "bikes": 3,
+        "recovered": 3
+      },
+      {
+        "offence": "FTC WITH CONDITIONS",
+        "bikes": 10,
+        "recovered": 3
+      },
+      {
+        "offence": "MISCHIEF UNDER",
+        "bikes": 58,
+        "recovered": 3
+      },
+      {
+        "offence": "ASSAULT WITH WEAPON",
+        "bikes": 9,
+        "recovered": 3
+      },
+      {
+        "offence": "TRESPASS AT NIGHT",
+        "bikes": 3,
+        "recovered": 2
+      },
+      {
+        "offence": "WEAPON - POSS DANGEROUS PURP",
+        "bikes": 1,
+        "recovered": 1
+      }
+    ]
+  },
+  "cost_states": {
+    "$0": {
+      "bikes": 1936,
+      "recovered": 3,
+      "rate": 0.15
+    },
+    "blank": {
+      "bikes": 2086,
+      "recovered": 63,
+      "rate": 3.02
+    },
+    "cost given": {
+      "bikes": 36248,
+      "recovered": 228,
+      "rate": 0.63
+    }
+  },
+  "cost_blank_brand_known": {
+    "recovered": 88.9,
+    "not_recovered": 74.8
+  },
+  "bike_make": {
+    "distinct_before": 1278,
+    "distinct_after": 1199,
+    "missing_before_pct": 0.5,
+    "missing_after_pct": 18.3,
+    "rows_merged": 18752,
+    "top30_cover_before_pct": 83.0,
+    "top30_cover_after_pct": 89.3
+  },
+  "bike_colour": {
+    "distinct_before": 261,
+    "distinct_after": 24,
+    "two_colour_bikes": 2837,
+    "missing_pct": 8.6
+  },
+  "hour_default": {
+    "excess_00": 792,
+    "excess_12": 693,
+    "rows_flagged": 4599,
+    "recovery_pct_default": 0.63,
+    "recovery_pct_other": 0.74,
+    "chi2_p": 0.4532
+  },
+  "cost_iqr": {
+    "raw_Q1": 450.0,
+    "raw_Q3": 1200.0,
+    "raw_upper_fence": 2325.0,
+    "raw_outliers": 3254,
+    "log_upper_fence_dollars": 5218.0,
+    "log_outliers_high": 441,
+    "log_outliers_low": 1113,
+    "log_lower_fence_dollars": 103.0,
+    "above_cap": 28
+  },
+  "missing_pct": {
+    "raw (empty cells)": {
+      "BIKE_MAKE": 0.5,
+      "LOG_BIKE_COST": 5.2,
+      "BIKE_COLOUR": 8.6,
+      "BIKE_GEARS": 3.9,
+      "NEIGHBOURHOOD_158": 0.0,
+      "LOCATION_TYPE": 0.0,
+      "PREMISES_TYPE": 0.0,
+      "BIKE_TYPE": 0.0
+    },
+    "version 1": {
+      "BIKE_MAKE": 17.3,
+      "LOG_BIKE_COST": 10.0,
+      "BIKE_COLOUR": 8.6,
+      "BIKE_GEARS": 6.9,
+      "NEIGHBOURHOOD_158": 0.9,
+      "LOCATION_TYPE": 0.6,
+      "PREMISES_TYPE": 0.0,
+      "BIKE_TYPE": 0.0
+    },
+    "version 2": {
+      "BIKE_MAKE": 18.3,
+      "LOG_BIKE_COST": 10.0,
+      "BIKE_COLOUR": 8.6,
+      "BIKE_GEARS": 6.9,
+      "NEIGHBOURHOOD_158": 0.9,
+      "LOCATION_TYPE": 0.6,
+      "PREMISES_TYPE": 0.0,
+      "BIKE_TYPE": 0.0
+    }
+  },
+  "test_removed_vs_v1": 65,
+  "split": {
+    "test": {
+      "rows": 8024,
+      "recovered": 48
+    },
+    "train": {
+      "rows": 32246,
+      "recovered": 246
+    }
+  }
+}

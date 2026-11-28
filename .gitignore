@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor settings (personal paths)
+.vscode/
+
+# React app: installed packages and build output (recreate with: npm install / npm run build)
+client/node_modules/
+client/dist/
+
+# Cached street-map tiles (the exploration script downloads them again when needed)
+data/_map_tiles/
+
+# Candidate / backup models written by the scripts. Only backend/model/model.pkl is the live model.
+backend/model/model_v1.pkl
+backend/model/model_v2.pkl
+backend/model/model_v2_final.pkl
+
+# Run logs and OS files
+data/_run_*.txt
+*.log
+Thumbs.db
+.DS_Store

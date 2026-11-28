@@ -1,0 +1,1266 @@
+raw,clean,rule,rows
+OT,OTHER,manual abbreviation,7916
+UK,,unknown word,4232
+GI,GIANT,unique prefix,2286
+OTHER,OTHER,full brand name,2121
+TR,TREK,unique prefix,2052
+NO,,unknown word,1280
+TREK,TREK,full brand name,930
+UNKNOWN MAKE,,unknown word,916
+CC,CCM,unique prefix,864
+SU,SU,ambiguous prefix (SUPERCYCLE / SURLY),835
+CA,CANNONDALE,unique prefix,780
+GIANT,GIANT,full brand name,779
+RA,RALEIGH,unique prefix,726
+OTHE,OTHER,manual abbreviation,721
+SC,SC,ambiguous prefix (SCHWINN / SCOTT),707
+GT,GT,kept (no match),690
+SPECIALIZED,SPECIALIZED,full brand name,685
+KO,KONA,unique prefix,559
+CCM,CCM,full brand name,456
+EMMO,EMMO,full brand name,422
+ZZZ,,unknown word,412
+NORCO,NORCO,full brand name,399
+FJ,FUJI,manual abbreviation,371
+SUPERCYCLE,SUPERCYCLE,full brand name,344
+RM,ROCKY MOUNTAIN,manual abbreviation,331
+UNKNOWN,,unknown word,311
+MA,MA,ambiguous prefix (MARIN / MASI),310
+CANNONDALE,CANNONDALE,full brand name,286
+RALEIGH,RALEIGH,full brand name,265
+KH,KHS,unique prefix,262
+SCHWINN,SCHWINN,full brand name,245
+KONA,KONA,full brand name,208
+,,unknown word,193
+DB,DIAMONDBACK,manual abbreviation,182
+EM,EMMO,unique prefix,158
+DEVINCI,DEVINCI,full brand name,156
+SPEC,SPECIALIZED,unique prefix,139
+BI,BIANCHI,unique prefix,138
+FUJI,FUJI,full brand name,127
+ROCKY MOUNTAIN,ROCKY MOUNTAIN,full brand name,122
+GF,GARY FISHER,manual abbreviation,120
+GIAN,GIANT,unique prefix,116
+OPUS,OPUS,full brand name,113
+CERVELO,CERVELO,full brand name,105
+KHS,KHS,full brand name,104
+JAMIS,JAMIS,full brand name,103
+HF,HF,kept (no match),91
+IN,INFINITY,unique prefix,89
+SUPE,SUPERCYCLE,unique prefix,88
+FELT,FELT,full brand name,79
+PE,PEUGEOT,unique prefix,79
+RALE,RALEIGH,unique prefix,78
+NORC,NORCO,unique prefix,77
+MO,MONGOOSE,unique prefix,76
+MARIN OR MARINO,MARIN,manual abbreviation,76
+SCOTT,SCOTT,full brand name,73
+MIELE,MIELE,full brand name,67
+BIANCHI,BIANCHI,full brand name,65
+NCM,NCM,full brand name,64
+AMEG,AMEGO,unique prefix,63
+IH,IH,kept (no match),55
+GARY FISHER,GARY FISHER,full brand name,50
+CANN,CANNONDALE,unique prefix,47
+NAKAMURA,NAKAMURA,full brand name,46
+BRODIE,BRODIE,full brand name,44
+DAYMAK,DAYMAK,full brand name,44
+NEXT,NEXT,full brand name,44
+LOUIS GARNEAU,LOUIS GARNEAU,full brand name,43
+HUFFY,HUFFY,full brand name,42
+UNK,,unknown word,41
+MONGOOSE,MONGOOSE,full brand name,41
+INFINITY,INFINITY,full brand name,40
+AMEGO,AMEGO,full brand name,40
+LIV,LIV,full brand name,38
+SP,SPECIALIZED,unique prefix,36
+DIAMONDBACK,DIAMONDBACK,full brand name,36
+DEVI,DEVINCI,unique prefix,32
+SEGWAY,SEGWAY,full brand name,32
+PEUGEOT,PEUGEOT,full brand name,32
+FORTRESS,FORTRESS,full brand name,29
+HYPER,HYPER,full brand name,29
+DIAM,DIAMONDBACK,unique prefix,27
+IRON HORSE,IRON HORSE,full brand name,27
+AQUILA,AQUILA,full brand name,27
+AQUI,AQUILA,unique prefix,26
+MARI,MARIN,manual abbreviation,25
+JETSON,JETSON,full brand name,24
+MASI,MASI,full brand name,22
+HUFF,HUFFY,unique prefix,22
+SCHW,SCHWINN,unique prefix,22
+CR,CR,kept (no match),22
+NINEBOT,NINEBOT,full brand name,22
+ROCK,ROCKY MOUNTAIN,unique prefix,21
+SURLY,SURLY,full brand name,20
+GOTRAX,GOTRAX,full brand name,20
+TANKX,TANKX,full brand name,20
+VELEC,VELEC,full brand name,20
+MARIN,MARIN,kept (rare name),19
+ELEC,ELEC,kept (no match),19
+BMX,BMX,kept (no match),19
+ZOOMO,ZOOMO,kept (rare name),19
+ELECTRA,ELECTRA,kept (rare name),18
+AVENTON,AVENTON,kept (rare name),18
+ARGON 18,ARGON 18,kept (rare name),18
+HARO,HARO,kept (no match),18
+MOVIN,MOVIN,kept (rare name),17
+SCOT,SCOTT,unique prefix,17
+CUBE,CUBE,kept (no match),16
+BIAN,BIANCHI,unique prefix,16
+BA,BA,kept (no match),15
+SANTA CRUZ,SANTA CRUZ,kept (rare name),15
+MEC,MEC,kept (no match),15
+DIADORA,DIADORA,kept (rare name),15
+GARNEAU,GARNEAU,kept (rare name),15
+SPORTEK,SPORTEK,kept (rare name),14
+DIAMOND BACK,DIAMOND BACK,kept (rare name),14
+DCO,DCO,kept (no match),14
+YT,YT,kept (no match),14
+U K,U K,kept (no match),14
+GENESIS,GENESIS,kept (rare name),14
+RE,RE,kept (no match),13
+NORTHROCK,NORTHROCK,kept (rare name),13
+AMIGO,AMIGO,kept (rare name),13
+LINUS,LINUS,kept (rare name),13
+LOUI,LOUIS GARNEAU,unique prefix,12
+JAMI,JAMIS,unique prefix,12
+NAKA,NAKAMURA,unique prefix,11
+SA,SA,kept (no match),11
+EBIKE,EBIKE,kept (rare name),11
+EVO,EVO,kept (no match),11
+STROMER,STROMER,kept (rare name),10
+APOLLO,APOLLO,kept (rare name),10
+FOCUS,FOCUS,kept (rare name),10
+RAZOR,RAZOR,kept (rare name),10
+RAD,RAD,kept (no match),10
+BMC,BMC,kept (no match),10
+ORBEA,ORBEA,kept (rare name),10
+EMO,EMO,kept (no match),10
+ARGO,ARGO,kept (no match),9
+SUN,SUN,kept (no match),9
+MOVELO,MOVELO,kept (rare name),9
+BROD,BRODIE,unique prefix,9
+BL,BL,kept (no match),9
+EVERYDAY,EVERYDAY,kept (rare name),9
+BTWI,BTWI,kept (no match),9
+YETI,YETI,kept (no match),9
+RIDLEY,RIDLEY,kept (rare name),9
+MIEL,MIELE,unique prefix,8
+VELO,VELO,kept (no match),8
+INFI,INFINITY,unique prefix,8
+VELO SPORT,VELO SPORT,kept (rare name),8
+GIO,GIO,kept (no match),8
+COLNAGO,COLNAGO,kept (rare name),8
+UNKN,UNKN,kept (no match),8
+CANADIAN TIRE,CANADIAN TIRE,kept (rare name),7
+TT,TT,kept (no match),7
+GHOST,GHOST,kept (rare name),7
+ZYGG,ZYGG,kept (no match),7
+VOLT,VOLT,kept (no match),7
+CERV,CERVELO,unique prefix,7
+K2,K2,kept (no match),7
+TU,TU,kept (no match),7
+URBANITE,URBANITE,kept (rare name),7
+DAYM,DAYMAK,unique prefix,7
+UJ,UJ,kept (no match),7
+ORYX,ORYX,kept (no match),6
+HU,HUFFY,unique prefix,6
+MINELLI,MINELLI,kept (rare name),6
+MI,MIELE,unique prefix,6
+RAPTOR,RAPTOR,kept (rare name),6
+CUSTOM,CUSTOM,kept (rare name),6
+CARRERA,CARRERA,kept (rare name),6
+HIBOY,HIBOY,kept (rare name),6
+DAYMARK,DAYMARK,kept (rare name),6
+MONG,MONGOOSE,unique prefix,6
+REEBOK,REEBOK,kept (rare name),6
+REID,REID,kept (no match),6
+PINARELLO,PINARELLO,kept (rare name),6
+TECH TEAM,TECH TEAM,kept (rare name),6
+LEMOND,LEMOND,kept (rare name),6
+ET CYCLE,ET CYCLE,kept (rare name),6
+KLEIN,KLEIN,kept (rare name),6
+BTWIN,BTWIN,kept (rare name),6
+BIKE SHARE,BIKE SHARE,kept (rare name),5
+PR,PR,kept (no match),5
+CINELLI,CINELLI,kept (rare name),5
+NORTH ROCK,NORTH ROCK,kept (rare name),5
+EAGLE,EAGLE,kept (rare name),5
+CAPIX,CAPIX,kept (rare name),5
+WHEELSPEED,WHEELSPEED,kept (rare name),5
+DAHO,DAHO,kept (no match),5
+LOOK,LOOK,kept (no match),5
+REGAL,REGAL,kept (rare name),5
+UNKOWN,UNKOWN,kept (rare name),5
+NIU,NIU,kept (no match),5
+PRIDE,PRIDE,kept (rare name),5
+DECATHLON,DECATHLON,kept (rare name),5
+BMW,BMW,kept (no match),5
+BARL,BARL,kept (no match),5
+GO TRAX,GO TRAX,kept (rare name),5
+MARINONI,MARINONI,kept (rare name),5
+NCM MOSCOW,NCM MOSCOW,kept (rare name),5
+DAVINCI,DAVINCI,kept (rare name),5
+LITE SPEED,LITE SPEED,kept (rare name),5
+ALL CITY,ALL CITY,kept (rare name),5
+SWIFT,SWIFT,kept (rare name),4
+THIN BLUE LINE,THIN BLUE LINE,kept (rare name),4
+SHIMANO,SHIMANO,kept (rare name),4
+SPOR,SPOR,kept (no match),4
+TMC,TMC,kept (no match),4
+JEEP,JEEP,kept (no match),4
+NISHIKI,NISHIKI,kept (rare name),4
+MOTORINO,MOTORINO,kept (rare name),4
+OTH,OTHER,manual abbreviation,4
+CRITICAL,CRITICAL,kept (rare name),4
+STATE,STATE,kept (rare name),4
+SIMCOE,SIMCOE,kept (rare name),4
+MOTOBECANE,MOTOBECANE,kept (rare name),4
+DELSOL,DELSOL,kept (rare name),4
+GAZELLE,GAZELLE,kept (rare name),4
+BASS,BASS,kept (no match),4
+TRIUMPH,TRIUMPH,kept (rare name),4
+REDLINE,REDLINE,kept (rare name),4
+AVIGO,AVIGO,kept (rare name),4
+RIZE,RIZE,kept (no match),4
+GYROCOPTERS,GYROCOPTERS,kept (rare name),4
+BEACHMAN,BEACHMAN,kept (rare name),4
+PBSC,PBSC,kept (no match),4
+MOSCOW,MOSCOW,kept (rare name),4
+TAO TAO,TAO TAO,kept (rare name),4
+DA VINCI,DA VINCI,kept (rare name),4
+LANKELEISI,LANKELEISI,kept (rare name),4
+MCM,MCM,kept (no match),4
+SUPER CYCLE,SUPER CYCLE,kept (rare name),4
+IGO,IGO,kept (no match),3
+HEYBIKE,HEYBIKE,kept (rare name),3
+DONKEY,DONKEY,kept (rare name),3
+TANKS,TANKS,kept (rare name),3
+TRUE,TRUE,kept (no match),3
+ET,ET,kept (no match),3
+IRON,IRON HORSE,unique prefix,3
+TANK X,TANK X,kept (rare name),3
+TANK,TANKX,unique prefix,3
+TAO,TAO,kept (no match),3
+MIKA,MIKA,kept (no match),3
+RADPOWER,RADPOWER,kept (rare name),3
+ABICI,ABICI,kept (rare name),3
+MERCIER,MERCIER,kept (rare name),3
+BONTRAGER,BONTRAGER,kept (rare name),3
+DAYMAC,DAYMAC,kept (rare name),3
+MOVING,MOVING,kept (rare name),3
+CYCLEMANIA,CYCLEMANIA,kept (rare name),3
+E BIKE,E BIKE,kept (rare name),3
+IBIS,IBIS,kept (no match),3
+TECH,TECH,kept (no match),3
+SALSA,SALSA,kept (rare name),3
+URBAN,URBAN,kept (rare name),3
+PEDEGO,PEDEGO,kept (rare name),3
+POPULO,POPULO,kept (rare name),3
+LAPIERRE,LAPIERRE,kept (rare name),3
+MERIDA,MERIDA,kept (rare name),3
+REDL,REDL,kept (no match),3
+PROT,PROT,kept (no match),3
+PEUG,PEUGEOT,unique prefix,3
+ENVO,ENVO,kept (no match),3
+NO NAME,NO NAME,kept (rare name),3
+TALON,TALON,kept (rare name),3
+GARY,GARY FISHER,unique prefix,3
+MONSTER,MONSTER,kept (rare name),3
+ZOOM,ZOOM,kept (no match),3
+CARR,CARR,kept (no match),3
+PIRELLI,PIRELLI,kept (rare name),3
+QUEST,QUEST,kept (rare name),3
+UKNOWN,UKNOWN,kept (rare name),3
+DAMCO,DAMCO,kept (rare name),3
+HONDA,HONDA,kept (rare name),3
+XINRI,XINRI,kept (rare name),3
+UNKNONW,UNKNONW,kept (rare name),3
+KIWI,KIWI,kept (no match),3
+TEV,TEV,kept (no match),3
+WICKED,WICKED,kept (rare name),3
+KUOTA,KUOTA,kept (rare name),3
+DAHON,DAHON,kept (rare name),3
+LEADER,LEADER,kept (rare name),3
+BISON,BISON,kept (rare name),3
+FORESTER,FORESTER,kept (rare name),3
+VAGABOND,VAGABOND,kept (rare name),3
+RAVEN,RAVEN,kept (rare name),3
+DYNACRAFT,DYNACRAFT,kept (rare name),3
+DUTCHI,DUTCHI,kept (rare name),2
+AKEZ,AKEZ,kept (no match),2
+JUGGERNAUT,JUGGERNAUT,kept (rare name),2
+SOMA,SOMA,kept (no match),2
+GAINT,GAINT,kept (rare name),2
+SOLO ROCK,SOLO ROCK,kept (rare name),2
+SUPER 73,SUPER 73,kept (rare name),2
+BIXI,BIXI,kept (no match),2
+PIVOT,PIVOT,kept (rare name),2
+BREEZER,BREEZER,kept (rare name),2
+NCM MILANO,NCM MILANO,kept (rare name),2
+COSTCO,COSTCO,kept (rare name),2
+CMT,CMT,kept (no match),2
+HYPER BEAR,HYPER BEAR,kept (rare name),2
+RAD POWER,RAD POWER,kept (rare name),2
+RADWAGON,RADWAGON,kept (rare name),2
+ZUMO,ZUMO,kept (no match),2
+REGULAR,REGULAR,kept (rare name),2
+MIKADO,MIKADO,kept (rare name),2
+BATAVUS,BATAVUS,kept (rare name),2
+ZYCLE,ZYCLE,kept (rare name),2
+YADEA,YADEA,kept (rare name),2
+DECATHALON,DECATHALON,kept (rare name),2
+CANNANDALE,CANNANDALE,kept (rare name),2
+DOST,DOST,kept (no match),2
+VICTORY,VICTORY,kept (rare name),2
+ELBY,ELBY,kept (no match),2
+WALMART,WALMART,kept (rare name),2
+FUSE,FUSE,kept (no match),2
+BURLEY,BURLEY,kept (rare name),2
+PATHFINDER,PATHFINDER,kept (rare name),2
+CANONDALE,CANONDALE,kept (rare name),2
+NONE,,unknown word,2
+EUYBIKE,EUYBIKE,kept (rare name),2
+SPARK,SPARK,kept (rare name),2
+ROAD MASTER,ROAD MASTER,kept (rare name),2
+EUY,EUY,kept (no match),2
+B TWIN,B TWIN,kept (rare name),2
+TRIBAN,TRIBAN,kept (rare name),2
+SEVEN PEAKS,SEVEN PEAKS,kept (rare name),2
+RBSM,RBSM,kept (no match),2
+JUNCTION,JUNCTION,kept (rare name),2
+MEST,MEST,kept (no match),2
+AXIMA,AXIMA,kept (rare name),2
+PURE FIX,PURE FIX,kept (rare name),2
+DAYTONA,DAYTONA,kept (rare name),2
+SKYLINE,SKYLINE,kept (rare name),2
+KONO,KONO,kept (no match),2
+SIXTHREEZERO,SIXTHREEZERO,kept (rare name),2
+MOMENTUM,MOMENTUM,kept (rare name),2
+BEAR,BEAR,kept (no match),2
+MATE,MATE,kept (no match),2
+HIMIWAY,HIMIWAY,kept (rare name),2
+BIOMEGA,BIOMEGA,kept (rare name),2
+KINGSONG,KINGSONG,kept (rare name),2
+STERN,STERN,kept (rare name),2
+BIKE SHARE T O,BIKE SHARE T O,kept (rare name),2
+BASSO,BASSO,kept (rare name),2
+LEO,LEO,kept (no match),2
+PINA,PINA,kept (no match),2
+UNKNOW,UNKNOW,kept (rare name),2
+MOUNTAIN CO OP,MOUNTAIN CO OP,kept (rare name),2
+FIORI,FIORI,kept (rare name),2
+DAYMACK,DAYMACK,kept (rare name),2
+SOLOROCK,SOLOROCK,kept (rare name),2
+CLASSIC,CLASSIC,kept (rare name),2
+BLADE,BLADE,kept (rare name),2
+WISPER,WISPER,kept (rare name),2
+VELEC CITI,VELEC CITI,kept (rare name),2
+BUTTER,BUTTER,kept (rare name),2
+0,0,kept (rare name),2
+HOOLIGAN,HOOLIGAN,kept (rare name),2
+BARLETTA,BARLETTA,kept (rare name),2
+CONA,CONA,kept (no match),2
+VIKING,VIKING,kept (rare name),2
+NARCO,NARCO,kept (rare name),2
+ALLEZ,ALLEZ,kept (rare name),2
+SEKINE,SEKINE,kept (rare name),2
+PEUGOT,PEUGOT,kept (rare name),2
+ECOPED,ECOPED,kept (rare name),2
+THULE,THULE,kept (rare name),2
+HEAD,HEAD,kept (no match),2
+TRUE NORTH,TRUE NORTH,kept (rare name),2
+ROCKRIDER,ROCKRIDER,kept (rare name),2
+PAVAN,PAVAN,kept (rare name),2
+DK,DK,kept (no match),2
+SPECIALIZE,SPECIALIZE,kept (rare name),2
+MOME,MOME,kept (no match),2
+CANYON,CANYON,kept (rare name),2
+ANCHEER,ANCHEER,kept (rare name),2
+MOTORX,MOTORX,kept (rare name),2
+FREE SPIRIT,FREE SPIRIT,kept (rare name),2
+VILANO,VILANO,kept (rare name),2
+ACID CUBE,ACID CUBE,kept (rare name),2
+PROTOUR,PROTOUR,kept (rare name),2
+MERCEDES,MERCEDES,kept (rare name),2
+SUNRA,SUNRA,kept (rare name),2
+MURRAY,MURRAY,kept (rare name),2
+WHEELER,WHEELER,kept (rare name),2
+BATCH,BATCH,kept (rare name),2
+SE DRAFT,SE DRAFT,kept (rare name),2
+ALGONQUIN,ALGONQUIN,kept (rare name),2
+CAN TIRE,CAN TIRE,kept (rare name),2
+WOLFF,WOLFF,kept (rare name),2
+BLUE GIANT,BLUE GIANT,kept (rare name),2
+ALVAS,ALVAS,kept (rare name),2
+MCKINLEY,MCKINLEY,kept (rare name),2
+A2B,A2B,kept (no match),2
+LINUX,LINUX,kept (rare name),2
+PIERROT,PIERROT,kept (rare name),2
+ZDZA,ZDZA,kept (no match),2
+RADROVER,RADROVER,kept (rare name),2
+PUREFIX,PUREFIX,kept (rare name),2
+VERZA,VERZA,kept (rare name),2
+KARAKORAM,KARAKORAM,kept (rare name),2
+BIKE,BIKE,kept (no match),2
+FYXATION,FYXATION,kept (rare name),2
+MKM,MKM,kept (no match),2
+GM,GM,kept (no match),2
+GRAVEL,GRAVEL,kept (rare name),2
+9 BOT,9 BOT,kept (rare name),2
+AVALANCHE,AVALANCHE,kept (rare name),2
+LITE,LITE,kept (no match),2
+ISINWHEEL,ISINWHEEL,kept (rare name),2
+HOVER WAY,HOVER WAY,kept (rare name),2
+BEAR MOUNTAIN,BEAR MOUNTAIN,kept (rare name),2
+ROCKHOPPER,ROCKHOPPER,kept (rare name),2
+DYNASTY,DYNASTY,kept (rare name),2
+SPEACIALIZED,SPEACIALIZED,kept (rare name),2
+VIPER,VIPER,kept (rare name),2
+STRO,STRO,kept (no match),2
+COLN,COLN,kept (no match),2
+PRAGUE,PRAGUE,kept (rare name),2
+A Z SOURCES,A Z SOURCES,kept (rare name),2
+DIAMANT,DIAMANT,kept (rare name),2
+JANGO,JANGO,kept (rare name),2
+EASY MOTION,EASY MOTION,kept (rare name),2
+MONTANA,MONTANA,kept (rare name),2
+DIAMOND,DIAMOND,kept (rare name),2
+XIAOMI,XIAOMI,kept (rare name),2
+HUSK,HUSK,kept (no match),2
+FRIKE,FRIKE,kept (rare name),2
+CUSTOM MADE,CUSTOM MADE,kept (rare name),2
+BLACK,BLACK,kept (rare name),2
+RADCITY,RADCITY,kept (rare name),2
+GO PLUS,GO PLUS,kept (rare name),2
+LEMO,LEMO,kept (no match),2
+KUWAHARA,KUWAHARA,kept (rare name),2
+VIVI,VIVI,kept (no match),2
+VAGA,VAGA,kept (no match),2
+RETROSPEC,RETROSPEC,kept (rare name),2
+RAD POWER BIKE,RAD POWER BIKE,kept (rare name),2
+LECTRIC,LECTRIC,kept (rare name),2
+BLUE AVENUE,BLUE AVENUE,kept (rare name),2
+EFFI,EFFI,kept (no match),2
+ORANGE,ORANGE,kept (rare name),2
+SCORPION,SCORPION,kept (rare name),2
+RADRUNNER,RADRUNNER,kept (rare name),2
+KENT INTERNATIO,KENT INTERNATIO,kept (rare name),1
+CAPITOL,CAPITOL,kept (rare name),1
+UNO RISER,UNO RISER,kept (rare name),1
+MOLTEN,MOLTEN,kept (rare name),1
+JM,JM,kept (no match),1
+BENTLEY,BENTLEY,kept (rare name),1
+MOSCOW PLUS,MOSCOW PLUS,kept (rare name),1
+MOUNTAIN,MOUNTAIN,kept (rare name),1
+KANIS,KANIS,kept (rare name),1
+TWITTER,TWITTER,kept (rare name),1
+DEL SOL,DEL SOL,kept (rare name),1
+STRONG,STRONG,kept (rare name),1
+FS,FS,kept (no match),1
+BROMPTON,BROMPTON,kept (rare name),1
+CYGOLITE,CYGOLITE,kept (rare name),1
+TRAILRUNNER,TRAILRUNNER,kept (rare name),1
+BOROUGH,BOROUGH,kept (rare name),1
+SUNDAY,SUNDAY,kept (rare name),1
+DIABORA,DIABORA,kept (rare name),1
+VIPERMAX APOLLO,VIPERMAX APOLLO,kept (rare name),1
+GHOST BICYCLE,GHOST BICYCLE,kept (rare name),1
+MADD GEAR,MADD GEAR,kept (rare name),1
+CITI PLUS,CITI PLUS,kept (rare name),1
+EWILD,EWILD,kept (rare name),1
+TYPHOON,TYPHOON,kept (rare name),1
+TEK,TEK,kept (no match),1
+POWERTRAIL,POWERTRAIL,kept (rare name),1
+CANTURION,CANTURION,kept (rare name),1
+LECTRON,LECTRON,kept (rare name),1
+TANIK,TANIK,kept (rare name),1
+EWHEEL,EWHEEL,kept (rare name),1
+GENISIS,GENISIS,kept (rare name),1
+KICK SCOOTER,KICK SCOOTER,kept (rare name),1
+VANHAWK,VANHAWK,kept (rare name),1
+VELEACITY,VELEACITY,kept (rare name),1
+VELECCITI,VELECCITI,kept (rare name),1
+GRASSHOPPER,GRASSHOPPER,kept (rare name),1
+JOSE,JOSE,kept (no match),1
+YUKON,YUKON,kept (rare name),1
+FLEX,FLEX,kept (no match),1
+RIVET,RIVET,kept (rare name),1
+SATELLITE,SATELLITE,kept (rare name),1
+BIKE TORONTO,BIKE TORONTO,kept (rare name),1
+MAX S,MAX S,kept (rare name),1
+ALIEN,ALIEN,kept (rare name),1
+BIKE SHARE TORO,BIKE SHARE TORO,kept (rare name),1
+DAY MARK PARIS,DAY MARK PARIS,kept (rare name),1
+LEGACY,LEGACY,kept (rare name),1
+ALTER EGO,ALTER EGO,kept (rare name),1
+VECTOR,VECTOR,kept (rare name),1
+RAID PRO,RAID PRO,kept (rare name),1
+HIGHLAND,HIGHLAND,kept (rare name),1
+HEMO,HEMO,kept (no match),1
+HIMO,HIMO,kept (no match),1
+NORDIC,NORDIC,kept (rare name),1
+NUI,NUI,kept (no match),1
+MIELA,MIELA,kept (rare name),1
+EBAIK,EBAIK,kept (rare name),1
+ROSSIN,ROSSIN,kept (rare name),1
+MANGOOSE,MANGOOSE,kept (rare name),1
+TREKK,TREKK,kept (rare name),1
+PLUTO R,PLUTO R,kept (rare name),1
+CERVELLO,CERVELLO,kept (rare name),1
+PURE CITY,PURE CITY,kept (rare name),1
+FREEDOM,FREEDOM,kept (rare name),1
+GARRY FISHER,GARRY FISHER,kept (rare name),1
+SUPER73,SUPER73,kept (rare name),1
+SPECIALISED,SPECIALISED,kept (rare name),1
+SCOTT ASPECT,SCOTT ASPECT,kept (rare name),1
+MICRO,MICRO,kept (rare name),1
+OT DIVERGE SPOR,OT DIVERGE SPOR,kept (rare name),1
+EGO,EGO,kept (no match),1
+FUJI FEATHER,FUJI FEATHER,kept (rare name),1
+DAS KIT AMEGO,DAS KIT AMEGO,kept (rare name),1
+AUTOMINI,AUTOMINI,kept (rare name),1
+MECHANICAL,MECHANICAL,kept (rare name),1
+SMLRO,SMLRO,kept (rare name),1
+MCM MOSCOW,MCM MOSCOW,kept (rare name),1
+EUROAIKE,EUROAIKE,kept (rare name),1
+CROSSROADS,CROSSROADS,kept (rare name),1
+UXWING,UXWING,kept (rare name),1
+INMOTION,INMOTION,kept (rare name),1
+HIGH PEAK,HIGH PEAK,kept (rare name),1
+EMMOZONE,EMMOZONE,kept (rare name),1
+RAD POWER BIKES,RAD POWER BIKES,kept (rare name),1
+CHARGE,CHARGE,kept (rare name),1
+KOUGOO,KOUGOO,kept (rare name),1
+TRAVELLER,TRAVELLER,kept (rare name),1
+GT PRO,GT PRO,kept (rare name),1
+TAGA,TAGA,kept (no match),1
+JMC,JMC,kept (no match),1
+EPIC CYCLE,EPIC CYCLE,kept (rare name),1
+HSM,HSM,kept (no match),1
+NCM MOOSCOW,NCM MOOSCOW,kept (rare name),1
+RATTAN,RATTAN,kept (rare name),1
+IDEAL,IDEAL,kept (rare name),1
+STORMER,STORMER,kept (rare name),1
+SWOBO,SWOBO,kept (rare name),1
+KONAR,KONAR,kept (rare name),1
+STARK,STARK,kept (rare name),1
+ZAP,ZAP,kept (no match),1
+ONYX,ONYX,kept (no match),1
+MAX BIKE,MAX BIKE,kept (rare name),1
+TREX 2X 8000,TREX 2X 8000,kept (rare name),1
+BAJA,BAJA,kept (no match),1
+1 FASHION,1 FASHION,kept (rare name),1
+BROADIE,BROADIE,kept (rare name),1
+SLANE,SLANE,kept (rare name),1
+SACHS,SACHS,kept (rare name),1
+RIESE MULLER,RIESE MULLER,kept (rare name),1
+AMMO,AMMO,kept (no match),1
+GLOBE,GLOBE,kept (rare name),1
+NANROBOT SEGWAY,NANROBOT SEGWAY,kept (rare name),1
+HATCH,HATCH,kept (rare name),1
+AZOR,AZOR,kept (no match),1
+PATH RIDER,PATH RIDER,kept (rare name),1
+KHS BICYCLES,KHS BICYCLES,kept (rare name),1
+S MAX,S MAX,kept (rare name),1
+BERLIN,BERLIN,kept (rare name),1
+WAGON,WAGON,kept (rare name),1
+SCOTT SPEEDSTER,SCOTT SPEEDSTER,kept (rare name),1
+INTENSE,INTENSE,kept (rare name),1
+EGLOBAL,EGLOBAL,kept (rare name),1
+MIELE UMBRIA,MIELE UMBRIA,kept (rare name),1
+WAHOO 26,WAHOO 26,kept (rare name),1
+CRITICAL CYCLES,CRITICAL CYCLES,kept (rare name),1
+ULTRAMOTOR,ULTRAMOTOR,kept (rare name),1
+RED SKY,RED SKY,kept (rare name),1
+GYRO,GYRO,kept (no match),1
+NSM,NSM,kept (no match),1
+FEIT,FEIT,kept (no match),1
+GOTREX,GOTREX,kept (rare name),1
+TUNDRA,TUNDRA,kept (rare name),1
+SYNERGY,SYNERGY,kept (rare name),1
+VITESSE,VITESSE,kept (rare name),1
+POMONA,POMONA,kept (rare name),1
+ET CYCLES,ET CYCLES,kept (rare name),1
+METAKOO,METAKOO,kept (rare name),1
+VELCO,VELCO,kept (rare name),1
+TAO LEO,TAO LEO,kept (rare name),1
+GRIZZLY,GRIZZLY,kept (rare name),1
+JUNCTION SIMPLI,JUNCTION SIMPLI,kept (rare name),1
+RS5000,RS5000,kept (rare name),1
+FUGI,FUGI,kept (no match),1
+GYRO COPTER,GYRO COPTER,kept (rare name),1
+RIED,RIED,kept (no match),1
+E CRUISE,E CRUISE,kept (rare name),1
+SCHWIN,SCHWIN,kept (rare name),1
+SPELIAZED,SPELIAZED,kept (rare name),1
+TAMARACK,TAMARACK,kept (rare name),1
+OXFORD,OXFORD,kept (rare name),1
+CARLA TRAILER,CARLA TRAILER,kept (rare name),1
+TRIOBIKE,TRIOBIKE,kept (rare name),1
+CRAMEROTTI,CRAMEROTTI,kept (rare name),1
+HAOQI,HAOQI,kept (rare name),1
+BERTUS,BERTUS,kept (rare name),1
+EUNORAU,EUNORAU,kept (rare name),1
+PROPELLA,PROPELLA,kept (rare name),1
+NINE BOT,NINE BOT,kept (rare name),1
+HITWAY,HITWAY,kept (rare name),1
+GO TRACK,GO TRACK,kept (rare name),1
+NITROUS,NITROUS,kept (rare name),1
+UT,UT,kept (no match),1
+INISWHEEL,INISWHEEL,kept (rare name),1
+FAIRDALE,FAIRDALE,kept (rare name),1
+ROLEIGH,ROLEIGH,kept (rare name),1
+TRANSITION,TRANSITION,kept (rare name),1
+SCOTT ASPECT 10,SCOTT ASPECT 10,kept (rare name),1
+HEY BIKE,HEY BIKE,kept (rare name),1
+FLOURISH,FLOURISH,kept (rare name),1
+COBRA,COBRA,kept (rare name),1
+NORCO SCENE VLT,NORCO SCENE VLT,kept (rare name),1
+MCKINELY,MCKINELY,kept (rare name),1
+CIPHER,CIPHER,kept (rare name),1
+WARRIOR,WARRIOR,kept (rare name),1
+ROCK RIDER,ROCK RIDER,kept (rare name),1
+LI,LIV,unique prefix,1
+EWHEELS,EWHEELS,kept (rare name),1
+HYBRID,HYBRID,kept (rare name),1
+TANGERINE,TANGERINE,kept (rare name),1
+NONEBOT,NONEBOT,kept (rare name),1
+HYPER V,HYPER V,kept (rare name),1
+ARL,ARL,kept (no match),1
+GUSTON,GUSTON,kept (rare name),1
+CROSSTRAIL,CROSSTRAIL,kept (rare name),1
+APPOLO,APPOLO,kept (rare name),1
+MAGICYCLE,MAGICYCLE,kept (rare name),1
+MOBIN,MOBIN,kept (rare name),1
+GOLD TRAX,GOLD TRAX,kept (rare name),1
+MASSI,MASSI,kept (rare name),1
+TANX,TANX,kept (no match),1
+DIRTBIKE,DIRTBIKE,kept (rare name),1
+SAMEBIKE,SAMEBIKE,kept (rare name),1
+IBIKE,IBIKE,kept (rare name),1
+JANSNO,JANSNO,kept (rare name),1
+9BOT,9BOT,kept (no match),1
+FINDI,FINDI,kept (rare name),1
+NAVEE,NAVEE,kept (rare name),1
+DECACHLON,DECACHLON,kept (rare name),1
+JASION EB7,JASION EB7,kept (rare name),1
+CONCORD,CONCORD,kept (rare name),1
+ARIES,ARIES,kept (rare name),1
+BLUE TRON,BLUE TRON,kept (rare name),1
+OVERTAKE,OVERTAKE,kept (rare name),1
+MANHATTAN,MANHATTAN,kept (rare name),1
+SWISS,SWISS,kept (rare name),1
+RIDE SHARE,RIDE SHARE,kept (rare name),1
+GIMELLY,GIMELLY,kept (rare name),1
+BH,BH,kept (no match),1
+SURRON,SURRON,kept (rare name),1
+VELOTEQ,VELOTEQ,kept (rare name),1
+TERNVERG,TERNVERG,kept (rare name),1
+SUPARE,SUPARE,kept (rare name),1
+PBSC EFIT,PBSC EFIT,kept (rare name),1
+RAD ROVER 6PLUS,RAD ROVER 6PLUS,kept (rare name),1
+5THE WHEEL,5THE WHEEL,kept (rare name),1
+RANGER,RANGER,kept (rare name),1
+ADMIT,ADMIT,kept (rare name),1
+BROOKLYN CO,BROOKLYN CO,kept (rare name),1
+FUNHANG,FUNHANG,kept (rare name),1
+KUOTA KHARMA,KUOTA KHARMA,kept (rare name),1
+DIAMOND RACK,DIAMOND RACK,kept (rare name),1
+STOIKE SHADOW72,STOIKE SHADOW72,kept (rare name),1
+HIBOYEX6F,HIBOYEX6F,kept (rare name),1
+HEYBIKEVILLAIN,HEYBIKEVILLAIN,kept (rare name),1
+SEGWAY NINEBOT,SEGWAY NINEBOT,kept (rare name),1
+GYROCOPTOR,GYROCOPTOR,kept (rare name),1
+KLEI,KLEI,kept (no match),1
+ASKGO,ASKGO,kept (rare name),1
+V JET,V JET,kept (rare name),1
+FALCON PRO,FALCON PRO,kept (rare name),1
+YUBA,YUBA,kept (no match),1
+YAMANO,YAMANO,kept (rare name),1
+E FADA,E FADA,kept (rare name),1
+MYIATA,MYIATA,kept (rare name),1
+EMMA,EMMA,kept (no match),1
+WHEEL SPEED,WHEEL SPEED,kept (rare name),1
+MICGARGI,MICGARGI,kept (rare name),1
+JASION,JASION,kept (rare name),1
+WIND,WIND,kept (no match),1
+SANT,SANT,kept (no match),1
+MINNOW,MINNOW,kept (rare name),1
+COSWHEEL,COSWHEEL,kept (rare name),1
+3T,3T,kept (no match),1
+BEMIS,BEMIS,kept (rare name),1
+NS BIKES,NS BIKES,kept (rare name),1
+AAIRSK,AAIRSK,kept (rare name),1
+ZIZZO,ZIZZO,kept (rare name),1
+SCAPIN,SCAPIN,kept (rare name),1
+SWINN,SWINN,kept (rare name),1
+SPER73,SPER73,kept (rare name),1
+SURL,SURLY,unique prefix,1
+XINGYUE,XINGYUE,kept (rare name),1
+NAKANURA,NAKANURA,kept (rare name),1
+CIRCOOTER,CIRCOOTER,kept (rare name),1
+NAMI,NAMI,kept (no match),1
+NEUTRONIC,NEUTRONIC,kept (rare name),1
+MERI,MERI,kept (no match),1
+ZERO,ZERO,kept (no match),1
+NIU CANADA,NIU CANADA,kept (rare name),1
+REARSPEED,REARSPEED,kept (rare name),1
+SWFT,SWFT,kept (no match),1
+RAD CITY,RAD CITY,kept (rare name),1
+URBE,URBE,kept (no match),1
+DANALI,DANALI,kept (rare name),1
+6 UK,6 UK,kept (no match),1
+BICYSTAR,BICYSTAR,kept (rare name),1
+KRONOS,KRONOS,kept (rare name),1
+SMARTKICK,SMARTKICK,kept (rare name),1
+LECRTIC,LECRTIC,kept (rare name),1
+SIRRUS,SIRRUS,kept (rare name),1
+SSM,SSM,kept (no match),1
+KONA SUTRA,KONA SUTRA,kept (rare name),1
+LECTRO,LECTRO,kept (rare name),1
+HARDO,HARDO,kept (rare name),1
+MIATA,MIATA,kept (rare name),1
+I GO,I GO,kept (no match),1
+CONCORDE,CONCORDE,kept (rare name),1
+ASPEN,ASPEN,kept (rare name),1
+SIOMI,SIOMI,kept (rare name),1
+VELIC,VELIC,kept (rare name),1
+KOKANEE,KOKANEE,kept (rare name),1
+MAGNUM,MAGNUM,kept (rare name),1
+AOSTIRMOTOR,AOSTIRMOTOR,kept (rare name),1
+HYPER CYCLE,HYPER CYCLE,kept (rare name),1
+LAZER,LAZER,kept (rare name),1
+TERN,TERN,kept (no match),1
+GOLDEN,GOLDEN,kept (rare name),1
+SIRRIUS,SIRRIUS,kept (rare name),1
+GEN 3,GEN 3,kept (rare name),1
+LUV,LUV,kept (no match),1
+VERGE,VERGE,kept (rare name),1
+VELTEC,VELTEC,kept (rare name),1
+FIT,FIT,kept (no match),1
+THOMPSON,THOMPSON,kept (rare name),1
+CIVIA,CIVIA,kept (rare name),1
+V BIKE,V BIKE,kept (rare name),1
+NORGO,NORGO,kept (rare name),1
+ROCKYMOUNTAIN,ROCKYMOUNTAIN,kept (rare name),1
+JAVA,JAVA,kept (no match),1
+VADADO,VADADO,kept (rare name),1
+EWIN,EWIN,kept (no match),1
+BIKESHARET O,BIKESHARET O,kept (rare name),1
+SHENGMIL,SHENGMIL,kept (rare name),1
+HILANDER,HILANDER,kept (rare name),1
+GTE,GTE,kept (no match),1
+RONDO,RONDO,kept (rare name),1
+GORTRAX,GORTRAX,kept (rare name),1
+9 BOT MAX,9 BOT MAX,kept (rare name),1
+SUJI,SUJI,kept (no match),1
+CITY BIKE,CITY BIKE,kept (rare name),1
+UNKNONN,UNKNONN,kept (rare name),1
+LYON,LYON,kept (no match),1
+XIN RI,XIN RI,kept (rare name),1
+VELEC CITY,VELEC CITY,kept (rare name),1
+MIRRANCO,MIRRANCO,kept (rare name),1
+WORKMAN,WORKMAN,kept (rare name),1
+MOUNTAIN TRAIL,MOUNTAIN TRAIL,kept (rare name),1
+BLUTRON,BLUTRON,kept (rare name),1
+TRANKS,TRANKS,kept (rare name),1
+GYROCOPTER,GYROCOPTER,kept (rare name),1
+SHCWINN,SHCWINN,kept (rare name),1
+VEVOR,VEVOR,kept (rare name),1
+HIGH BOY,HIGH BOY,kept (rare name),1
+BEACHMEN,BEACHMEN,kept (rare name),1
+SUPERSPEED,SUPERSPEED,kept (rare name),1
+NANO,NANO,kept (no match),1
+TANGRINE,TANGRINE,kept (rare name),1
+ADVENTURE,ADVENTURE,kept (rare name),1
+BLUE MOUNTAIN,BLUE MOUNTAIN,kept (rare name),1
+FIXATION,FIXATION,kept (rare name),1
+LIMIT,LIMIT,kept (rare name),1
+ICONIC,ICONIC,kept (rare name),1
+LISEN,LISEN,kept (rare name),1
+EPACK,EPACK,kept (rare name),1
+XTI,XTI,kept (no match),1
+BULLS,BULLS,kept (rare name),1
+PACER,PACER,kept (rare name),1
+KVANN,KVANN,kept (rare name),1
+POWERFLY,POWERFLY,kept (rare name),1
+UNBRANDED,UNBRANDED,kept (rare name),1
+MAXAM,MAXAM,kept (rare name),1
+VIKING TRAIL PR,VIKING TRAIL PR,kept (rare name),1
+AOSTIR,AOSTIR,kept (rare name),1
+SPECILIZED,SPECILIZED,kept (rare name),1
+VELEC CITI PRO,VELEC CITI PRO,kept (rare name),1
+TRAX,TRAX,kept (no match),1
+DONEKY,DONEKY,kept (rare name),1
+STRATUS,STRATUS,kept (rare name),1
+EWIND,EWIND,kept (rare name),1
+HORNEDX,HORNEDX,kept (rare name),1
+SEEYES,SEEYES,kept (rare name),1
+REDSKY,REDSKY,kept (rare name),1
+TANGERINE BIKE,TANGERINE BIKE,kept (rare name),1
+9 BOTS,9 BOTS,kept (rare name),1
+MARLIN,MARLIN,kept (rare name),1
+YAMEA,YAMEA,kept (rare name),1
+MICHAEL BLAST,MICHAEL BLAST,kept (rare name),1
+KING TUT,KING TUT,kept (rare name),1
+GREEN MOTO,GREEN MOTO,kept (rare name),1
+GT 11,GT 11,kept (rare name),1
+CROSS PHANTOM,CROSS PHANTOM,kept (rare name),1
+NORTH LOCK,NORTH LOCK,kept (rare name),1
+FATHOM 2,FATHOM 2,kept (rare name),1
+FUCARE,FUCARE,kept (rare name),1
+RIDE I UP,RIDE I UP,kept (rare name),1
+BOTTECCHIA,BOTTECCHIA,kept (rare name),1
+RADRUNNER2,RADRUNNER2,kept (rare name),1
+TIME,TIME,kept (no match),1
+CANNON,CANNON,kept (rare name),1
+MODELO,MODELO,kept (rare name),1
+MERCEDES BENZ,MERCEDES BENZ,kept (rare name),1
+CLIQ,CLIQ,kept (no match),1
+WIKE,WIKE,kept (no match),1
+SALSA CYCLE,SALSA CYCLE,kept (rare name),1
+WOLLY WAGON,WOLLY WAGON,kept (rare name),1
+ABC,ABC,kept (no match),1
+THS,THS,kept (no match),1
+REPUBLICA,REPUBLICA,kept (rare name),1
+BANANA,BANANA,kept (rare name),1
+BRIANT ROAM,BRIANT ROAM,kept (rare name),1
+STORCK,STORCK,kept (rare name),1
+2005 HARDROCK,2005 HARDROCK,kept (rare name),1
+AUSTIN,AUSTIN,kept (rare name),1
+KONA KILAUEA,KONA KILAUEA,kept (rare name),1
+2016 GIANT,2016 GIANT,kept (rare name),1
+YONGE IS,YONGE IS,kept (rare name),1
+GURU,GURU,kept (no match),1
+SELLE ROYAL,SELLE ROYAL,kept (rare name),1
+SATORI ALUMINUM,SATORI ALUMINUM,kept (rare name),1
+EASY RIDER,EASY RIDER,kept (rare name),1
+PLANET X,PLANET X,kept (rare name),1
+AGRESSOR,AGRESSOR,kept (rare name),1
+SCHWINS,SCHWINS,kept (rare name),1
+KIDS,KIDS,kept (no match),1
+MOTOR,MOTOR,kept (rare name),1
+PURE CYCLES,PURE CYCLES,kept (rare name),1
+SIRIUS,SIRIUS,kept (rare name),1
+OPUS BAROPCCO,OPUS BAROPCCO,kept (rare name),1
+SPYDER,SPYDER,kept (rare name),1
+CLAUDE BUTLER,CLAUDE BUTLER,kept (rare name),1
+LITESPEED,LITESPEED,kept (rare name),1
+SET ME FREE,SET ME FREE,kept (rare name),1
+DECORATION,DECORATION,kept (rare name),1
+BOBBIN,BOBBIN,kept (rare name),1
+MILANO HYBRID,MILANO HYBRID,kept (rare name),1
+UNIVUGA,UNIVUGA,kept (rare name),1
+UNKNOWNN,UNKNOWNN,kept (rare name),1
+GIANT ROAM,GIANT ROAM,kept (rare name),1
+BLATU,BLATU,kept (rare name),1
+SE,SEGWAY,unique prefix,1
+CAMPAGNOLO,CAMPAGNOLO,kept (rare name),1
+UNKONWN,UNKONWN,kept (rare name),1
+ROME,ROME,kept (no match),1
+ABIBABA,ABIBABA,kept (rare name),1
+CHALLENGER,CHALLENGER,kept (rare name),1
+DIODARA,DIODARA,kept (rare name),1
+HAMPSTEN,HAMPSTEN,kept (rare name),1
+VICE,VICE,kept (no match),1
+SE RACING,SE RACING,kept (rare name),1
+CHAMPION,CHAMPION,kept (rare name),1
+S AND M,S AND M,kept (rare name),1
+HERO,HERO,kept (no match),1
+CCM 26 APEX 19,CCM 26 APEX 19,kept (rare name),1
+FRAME,FRAME,kept (rare name),1
+TELLURIDE,TELLURIDE,kept (rare name),1
+BLACK DIAMOND,BLACK DIAMOND,kept (rare name),1
+MOUNTAINEQUIP,MOUNTAINEQUIP,kept (rare name),1
+REPUBLIC,REPUBLIC,kept (rare name),1
+MARYN,MARYN,kept (rare name),1
+THC,THC,kept (no match),1
+EUROPEAN,EUROPEAN,kept (rare name),1
+SAFARI,SAFARI,kept (rare name),1
+URBANE CYCLE,URBANE CYCLE,kept (rare name),1
+MOTIVICANE,MOTIVICANE,kept (rare name),1
+SEARS,SEARS,kept (rare name),1
+THEODOR,THEODOR,kept (rare name),1
+E BIKE AMEGO,E BIKE AMEGO,kept (rare name),1
+6KU,6KU,kept (no match),1
+DEVICE,DEVICE,kept (rare name),1
+BEJING,BEJING,kept (rare name),1
+KUOTO,KUOTO,kept (rare name),1
+NYCPF,NYCPF,kept (rare name),1
+BIRA,BIRA,kept (no match),1
+TREK 6500,TREK 6500,kept (rare name),1
+STUMY ARCHER,STUMY ARCHER,kept (rare name),1
+SUNRISE,SUNRISE,kept (rare name),1
+RIDELY,RIDELY,kept (rare name),1
+ECO,ECO,kept (no match),1
+URBAN EXPRESS,URBAN EXPRESS,kept (rare name),1
+GIANT SEDONA,GIANT SEDONA,kept (rare name),1
+PHOENIX,PHOENIX,kept (rare name),1
+GANT,GANT,kept (no match),1
+URBAN X,URBAN X,kept (rare name),1
+DAMAKI,DAMAKI,kept (rare name),1
+GITANE,GITANE,kept (rare name),1
+MIRRACO,MIRRACO,kept (rare name),1
+SYM,SYM,kept (no match),1
+WAKIE,WAKIE,kept (rare name),1
+OZARK TRAIL,OZARK TRAIL,kept (rare name),1
+FUZION,FUZION,kept (rare name),1
+OZARK,OZARK,kept (rare name),1
+WORKSMAN,WORKSMAN,kept (rare name),1
+NIVOLET,NIVOLET,kept (rare name),1
+MYKA,MYKA,kept (no match),1
+FAT BIKE,FAT BIKE,kept (rare name),1
+CUBE AIM,CUBE AIM,kept (rare name),1
+NORTHWOODS,NORTHWOODS,kept (rare name),1
+CRONUS,CRONUS,kept (rare name),1
+OP,OPUS,unique prefix,1
+KUO,KUO,kept (no match),1
+CHEROKEE,CHEROKEE,kept (rare name),1
+WILLIER,WILLIER,kept (rare name),1
+AMEGO BOLD,AMEGO BOLD,kept (rare name),1
+BOULDER,BOULDER,kept (rare name),1
+MIA DORA,MIA DORA,kept (rare name),1
+TESSA,TESSA,kept (rare name),1
+RVNATE,RVNATE,kept (rare name),1
+EC1,EC1,kept (no match),1
+CATALYST,CATALYST,kept (rare name),1
+SEDONA,SEDONA,kept (rare name),1
+CHILDS,CHILDS,kept (rare name),1
+XENITH,XENITH,kept (rare name),1
+AMIGO BOLD RED,AMIGO BOLD RED,kept (rare name),1
+CITY HYBRID,CITY HYBRID,kept (rare name),1
+FONDRIEST,FONDRIEST,kept (rare name),1
+MEMECYCLE,MEMECYCLE,kept (rare name),1
+KANE,KANE,kept (no match),1
+TAARNBY,TAARNBY,kept (rare name),1
+MIELIE,MIELIE,kept (rare name),1
+JINHUALUYUAN,JINHUALUYUAN,kept (rare name),1
+GATTO,GATTO,kept (rare name),1
+STINGER,STINGER,kept (rare name),1
+INVACARE,INVACARE,kept (rare name),1
+DOWNHILL GENERA,DOWNHILL GENERA,kept (rare name),1
+SPECILAIZED,SPECILAIZED,kept (rare name),1
+SPECIAL,SPECIAL,kept (rare name),1
+SELT,SELT,kept (no match),1
+SCHWININ,SCHWININ,kept (rare name),1
+CYCLONE,CYCLONE,kept (rare name),1
+MARC GARNEAU,MARC GARNEAU,kept (rare name),1
+QUANTUM,QUANTUM,kept (rare name),1
+TRICROSS,TRICROSS,kept (rare name),1
+PEGASUS,PEGASUS,kept (rare name),1
+BLACK LABEL,BLACK LABEL,kept (rare name),1
+SPOT,SPOT,kept (no match),1
+FOLDING,FOLDING,kept (rare name),1
+PIDGEON,PIDGEON,kept (rare name),1
+SMOA SAN MARCOS,SMOA SAN MARCOS,kept (rare name),1
+SMART,SMART,kept (rare name),1
+OTS,OTS,kept (no match),1
+AGGRESSER,AGGRESSER,kept (rare name),1
+MOTO,MOTO,kept (no match),1
+FIX WHEEL,FIX WHEEL,kept (rare name),1
+S E RACING,S E RACING,kept (rare name),1
+IRONHORSE,IRONHORSE,kept (rare name),1
+PRO,PRO,kept (no match),1
+DAHLON,DAHLON,kept (rare name),1
+FLASH,FLASH,kept (rare name),1
+EAGLE2,EAGLE2,kept (rare name),1
+REDHORSE,REDHORSE,kept (rare name),1
+AMIS,AMIS,kept (no match),1
+BENT,BENT,kept (no match),1
+ULTIMATE,ULTIMATE,kept (rare name),1
+SUPERBIKE,SUPERBIKE,kept (rare name),1
+KALKHOFF,KALKHOFF,kept (rare name),1
+NO NAME ST BIKE,NO NAME ST BIKE,kept (rare name),1
+LITTLE MISS MAT,LITTLE MISS MAT,kept (rare name),1
+HINDLEY,HINDLEY,kept (rare name),1
+GENESIS MORACCI,GENESIS MORACCI,kept (rare name),1
+PHONEIX,PHONEIX,kept (rare name),1
+KENT,KENT,kept (no match),1
+DCO 702 18 INCH,DCO 702 18 INCH,kept (rare name),1
+DAMAK,DAMAK,kept (rare name),1
+RUSH HOUR,RUSH HOUR,kept (rare name),1
+TRK,TRK,kept (no match),1
+KTM,KTM,kept (no match),1
+GIANT ESCAPE,GIANT ESCAPE,kept (rare name),1
+WEST COAST,WEST COAST,kept (rare name),1
+FIT VH1,FIT VH1,kept (rare name),1
+SIERRA,SIERRA,kept (rare name),1
+SHAWDOWLAND,SHAWDOWLAND,kept (rare name),1
+GREEN,GREEN,kept (rare name),1
+ADAMS,ADAMS,kept (rare name),1
+COLONY,COLONY,kept (rare name),1
+MAUHEM,MAUHEM,kept (rare name),1
+CROSS TRAIL,CROSS TRAIL,kept (rare name),1
+BAYMAK,BAYMAK,kept (rare name),1
+SPEALIZED,SPEALIZED,kept (rare name),1
+INVERNESS 55CM,INVERNESS 55CM,kept (rare name),1
+TUXEDO,TUXEDO,kept (rare name),1
+NEXUS,NEXUS,kept (rare name),1
+DRAGON,DRAGON,kept (rare name),1
+RUSH,RUSH,kept (no match),1
+ELECTRA CRUISER,ELECTRA CRUISER,kept (rare name),1
+DAWES,DAWES,kept (rare name),1
+CARA,CARA,kept (no match),1
+FLY Z,FLY Z,kept (rare name),1
+TEV BIKE,TEV BIKE,kept (rare name),1
+PINERELO,PINERELO,kept (rare name),1
+CANNADALE,CANNADALE,kept (rare name),1
+RAHN,RAHN,kept (no match),1
+CDN TIRE,CDN TIRE,kept (rare name),1
+MAINSTREET PEDI,MAINSTREET PEDI,kept (rare name),1
+ROAM,ROAM,kept (no match),1
+EQUATOR,EQUATOR,kept (rare name),1
+FIT CO,FIT CO,kept (rare name),1
+GIANT SEEK 3,GIANT SEEK 3,kept (rare name),1
+AUTO BIKE,AUTO BIKE,kept (rare name),1
+GREENMOTO,GREENMOTO,kept (rare name),1
+STORK,STORK,kept (rare name),1
+FEXIE,FEXIE,kept (rare name),1
+APEGO,APEGO,kept (rare name),1
+CULT,CULT,kept (no match),1
+PEGAUS,PEGAUS,kept (rare name),1
+KOTTER,KOTTER,kept (rare name),1
+STATE BICYCLE,STATE BICYCLE,kept (rare name),1
+DLO,DLO,kept (no match),1
+FAT BOY,FAT BOY,kept (rare name),1
+PEDICAB,PEDICAB,kept (rare name),1
+CAMAROWTI,CAMAROWTI,kept (rare name),1
+SUPER 6,SUPER 6,kept (rare name),1
+CYCLOCROSS,CYCLOCROSS,kept (rare name),1
+LOUIS GARDINER,LOUIS GARDINER,kept (rare name),1
+NOVARA,NOVARA,kept (rare name),1
+SO,SO,kept (no match),1
+JAMES,JAMES,kept (rare name),1
+BABYLON,BABYLON,kept (rare name),1
+BYRON BIKES,BYRON BIKES,kept (rare name),1
+SM,SM,kept (no match),1
+WETHEPEOPLE,WETHEPEOPLE,kept (rare name),1
+IRO,IRON HORSE,unique prefix,1
+NEO,NEO,kept (no match),1
+BIRIA,BIRIA,kept (rare name),1
+ELEGANCE,ELEGANCE,kept (rare name),1
+RHINO,RHINO,kept (rare name),1
+RICKSAW,RICKSAW,kept (rare name),1
+DAYBAK,DAYBAK,kept (rare name),1
+GEAX,GEAX,kept (no match),1
+QUICK,QUICK,kept (rare name),1
+GREENSPEED,GREENSPEED,kept (rare name),1
+SPORT VELO,SPORT VELO,kept (rare name),1
+FELT SIX,FELT SIX,kept (rare name),1
+MAD CAT,MAD CAT,kept (rare name),1
+MADCAT,MADCAT,kept (rare name),1
+MOSKINO,MOSKINO,kept (rare name),1
+OPUS TRITON,OPUS TRITON,kept (rare name),1
+ROSSIGNOL,ROSSIGNOL,kept (rare name),1
+GIMELLI,GIMELLI,kept (rare name),1
+BT WIN,BT WIN,kept (rare name),1
+KNIFE,KNIFE,kept (rare name),1
+CARVER,CARVER,kept (rare name),1
+PURE CYCLE,PURE CYCLE,kept (rare name),1
+SCWHINN,SCWHINN,kept (rare name),1
+METRO 10,METRO 10,kept (rare name),1
+KMS,KMS,kept (no match),1
+XTRA CYCLE,XTRA CYCLE,kept (rare name),1
+ELECTRA BIKE,ELECTRA BIKE,kept (rare name),1
+NROCO,NROCO,kept (rare name),1
+GIANT REVOLT 1,GIANT REVOLT 1,kept (rare name),1
+MARK GARNEAU,MARK GARNEAU,kept (rare name),1
+DARTMOOR,DARTMOOR,kept (rare name),1
+HUMMER,HUMMER,kept (rare name),1
+BIKESHARE,BIKESHARE,kept (rare name),1
+EVOLUTION,EVOLUTION,kept (rare name),1
+VITANO,VITANO,kept (rare name),1
+ACHIELLE,ACHIELLE,kept (rare name),1
+ENNO,ENNO,kept (no match),1
+KHS GRITT,KHS GRITT,kept (rare name),1
+DIANCHI,DIANCHI,kept (rare name),1
+ZANAY,ZANAY,kept (rare name),1
+TO BE CALLED IN,TO BE CALLED IN,kept (rare name),1
+EVIAN,EVIAN,kept (rare name),1
+GENNIX,GENNIX,kept (rare name),1
+GO,GOTRAX,unique prefix,1
+GT AIRSTREAM,GT AIRSTREAM,kept (rare name),1
+WTB,WTB,kept (no match),1
+PURE,PURE,kept (no match),1
+GEMILLI,GEMILLI,kept (rare name),1
+EVIL,EVIL,kept (no match),1
+DIAGORA,DIAGORA,kept (rare name),1
+CADEX,CADEX,kept (rare name),1
+BIRZY,BIRZY,kept (rare name),1
+YAMAHA,YAMAHA,kept (rare name),1
+WHISPER,WHISPER,kept (rare name),1
+DOLCEVITA,DOLCEVITA,kept (rare name),1
+VANMOOF,VANMOOF,kept (rare name),1
+B BREEZER,B BREEZER,kept (rare name),1
+CRITICAL CYCLE,CRITICAL CYCLE,kept (rare name),1
+ROADMASTER,ROADMASTER,kept (rare name),1
+FSA,FSA,kept (no match),1
+GXL GOTRAX,GXL GOTRAX,kept (rare name),1
+GLOBAL,GLOBAL,kept (rare name),1
+EURO,EURO,kept (no match),1
+NORVO,NORVO,kept (rare name),1
+PROCTOR,PROCTOR,kept (rare name),1
+ITALIO,ITALIO,kept (rare name),1
+GYROPOPTERS,GYROPOPTERS,kept (rare name),1
+TNG,TNG,kept (no match),1
+CULOMBS,CULOMBS,kept (rare name),1
+SHADOW,SHADOW,kept (rare name),1
+INFINITE PLUS,INFINITE PLUS,kept (rare name),1
+XRANGER,XRANGER,kept (rare name),1
+MAYMAK,MAYMAK,kept (rare name),1
+TORONTO BIKE,TORONTO BIKE,kept (rare name),1
+AUTHOR,AUTHOR,kept (rare name),1
+MARINOMI,MARINOMI,kept (rare name),1
+JAMISON,JAMISON,kept (rare name),1
+UNO,UNO,kept (no match),1
+ZBH3,ZBH3,kept (no match),1
+JOURNEYMAN,JOURNEYMAN,kept (rare name),1
+AMO,AMO,kept (no match),1
+SPECIAL Z,SPECIAL Z,kept (rare name),1
+TOBA,TOBA,kept (no match),1
+WILIER,WILIER,kept (rare name),1
+GOPOWER,GOPOWER,kept (rare name),1
+MOSKOW,MOSKOW,kept (rare name),1
+AGGRESSOR,AGGRESSOR,kept (rare name),1
+JAMESON,JAMESON,kept (rare name),1
+NARIN,NARIN,kept (rare name),1
+TAOTAO,TAOTAO,kept (rare name),1
+ZIPPER,ZIPPER,kept (rare name),1
+NAKANARA,NAKANARA,kept (rare name),1
+META,META,kept (no match),1
+SHEMANO,SHEMANO,kept (rare name),1
+CCM PRAGUE,CCM PRAGUE,kept (rare name),1
+BALLAD 56,BALLAD 56,kept (rare name),1
+GIANT ESCAPE 1,GIANT ESCAPE 1,kept (rare name),1
+RMB,RMB,kept (no match),1
+MCN,MCN,kept (no match),1
+NORTHLOCK,NORTHLOCK,kept (rare name),1
+SIRRUSCOMP,SIRRUSCOMP,kept (rare name),1
+DOHAN,DOHAN,kept (rare name),1
+VITESS,VITESS,kept (rare name),1
+MOTO BE,MOTO BE,kept (rare name),1
+VCO,VCO,kept (no match),1
+VERMONT,VERMONT,kept (rare name),1
+DUAL PED,DUAL PED,kept (rare name),1
+BONELLI,BONELLI,kept (rare name),1
+ZENGBU,ZENGBU,kept (rare name),1
+DJ CITY,DJ CITY,kept (rare name),1
+GULU,GULU,kept (no match),1
+XINLAIKE,XINLAIKE,kept (rare name),1
+CTM,CTM,kept (no match),1
+MERCANE,MERCANE,kept (rare name),1
+RADPOWERBIKES,RADPOWERBIKES,kept (rare name),1
+VITUS,VITUS,kept (rare name),1
+ALIGHT,ALIGHT,kept (rare name),1
+ENO,ENO,kept (no match),1
+DIAMON,DIAMON,kept (rare name),1
+DAHONE,DAHONE,kept (rare name),1
+VAYMAK,VAYMAK,kept (rare name),1
+NORCLE,NORCLE,kept (rare name),1
+GAMMA VISION,GAMMA VISION,kept (rare name),1
+EZRIDERS,EZRIDERS,kept (rare name),1
+MACNIEL,MACNIEL,kept (rare name),1
+CAMION,CAMION,kept (rare name),1
+SONDORS,SONDORS,kept (rare name),1
+TAKARA,TAKARA,kept (rare name),1
+DIRECT JUMP,DIRECT JUMP,kept (rare name),1
+NORCO BFR4,NORCO BFR4,kept (rare name),1
+CANNONDALR,CANNONDALR,kept (rare name),1
+CODEX,CODEX,kept (rare name),1
+COLANGO,COLANGO,kept (rare name),1
+CAMBER,CAMBER,kept (rare name),1
+BROOKLYN,BROOKLYN,kept (rare name),1
+CINELLI VIGOREL,CINELLI VIGOREL,kept (rare name),1
+BEECH CRUISER,BEECH CRUISER,kept (rare name),1
+DIVERGEV,DIVERGEV,kept (rare name),1
+GHETTO,GHETTO,kept (rare name),1
+GT PANTERA,GT PANTERA,kept (rare name),1
+GT AVALANCHE,GT AVALANCHE,kept (rare name),1
+ELECTRA FADA,ELECTRA FADA,kept (rare name),1
+ALIBI,ALIBI,kept (rare name),1
+ROUBAIX,ROUBAIX,kept (rare name),1
+SILVER SPRING,SILVER SPRING,kept (rare name),1
+TTC TRAUSEO,TTC TRAUSEO,kept (rare name),1
+SUPER,SUPER,kept (rare name),1
+MOTOBIKE,MOTOBIKE,kept (rare name),1
+DAMA,DAMA,kept (no match),1
+MERRIN BICYCLE,MERRIN BICYCLE,kept (rare name),1
+BERIA,BERIA,kept (rare name),1
+TREK4100,TREK4100,kept (rare name),1
+LUNIS,LUNIS,kept (rare name),1
+TURCO,TURCO,kept (rare name),1
+RALEIGT,RALEIGT,kept (rare name),1
+ASCOTT,ASCOTT,kept (rare name),1
+TIAN NE NG,TIAN NE NG,kept (rare name),1
+BRIDGESTONE,BRIDGESTONE,kept (rare name),1
+GR1ND,GR1ND,kept (rare name),1
+TRAK,TRAK,kept (no match),1
+GTA EBIKE,GTA EBIKE,kept (rare name),1
+NIXON,NIXON,kept (rare name),1
+LBS1,LBS1,kept (no match),1
+TEO,TEO,kept (no match),1
+ROUBAUX,ROUBAUX,kept (rare name),1
+VERDE,VERDE,kept (rare name),1
+GREEN BIKE,GREEN BIKE,kept (rare name),1
+DYNAMO,DYNAMO,kept (rare name),1
+KINK,KINK,kept (no match),1
+URBANIT,URBANIT,kept (rare name),1
+NIRVE,NIRVE,kept (rare name),1
+MED,MED,kept (no match),1
+WUDI,WUDI,kept (no match),1
+AGTA,AGTA,kept (no match),1
+JAMIES,JAMIES,kept (rare name),1
+CYCLING,CYCLING,kept (rare name),1
+CYCLE MANIA,CYCLE MANIA,kept (rare name),1
+ATALA,ATALA,kept (rare name),1
+TRAVEL SCOOT,TRAVEL SCOOT,kept (rare name),1
+MARIN SC HYPR,MARIN SC HYPR,kept (rare name),1
+MARTIN,MARTIN,kept (rare name),1
+SOHO,SOHO,kept (no match),1
+MOTORINA,MOTORINA,kept (rare name),1
+KINDHUMAN,KINDHUMAN,kept (rare name),1
+DAYMAR,DAYMAR,kept (rare name),1
+FELTS,FELTS,kept (rare name),1
+E MOTION,E MOTION,kept (rare name),1
+SPECIALIST,SPECIALIST,kept (rare name),1
+LEJUNE,LEJUNE,kept (rare name),1
+DEL SOL PROJEKT,DEL SOL PROJEKT,kept (rare name),1
+MANITOU,MANITOU,kept (rare name),1
+CANADIANA,CANADIANA,kept (rare name),1
+TRIBE,TRIBE,kept (rare name),1
+DDOREL INDUSTRY,DDOREL INDUSTRY,kept (rare name),1
+FAHRRAD,FAHRRAD,kept (rare name),1
+EURO MINI ZIZO,EURO MINI ZIZO,kept (rare name),1
+GRAVITY BLADE,GRAVITY BLADE,kept (rare name),1
+CRITICIAL CYCLE,CRITICIAL CYCLE,kept (rare name),1
+XIOMI,XIOMI,kept (rare name),1
+AMIRIN,AMIRIN,kept (rare name),1
+SCWINN,SCWINN,kept (rare name),1
+TRANSEO,TRANSEO,kept (rare name),1
+REAR,REAR,kept (no match),1
+BARE,BARE,kept (no match),1
+STROMMER,STROMMER,kept (rare name),1
+MOVELLO,MOVELLO,kept (rare name),1
+VOLT BIKE,VOLT BIKE,kept (rare name),1
+OPUS SPARK,OPUS SPARK,kept (rare name),1
+KNIU,KNIU,kept (no match),1
+TEC,TEC,kept (no match),1
+SUBROSA,SUBROSA,kept (rare name),1
+COLUMBIA,COLUMBIA,kept (rare name),1
+JHOHT,JHOHT,kept (rare name),1
+TRIBAL,TRIBAL,kept (rare name),1
+BLUE ICE,BLUE ICE,kept (rare name),1
+ARGON,ARGON,kept (rare name),1
+SPEADWAY,SPEADWAY,kept (rare name),1
+CHWINN,CHWINN,kept (rare name),1
+KILIMINJARO,KILIMINJARO,kept (rare name),1
+BIKTRIX,BIKTRIX,kept (rare name),1
+BATAVUS FRYSLYN,BATAVUS FRYSLYN,kept (rare name),1
+KRANKED,KRANKED,kept (rare name),1
+SAVAT,SAVAT,kept (rare name),1
+RETRO SPEC,RETRO SPEC,kept (rare name),1
+VENTURA,VENTURA,kept (rare name),1
+AZ SOURCES,AZ SOURCES,kept (rare name),1
+5TH WHEEL,5TH WHEEL,kept (rare name),1

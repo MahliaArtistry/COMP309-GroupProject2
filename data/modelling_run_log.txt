@@ -1,0 +1,148 @@
+﻿Rows loaded: 41,411
+After keeping 2014 onwards: 41,352
+After removing UNKNOWN status: 40,700
+RECOVERED                  not recovered  recovered  recovery_%
+PRIMARY_OFFENCE                                                
+found / possession record             58         78        57.4
+theft report                       40236        328         0.8
+After removing found/possession records: 40,564 rows, 328 recovered (0.81%)
+Missing values BEFORE filling (filled inside the pipeline):
+                   missing  missing_%
+BIKE_MAKE             7014      17.29
+LOG_BIKE_COST         4091      10.09
+BIKE_COLOUR           3495       8.62
+BIKE_GEARS            2788       6.87
+NEIGHBOURHOOD_158      364       0.90
+LOCATION_TYPE          237       0.58
+                    count     mean   std      min      25%      50%      75%      max
+LOG_BIKE_COST     36473.0     6.57  0.89     0.69     6.11     6.55     7.09     9.62
+BIKE_GEARS        37776.0    12.93  9.00     0.00     5.00    12.00    21.00    30.00
+SPEED_IS_KMH      40564.0     0.03  0.17     0.00     0.00     0.00     0.00     1.00
+OCC_HOUR          40564.0    13.31  6.52     0.00     9.00    14.00    18.00    23.00
+HOUR_SIN          40564.0    -0.23  0.66    -1.00    -0.87    -0.26     0.26     1.00
+HOUR_COS          40564.0    -0.08  0.71    -1.00    -0.71    -0.26     0.71     1.00
+OCC_YEAR          40564.0  2019.41  3.44  2014.00  2017.00  2019.00  2022.00  2026.00
+LOG_REPORT_DELAY  40564.0     1.03  1.14     0.00     0.00     0.69     1.61     8.20
+Number of different values per category:
+                   unique values
+PREMISES_TYPE                  7
+LOCATION_TYPE                 47
+NEIGHBOURHOOD_158            158
+BIKE_TYPE                     13
+BIKE_MAKE                   1280
+BIKE_COLOUR                  262
+OCC_MONTH                     12
+OCC_DOW                        7
+        rows  recovered  recovered_%  police_reports
+train  32475        273         0.84           29242
+test    8089         55         0.68            7316
+              feature      type            test  p_value  effect_size  mutual_info  significant
+0           BIKE_MAKE  category      chi-square  0.00000      0.26606      0.00655         True
+1   NEIGHBOURHOOD_158  category      chi-square  0.00047      0.08297      0.00260         True
+2         BIKE_COLOUR  category      chi-square  0.00003      0.10210      0.00177         True
+3            OCC_YEAR    number  Mann-Whitney U  0.00000      0.18651      0.00173         True
+4       LOCATION_TYPE  category      chi-square  0.00087      0.05025      0.00109         True
+5        SPEED_IS_KMH    number  Mann-Whitney U  0.01667      0.02492      0.00089         True
+6          BIKE_GEARS    number  Mann-Whitney U  0.31538      0.03605      0.00074        False
+7            HOUR_SIN    number  Mann-Whitney U  0.17853      0.04714      0.00062        False
+8    LOG_REPORT_DELAY    number  Mann-Whitney U  0.00001      0.15399      0.00061         True
+9       LOG_BIKE_COST    number  Mann-Whitney U  0.00342      0.11836      0.00047         True
+10          OCC_MONTH  category      chi-square  0.00099      0.03104      0.00042         True
+11          BIKE_TYPE  category      chi-square  0.16309      0.02265      0.00026        False
+12           OCC_HOUR    number  Mann-Whitney U  0.24535      0.04071      0.00020        False
+13      PREMISES_TYPE  category      chi-square  0.14378      0.01717      0.00018        False
+14            OCC_DOW  category      chi-square  0.87120      0.00873      0.00004        False
+15           HOUR_COS    number  Mann-Whitney U  0.29958      0.03634      0.00000        False
+                                                n_features  roc_auc  average_precision  recall      f1
+Place only (premises, location, neighbourhood)           3   0.5026             0.0100  0.3829  0.0151
+Bike only (type, make, colour, cost, gears)              6   0.6228             0.0144  0.5206  0.0269
+Time only (hour, month, day, year, delay)                7   0.5984             0.0164  0.5322  0.0220
+Bike + time                                             13   0.6364             0.0175  0.4783  0.0265
+Significant features only (p < 0.05)                     9   0.5828             0.0144  0.3846  0.0243
+All features                                            16   0.5801             0.0135  0.3611  0.0237
+
+Selected feature set: Bike + time
+Features: ['BIKE_TYPE', 'BIKE_MAKE', 'BIKE_COLOUR', 'OCC_MONTH', 'OCC_DOW', 'LOG_BIKE_COST', 'BIKE_GEARS', 'SPEED_IS_KMH', 'OCC_HOUR', 'HOUR_SIN', 'HOUR_COS', 'OCC_YEAR', 'LOG_REPORT_DELAY']
+Before encoding: 13 columns  ->  after encoding: 151 columns
+   cat__BIKE_TYPE_BM  cat__BIKE_TYPE_EL  cat__BIKE_TYPE_FO  cat__BIKE_TYPE_MT  cat__BIKE_TYPE_OT  cat__BIKE_TYPE_RC  cat__BIKE_TYPE_RG  cat__BIKE_TYPE_SC  \
+0                0.0                0.0                0.0                1.0                0.0                0.0                0.0                0.0   
+1                0.0                0.0                0.0                0.0                1.0                0.0                0.0                0.0   
+2                0.0                0.0                0.0                1.0                0.0                0.0                0.0                0.0   
+3                0.0                0.0                0.0                1.0                0.0                0.0                0.0                0.0   
+4                0.0                0.0                0.0                1.0                0.0                0.0                0.0                0.0   
+
+   cat__BIKE_TYPE_TO  cat__BIKE_TYPE_TR  cat__BIKE_TYPE_infrequent_sklearn  cat__BIKE_MAKE_AMEG  
+0                0.0                0.0                                0.0                  0.0  
+1                0.0                0.0                                0.0                  0.0  
+2                0.0                0.0                                0.0                  0.0  
+3                0.0                0.0                                0.0                  0.0  
+4                0.0                0.0                                0.0                  0.0  
+Standardised numbers now have mean ~0 and std ~1:
+                       mean  std
+num__LOG_BIKE_COST     -0.0  1.0
+num__BIKE_GEARS         0.0  1.0
+num__SPEED_IS_KMH      -0.0  1.0
+num__OCC_HOUR           0.0  1.0
+num__HOUR_SIN          -0.0  1.0
+num__HOUR_COS           0.0  1.0
+num__OCC_YEAR          -0.0  1.0
+num__LOG_REPORT_DELAY   0.0  1.0
+Training class counts: {np.int64(0): np.int64(32202), np.int64(1): np.int64(273)}
+                      roc_auc  average_precision  recall      f1
+None                   0.6627             0.0209  0.0000  0.0000
+Class weights          0.6364             0.0175  0.4783  0.0265
+Random oversampling    0.6358             0.0173  0.4866  0.0268
+Random undersampling   0.6415             0.0158  0.6055  0.0255
+SMOTE                  0.6280             0.0166  0.4849  0.0276
+                   Original  Random oversampling  Random undersampling  SMOTE
+not recovered (0)     32202                32202                   273  32202
+recovered (1)           273                32202                   273  32202
+
+Selected imbalance strategy: Random undersampling
+{
+  "selected_features": [
+    "BIKE_TYPE",
+    "BIKE_MAKE",
+    "BIKE_COLOUR",
+    "OCC_MONTH",
+    "OCC_DOW",
+    "LOG_BIKE_COST",
+    "BIKE_GEARS",
+    "SPEED_IS_KMH",
+    "OCC_HOUR",
+    "HOUR_SIN",
+    "HOUR_COS",
+    "OCC_YEAR",
+    "LOG_REPORT_DELAY"
+  ],
+  "categorical": [
+    "BIKE_TYPE",
+    "BIKE_MAKE",
+    "BIKE_COLOUR",
+    "OCC_MONTH",
+    "OCC_DOW"
+  ],
+  "numeric": [
+    "LOG_BIKE_COST",
+    "BIKE_GEARS",
+    "SPEED_IS_KMH",
+    "OCC_HOUR",
+    "HOUR_SIN",
+    "HOUR_COS",
+    "OCC_YEAR",
+    "LOG_REPORT_DELAY"
+  ],
+  "feature_set": "Bike + time",
+  "imbalance_strategy": "Random undersampling",
+  "random_state": 42,
+  "rows_train": 32475,
+  "rows_test": 8089,
+  "recovered_rate_train": 0.00841
+}
+KEY FINDINGS - DATA MODELLING
+1. Modelling rows: 40,564 (328 recovered = 0.81%).
+2. Removed UNKNOWN status and 136 'found / possession' records (PRIMARY_OFFENCE leaks the answer).
+3. Feature set chosen: Bike + time (13 features) - CV ROC-AUC 0.636.
+4. Most informative feature (mutual information): BIKE_MAKE.
+5. Imbalance strategy chosen: Random undersampling - CV ROC-AUC 0.641, recall 0.606.
+6. Without any imbalance handling recall is 0.000 -> the model would almost never predict a recovery.

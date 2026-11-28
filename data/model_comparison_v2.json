@@ -1,0 +1,183 @@
+{
+ "data": {
+  "train": 32246,
+  "train_recovered": 246,
+  "test": 8024,
+  "test_recovered": 48,
+  "features": [
+   "BIKE_TYPE",
+   "BIKE_MAKE",
+   "BIKE_COLOUR",
+   "OCC_MONTH",
+   "OCC_DOW",
+   "LOG_BIKE_COST",
+   "BIKE_GEARS",
+   "SPEED_IS_KMH",
+   "OCC_HOUR",
+   "HOUR_SIN",
+   "HOUR_COS",
+   "OCC_YEAR",
+   "LOG_REPORT_DELAY",
+   "MULTI_COLOUR",
+   "HOUR_IS_DEFAULT"
+  ]
+ },
+ "cv": [
+  {
+   "model": "Logistic Regression",
+   "cv_ap": 0.016944023171785217,
+   "cv_roc_auc": 0.615628154125462,
+   "cv_roc_auc_std": 0.03498161796514736,
+   "settings": {
+    "C": 1.0,
+    "class_weight": null,
+    "resample": "passthrough"
+   }
+  },
+  {
+   "model": "Logistic Regression (selected)",
+   "cv_ap": 0.01956252217824577,
+   "cv_roc_auc": 0.6483687513007748,
+   "cv_roc_auc_std": 0.007447502110276188,
+   "settings": {
+    "C": 0.1,
+    "class_weight": null,
+    "resample": "passthrough"
+   }
+  },
+  {
+   "model": "Decision Tree",
+   "cv_ap": 0.012403304914724612,
+   "cv_roc_auc": 0.5983322276562275,
+   "cv_roc_auc_std": 0.02330350214800107,
+   "settings": {
+    "class_weight": "balanced",
+    "criterion": "entropy",
+    "max_depth": 8,
+    "min_samples_leaf": 50,
+    "resample": "passthrough"
+   }
+  },
+  {
+   "model": "Random Forest",
+   "cv_ap": 0.02471004543948431,
+   "cv_roc_auc": 0.6155191987966624,
+   "cv_roc_auc_std": 0.014933232365788944,
+   "settings": {
+    "class_weight": null,
+    "max_depth": 12,
+    "min_samples_leaf": 50,
+    "resample": "passthrough"
+   }
+  }
+ ],
+ "test": [
+  {
+   "model": "Logistic Regression",
+   "threshold": 0.035671416018180926,
+   "accuracy": 0.9839232303090728,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "roc_auc": 0.5975125898528919,
+   "roc_lo": 0.5133784208138812,
+   "roc_hi": 0.6786956959416575,
+   "average_precision": 0.009946691669189909,
+   "top10_found": 9,
+   "TN": 7895,
+   "FP": 81,
+   "FN": 48,
+   "TP": 0
+  },
+  {
+   "model": "Logistic Regression (selected)",
+   "threshold": 0.018296414743142815,
+   "accuracy": 0.9589980059820539,
+   "precision": 0.01384083044982699,
+   "recall": 0.08333333333333333,
+   "f1": 0.02373887240356083,
+   "roc_auc": 0.5829702649615514,
+   "roc_lo": 0.49789980381975973,
+   "roc_hi": 0.6629788815789438,
+   "average_precision": 0.013435467335158977,
+   "top10_found": 10,
+   "TN": 7691,
+   "FP": 285,
+   "FN": 44,
+   "TP": 4
+  },
+  {
+   "model": "Decision Tree",
+   "threshold": 0.7210259301014657,
+   "accuracy": 0.9169990029910269,
+   "precision": 0.0171875,
+   "recall": 0.22916666666666666,
+   "f1": 0.03197674418604651,
+   "roc_auc": 0.6101063607489134,
+   "roc_lo": 0.5262350057570835,
+   "roc_hi": 0.6907563894481952,
+   "average_precision": 0.010074743902575014,
+   "top10_found": 11,
+   "TN": 7347,
+   "FP": 629,
+   "FN": 37,
+   "TP": 11
+  },
+  {
+   "model": "Random Forest",
+   "threshold": 0.018515862984900554,
+   "accuracy": 0.9849202392821536,
+   "precision": 0.025974025974025976,
+   "recall": 0.041666666666666664,
+   "f1": 0.032,
+   "roc_auc": 0.646304799816115,
+   "roc_lo": 0.5692088477576104,
+   "roc_hi": 0.7208300003137716,
+   "average_precision": 0.013256341579524555,
+   "top10_found": 9,
+   "TN": 7901,
+   "FP": 75,
+   "FN": 46,
+   "TP": 2
+  },
+  {
+   "model": "Baseline (always 'not recovered')",
+   "threshold": 0.5,
+   "accuracy": 0.9940179461615155,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "roc_auc": 0.5,
+   "roc_lo": 0.5,
+   "roc_hi": 0.5,
+   "average_precision": 0.005982053838484547,
+   "top10_found": 3,
+   "TN": 7976,
+   "FP": 0,
+   "FN": 48,
+   "TP": 0
+  }
+ ],
+ "best": "Random Forest",
+ "paired": {
+  "a": "Random Forest",
+  "b": "Decision Tree",
+  "diff": 0.03505073680974705,
+  "lo": -0.057018948688571915,
+  "hi": 0.12910983835126383,
+  "significant": false
+ },
+ "unknown_sensitivity": {
+  "added_rows": 154,
+  "roc_auc": 0.6402606256268806,
+  "ap": 0.019531944975951916,
+  "baseline_roc_auc": 0.646304799816115
+ },
+ "cost_flag": {
+  "roc_auc_with_flag": 0.6697214037947176,
+  "ap_with_flag": 0.03440327703248558,
+  "roc_auc_without": 0.646304799816115,
+  "test_blank_recovery_pct": 3.2911392405063293,
+  "test_given_recovery_pct": 0.45877572421025037
+ }
+}

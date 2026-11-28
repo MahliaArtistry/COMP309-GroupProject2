@@ -1,0 +1,51 @@
+﻿Selected features (13): ['BIKE_TYPE', 'BIKE_MAKE', 'BIKE_COLOUR', 'OCC_MONTH', 'OCC_DOW', 'LOG_BIKE_COST', 'BIKE_GEARS', 'SPEED_IS_KMH', 'OCC_HOUR', 'HOUR_SIN', 'HOUR_COS', 'OCC_YEAR', 'LOG_REPORT_DELAY']
+Train: 32,475 rows, 273 recovered | Test: 8,089 rows, 55 recovered
+
+Tuning Logistic Regression ...
+  best CV AP = 0.0217, CV ROC-AUC = 0.6666
+  best settings: {'model__C': 0.01, 'model__class_weight': 'balanced', 'resample': 'passthrough'}
+
+Tuning Decision Tree ...
+  best CV AP = 0.0135, CV ROC-AUC = 0.5761
+  best settings: {'model__class_weight': None, 'model__criterion': 'entropy', 'model__max_depth': 8, 'model__min_samples_leaf': 20, 'resample': 'passthrough'}
+
+Tuning Random Forest ...
+  best CV AP = 0.0281, CV ROC-AUC = 0.6743
+  best settings: {'model__class_weight': 'balanced_subsample', 'model__max_depth': None, 'model__min_samples_leaf': 20, 'resample': 'passthrough'}
+                    cv_average_precision cv_roc_auc                                      best_settings
+Logistic Regression             0.021735   0.666644  {'model__C': 0.01, 'model__class_weight': 'bal...
+Decision Tree                   0.013457   0.576085  {'model__class_weight': None, 'model__criterio...
+Random Forest                   0.028096   0.674263  {'model__class_weight': 'balanced_subsample', ...
+Logistic Regression  threshold = 0.8071  (out-of-fold F1 = 0.0515)
+Decision Tree        threshold = 0.0287  (out-of-fold F1 = 0.0358)
+Random Forest        threshold = 0.4425  (out-of-fold F1 = 0.0494)
+Recommended model (best cross-validated average precision): Random Forest
+                                   threshold_value  accuracy  precision  recall      f1  roc_auc  average_precision    TN   FP  FN  TP
+model                                                                                                                                 
+Baseline (always 'not recovered')           0.5000    0.9932     0.0000  0.0000  0.0000   0.5000             0.0068  8034    0  55   0
+Logistic Regression                         0.8071    0.9802     0.0093  0.0182  0.0123   0.6504             0.0131  7928  106  54   1
+Decision Tree                               0.0287    0.9599     0.0109  0.0545  0.0182   0.6170             0.0129  7762  272  52   3
+Random Forest                               0.4425    0.9829     0.0440  0.0727  0.0548   0.6718             0.0200  7947   87  51   4
+Same models at the standard 0.5 threshold:
+                                   threshold_value  accuracy  precision  recall      f1  roc_auc  average_precision    TN    FP  FN  TP
+model                                                                                                                                  
+Baseline (always 'not recovered')              0.5    0.9932     0.0000  0.0000  0.0000   0.5000             0.0068  8034     0  55   0
+Logistic Regression                            0.5    0.6913     0.0116  0.5273  0.0227   0.6504             0.0131  5563  2471  26  29
+Decision Tree                                  0.5    0.9932     0.0000  0.0000  0.0000   0.6170             0.0129  8034     0  55   0
+Random Forest                                  0.5    0.9909     0.0000  0.0000  0.0000   0.6718             0.0200  8015    19  55   0
+Recovered rate in the test data (AP of random guessing): 0.0068
+Saved Random Forest to E:\COMP309\Group Project\api\model.pkl (7.2 MB)
+    EVENT_UNIQUE_ID   BIKE_MAKE BIKE_TYPE  BIKE_COST     STATUS  probability_recovered prediction
+48   GO-20141969226       OTHER        SC      150.0  RECOVERED                 0.2986   UNLIKELY
+182  GO-20142332096    URBANITE        OT        NaN  RECOVERED                 0.4208   UNLIKELY
+0    GO-20141281947       MIELE        RG      200.0     STOLEN                 0.2565   UNLIKELY
+1    GO-20141318032  SUPERCYCLE        OT      400.0     STOLEN                 0.3802   UNLIKELY
+2    GO-20149000445          UK        RG     2000.0     STOLEN                 0.2453   UNLIKELY
+Reloaded model gives identical predictions: True
+KEY FINDINGS - MODEL BUILDING AND EVALUATION
+1. Three models tuned with grouped 5-fold cross-validation: Logistic Regression, Decision Tree, Random Forest.
+2. Recommended model: Random Forest (best cross-validated average precision 0.0281).
+3. On the unseen test data: ROC-AUC 0.672, AP 0.0200 (2.9x random guessing).
+4. At threshold 0.443 it finds 4 of 55 recovered bikes (recall 7.3%) with 87 false alarms (precision 4.4%).
+5. The baseline is 99.3% accurate but finds 0 recovered bikes -> accuracy is the wrong measure for this problem.
+6. Recovery is hard to predict from the report alone: the models rank bikes better than chance, but individual predictions are unreliable.
