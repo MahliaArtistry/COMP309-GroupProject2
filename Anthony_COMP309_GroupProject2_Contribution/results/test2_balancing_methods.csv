@@ -1,0 +1,11 @@
+method,model,roc_auc,recall,precision,roc_auc_std
+No balancing,Logistic Regression,0.6788,0.0,0.0,0.0235
+No balancing,Random Forest,0.7313,0.0,0.0,0.0131
+Class weights,Logistic Regression,0.6959,0.5794,0.0184,0.0125
+Class weights,Random Forest,0.7408,0.1153,0.3019,0.0047
+Random under-sampling,Logistic Regression,0.6519,0.6386,0.0157,0.0132
+Random under-sampling,Random Forest,0.6815,0.6168,0.017,0.0072
+Random over-sampling,Logistic Regression,0.6961,0.5888,0.0188,0.0117
+Random over-sampling,Random Forest,0.7347,0.1246,0.2612,0.0051
+SMOTE (our choice),Logistic Regression,0.6905,0.5296,0.0182,0.0141
+SMOTE (our choice),Random Forest,0.7398,0.1558,0.1502,0.0092
