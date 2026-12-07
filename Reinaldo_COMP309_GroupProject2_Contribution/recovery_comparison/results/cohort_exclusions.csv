@@ -1,0 +1,7 @@
+step,rows,events,recovered,stolen,unknown
+Raw snapshot,41411,37224,407,40350,654
+Occurrence year 2014 onward,41352,37173,406,40294,652
+Known outcome,40700,36664,406,40294,0
+Nonblank event ID,40700,36664,406,40294,0
+Full known-outcome cohort after exact deduplication,40197,36664,401,39796,0
+Primary theft-report proxy,39771,36310,290,39481,0

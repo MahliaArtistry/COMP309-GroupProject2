@@ -3,6 +3,10 @@
 Goal: predict whether a stolen bike will be **recovered** (returned) using the
 Toronto Police Service "Bicycle Thefts" open data.
 
+The four-contributor recovery comparison, including the Spyder entry point,
+frozen event splits and report, is in
+[Reinaldo's recovery comparison](Reinaldo_COMP309_GroupProject2_Contribution/recovery_comparison/README.md).
+
 ## Files
 
 | File | Purpose |

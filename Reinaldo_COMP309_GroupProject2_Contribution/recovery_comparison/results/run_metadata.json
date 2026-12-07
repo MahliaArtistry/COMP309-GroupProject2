@@ -1,0 +1,18 @@
+{
+  "bootstrap_draws": 1500,
+  "candidate_count": 55,
+  "dataset_sha256": "0f3f225bf9407b23063bf4e59a11389e82b3809c3626f999f16a3fe623e7f988",
+  "event_manifest_sha256": "30a88a4777d303fd940b8cad5b8b73e161d273f66e48fdbc6e9e607a1c25e985",
+  "packages": {
+    "imbalanced-learn": "0.14.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "sklearn-compat": "0.1.6",
+    "threadpoolctl": "3.7.0"
+  },
+  "python": "3.12.16",
+  "test_used_for_selection": false
+}

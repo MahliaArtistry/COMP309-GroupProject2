@@ -1,0 +1,36 @@
+column,decision
+OBJECTID,Deduplication and label-independent tie handling only
+EVENT_UNIQUE_ID,Grouping and audit only
+OCC_DATE,Only used to derive report-time delay in the main analyses
+OCC_YEAR,Report-available feature with possible record revisions
+OCC_MONTH,Report-available feature with possible record revisions
+OCC_DOW,Report-available feature with possible record revisions
+OCC_DAY,"Excluded: redundant, administrative, or location code"
+OCC_DOY,"Excluded: redundant, administrative, or location code"
+OCC_HOUR,Report-available feature with possible record revisions
+REPORT_DATE,Only used to derive report-time delay in the main analyses
+REPORT_YEAR,"Excluded: redundant, administrative, or location code"
+REPORT_MONTH,"Excluded: redundant, administrative, or location code"
+REPORT_DOW,"Excluded: redundant, administrative, or location code"
+REPORT_DAY,"Excluded: redundant, administrative, or location code"
+REPORT_DOY,"Excluded: redundant, administrative, or location code"
+REPORT_HOUR,"Excluded: redundant, administrative, or location code"
+DIVISION,"Excluded: redundant, administrative, or location code"
+LOCATION_TYPE,Report-available feature with possible record revisions
+PREMISES_TYPE,Report-available feature with possible record revisions
+BIKE_MAKE,Report-available feature with possible record revisions
+BIKE_MODEL,Excluded: sparse free text and uncertain availability
+BIKE_TYPE,Report-available feature with possible record revisions
+BIKE_SPEED,Excluded: mixed units
+BIKE_COLOUR,Excluded: sparse high-cardinality codes and possible later detail entry
+BIKE_COST,Positive values log-transformed; nonpositive values treated as missing
+STATUS,Binary target only; UNKNOWN excluded
+PRIMARY_OFFENCE,Cohort proxy and leakage audit only; possible post-outcome label
+HOOD_158,"Excluded: redundant, administrative, or location code"
+NEIGHBOURHOOD_158,"Excluded: redundant, administrative, or location code"
+HOOD_140,"Excluded: redundant, administrative, or location code"
+NEIGHBOURHOOD_140,"Excluded: redundant, administrative, or location code"
+LONG_WGS84,"Excluded: redundant, administrative, or location code"
+LAT_WGS84,"Excluded: redundant, administrative, or location code"
+x,"Excluded: redundant, administrative, or location code"
+y,"Excluded: redundant, administrative, or location code"

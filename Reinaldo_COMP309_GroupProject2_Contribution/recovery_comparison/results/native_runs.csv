@@ -1,0 +1,16 @@
+author,native_model,source_path,native_holdout_rows,native_holdout_recovered,native_roc_auc,native_ap,execution,protocol_note
+Reinaldo,Logistic Regression,Reinaldo_COMP309_GroupProject2_Contribution/Reinaldo_ML_Analysis.py,8123,75,0.6015357852882703,0.0133373026657341,Completed,Source event split and validation policy.
+Reinaldo,Decision Tree,Reinaldo_COMP309_GroupProject2_Contribution/Reinaldo_ML_Analysis.py,8123,75,0.6428189198144466,0.0375966240843563,Completed,Source event split and validation policy.
+Reinaldo,Random Forest,Reinaldo_COMP309_GroupProject2_Contribution/Reinaldo_ML_Analysis.py,8123,75,0.6670692511597084,0.0440673925847413,Completed,Source event split and validation policy.
+Anthony,Random Forest,Anthony_COMP309_GroupProject2_Contribution/Student3_Random_Forest.py,8040,80,0.749,,Completed,Source row split and SMOTE. Native export contains no AP column.
+Anthony,Gradient Boosting,Anthony_COMP309_GroupProject2_Contribution/Student5_Gradient_Boosting.py,8040,80,0.7459,,Completed,Source row split and SMOTE. Native export contains no AP column.
+Anthony,Logistic Regression,Anthony_COMP309_GroupProject2_Contribution/Student1_Logistic_Regression.py,8040,80,0.7253,,Completed,Source row split and SMOTE. Native export contains no AP column.
+Anthony,Decision Tree,Anthony_COMP309_GroupProject2_Contribution/Student2_Decision_Tree.py,8040,80,0.672,,Completed,Source row split and SMOTE. Native export contains no AP column.
+Anthony,KNN,Anthony_COMP309_GroupProject2_Contribution/Student4_KNN.py,8040,80,0.6488,,Completed,Source row split and SMOTE. Native export contains no AP column.
+Sahil,Logistic Regression,src/Bicycle_Theft_Model_Building.py,8271,81,0.679,0.019,Completed,Source stratified row split uses UNKNOWN as negative. Export is rounded.
+Sahil,Decision Tree,src/Bicycle_Theft_Model_Building.py,8271,81,0.646,0.022,Completed,Source stratified row split uses UNKNOWN as negative. Export is rounded.
+Mahlia,Logistic Regression (v1),src/Bicycle_Theft_Model_Building.py,8089,55,0.6590931721999683,0.0144379746618865,Completed,Source grouped training protocol and stored prepared data.
+Mahlia,Decision Tree (v1),src/Bicycle_Theft_Model_Building.py,8089,55,0.6386210876502139,0.0203536743736591,Completed,Source grouped training protocol and stored prepared data.
+Mahlia,Random Forest (v1),src/Bicycle_Theft_Model_Building.py,8089,55,0.682878448412429,0.0144129734382498,Completed,Source grouped training protocol and stored prepared data.
+Mahlia,Random Forest + Base (v2 selection),src/Bicycle_Theft_Model_Improvement_v2.py,8024,48,0.646304799816115,0.013256341579524555,Completed with plot compatibility adjustment,Source repeated grouped CV. The untouched script scored its holdout and then failed at the integer-valued partial-dependence plotting call.
+Mahlia,Random Forest · Base (current) (v3 selection),src/Bicycle_Theft_Model_Improvement_v3.py,8024,48,0.646304799816115,0.013256341579524555,Completed,"Source repeated grouped CV, feature variants and ensemble experiments."
