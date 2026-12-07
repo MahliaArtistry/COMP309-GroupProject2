@@ -121,7 +121,11 @@ def verify(dataset, result):
                                           check_dtype=False)
             check_scores(predictions, config if subset == "validation" else metrics.to_dict("index"),
                          config, subset)
-    assert len(list((result / "figures").glob("*.png"))) == 6
+    expected_figures = {
+        "confusion_matrices", "data_quality", "dataset_cleaning", "model_comparison",
+        "paired_ap", "precision_recall", "roc", "validation_importance",
+    }
+    assert expected_figures <= {path.stem for path in (result / "figures").glob("*.png")}
     print(f"Verified {len(all_metrics)} holdout rows, all validation predictions, CV folds, and event split IDs.")
 
 

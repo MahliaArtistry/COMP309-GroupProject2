@@ -4,6 +4,8 @@ COMP309 Group Project #2 · Reinaldo's recovery comparison
 
 This study estimates how well models can rank Toronto Police Service bicycle-theft records by their recorded recovery status. It evaluates source-derived candidates from Reinaldo, Anthony, Sahil and Mahlia on the same snapshot and event-level partitions. [REPORT.md](REPORT.md) contains the results and charts. [CONTEXT.md](CONTEXT.md) records the source commits, cohort definition, data preparation and evaluation protocol.
 
+Start with [SUMMARY.md](SUMMARY.md) for the cross-validation and holdout comparison, metric leaders and final model decision.
+
 ## Data
 
 Use the Toronto Police Service **Bicycle Thefts** CSV already in the parent contribution's `data/` directory. The script verifies the exact bytes before training.
@@ -31,7 +33,7 @@ python run_comparison.py
 python verify_results.py runs/latest --compare results
 ```
 
-The tested stack is Python 3.12.16. If the input CSV is elsewhere, run `python run_comparison.py --dataset "path/to/Bicycle_Thefts_Open_Data.csv" --output runs/latest`. Pass the same `--dataset` when verifying a standalone run. A full run fits four-fold CV, trains the three analysis variants, saves six figures, and bootstraps the holdouts.
+The tested stack is Python 3.12.16. If the input CSV is elsewhere, run `python run_comparison.py --dataset "path/to/Bicycle_Thefts_Open_Data.csv" --output runs/latest`. Pass the same `--dataset` when verifying a standalone run. A full run fits four-fold CV, trains the three analysis variants, saves eight figures, and bootstraps the holdouts. The command `python figures.py results` rebuilds the model comparison and dataset cleaning charts from the saved study tables.
 
 ### Spyder
 
@@ -54,7 +56,7 @@ The Spyder console also accepts this command from the script directory.
 | `verify_results.py` | Independently checks persisted predictions, metrics, group assignments and reruns |
 | `results/` | Checked results from the published run, including compressed row-level outputs |
 | `runs/latest/` | Default destination for reproductions |
-| `CONTEXT.md`, `REPORT.md` | Methodology, lineage, results and limits |
+| `SUMMARY.md`, `CONTEXT.md`, `REPORT.md` | Complete model comparison, methodology, lineage, figures and limits |
 
 ## Reading the results
 

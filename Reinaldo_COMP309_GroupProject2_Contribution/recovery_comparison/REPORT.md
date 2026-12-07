@@ -10,6 +10,8 @@ The primary holdout contained **7,958 bicycle rows and 56 recorded recoveries**.
 
 Training CV chose 400 boosting iterations, a learning rate of 0.1 and depth 6 for Anthony's model. It chose a class-balanced 150-tree forest with depth 8 and a minimum leaf size of 10 for Reinaldo. The complete grids and selected settings are in [cv_candidates.csv](results/cv_candidates.csv) and [cv_selected.csv](results/cv_selected.csv).
 
+The [comparison summary](SUMMARY.md) joins grouped CV, validation and holdout metrics for every model and identifies the leader for each metric.
+
 ## Data and evaluation
 
 The Toronto Police Service export had 41,411 rows and 35 fields, with 407 recovered, 40,350 stolen and 654 unknown status entries before cleaning. Filtering occurrence years before 2014 removed 59 rows. Restricting to known outcomes then removed 652 rows. All remaining rows had event IDs. Exact deduplication across fields other than `OBJECTID` removed 503 rows and yielded **40,197 known-outcome** rows, 401 recovered. The primary theft-report proxy retained **39,771 rows**, 290 recovered. The 426 rows outside the proxy included 111 recoveries. Raw `PROPERTY - FOUND` alone contained 42 recovered, 19 stolen and 404 unknown rows. It and related post-outcome codes explain why offence is unsuitable as an input.
@@ -29,11 +31,17 @@ The delay-free analysis uses the exact primary rows and event assignments.
 
 The 16 model variants share identical event assignments and common input fields. Four grouped training folds evaluated 55 parameter configurations plus two baselines. Validation AP selected one model per cohort and a separate cutoff was frozen for every model before holdout scoring. Anthony's SMOTE uses only fold-training or final-training rows. The held-out class distribution is natural. The bootstrap resamples events in paired draws and gives pointwise 95% intervals. Historical source runs used their own cohorts and are recorded separately in [native_runs.csv](results/native_runs.csv).
 
+![Original and cleaned dataset row counts and class distributions for the raw, full and primary cohorts](results/figures/dataset_cleaning.png)
+
 ![Data quality and distributions](results/figures/data_quality.png)
 
 ## Primary holdout ranking
 
 All ranking metrics use the same test rows. The random baseline is one deterministic random ranking. Prevalence is the expected chance precision, and the observed random result can fluctuate with the small positive count. AP uses recall increments. The precision–recall figure expands the low-precision range on its vertical axis.
+
+![Model comparison bar charts for average precision, ROC-AUC and top 10% recall](results/figures/model_comparison.png)
+
+The dotted lines show primary-holdout prevalence for AP, 0.50 for ROC-AUC and the expected approximate 10% recall from random selection at the review budget.
 
 | Model | Validation AP | Test AP | ROC-AUC | Top 10% TP | Top precision | Top recall | Lift |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -5,6 +5,7 @@ import math
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.ticker import PercentFormatter, StrMethodFormatter
 import numpy as np
 import pandas as pd
 from sklearn.metrics import precision_recall_curve, roc_curve
@@ -17,6 +18,82 @@ COLORS = ("#185985", "#b54527", "#50804a", "#805a9a", "#bf7621", "#007f83")
 def finish(fig, path):
     fig.savefig(path, dpi=145, bbox_inches="tight", facecolor="white")
     plt.close(fig)
+
+
+def model_comparison_figure(metrics, destination):
+    ranked = metrics.loc[metrics.cohort.eq("primary")].sort_values("ap", ascending=False)
+    contributor_colors = dict(zip(("Reinaldo", "Anthony", "Sahil", "Mahlia", "Baseline"),
+                                  (*COLORS[:4], "#767676")))
+    estimators = ranked.estimator.str.replace("Histogram gradient boosting", "Histogram boosting")
+    labels = estimators.where(ranked.author.eq("Baseline"), ranked.author + " · " + estimators)
+    positions = np.arange(len(ranked))
+    colors = ranked.author.map(contributor_colors)
+    fig, axes = plt.subplots(1, 3, sharey=True, figsize=(13, 7.6), layout="constrained")
+    for ax, (metric, title, baseline, fmt) in zip(axes, (
+        ("ap", "Average precision", ranked.prevalence.iloc[0], "{:.4f}"),
+        ("roc_auc", "ROC-AUC", .5, "{:.3f}"),
+        ("top_recall", "Top 10% recall", .10, "{:.1%}"),
+    )):
+        bars = ax.barh(positions, ranked[metric], color=colors, height=.65)
+        ax.bar_label(bars, labels=[fmt.format(value) for value in ranked[metric]], padding=3, fontsize=8,
+                     bbox={"facecolor": "white", "edgecolor": "none", "pad": .6})
+        ax.axvline(baseline, color="#393d40", linestyle=":", lw=1.15)
+        limit = max(baseline, ranked[metric].max()) * 1.25
+        ax.set(title=title, xlim=(0, limit))
+        ax.xaxis.grid(True, alpha=.18)
+        ax.set_axisbelow(True)
+    axes[0].set_yticks(positions, labels, fontsize=9)
+    axes[0].invert_yaxis()
+    axes[2].xaxis.set_major_formatter(PercentFormatter(1))
+    fig.suptitle("Primary holdout results by model", fontsize=15)
+    finish(fig, destination)
+
+
+def dataset_cleaning_figure(exclusions, destination):
+    stage_labels = {
+        "Raw snapshot": "Original export",
+        "Occurrence year 2014 onward": "Occurrence year 2014 onward",
+        "Known outcome": "Known outcomes only",
+        "Full known-outcome cohort after exact deduplication": "Deduplicated full cohort",
+        "Primary theft-report proxy": "Cleaned primary cohort",
+    }
+    stages = exclusions.set_index("step").loc[list(stage_labels)].rename(index=stage_labels)
+    stages_for_classes = stages.loc[["Original export", "Deduplicated full cohort", "Cleaned primary cohort"]]
+    fig, (counts, classes) = plt.subplots(1, 2, figsize=(12.5, 5), layout="constrained")
+    bars = counts.barh(stages.index, stages.rows, height=.57, color=COLORS[0])
+    counts.bar_label(bars, fmt="{:,.0f}", padding=4)
+    counts.invert_yaxis()
+    counts.set(title="Rows retained after each step", xlabel="Bicycle rows", xlim=(0, stages.rows.max() * 1.22))
+    counts.xaxis.set_major_formatter(StrMethodFormatter("{x:,.0f}"))
+    counts.xaxis.grid(True, alpha=.18)
+    counts.set_axisbelow(True)
+
+    positions = np.arange(len(stages_for_classes))
+    for index, (label, color) in enumerate(zip(("Stolen", "Recovered", "Unknown"), COLORS[:3])):
+        values = stages_for_classes[label.lower()].to_numpy()
+        x = positions + (index - 1) * .23
+        bars = classes.bar(x, values, width=.20, label=label, color=color)
+        classes.bar_label(bars, [f"{value:,}" if value else "" for value in values], padding=3, fontsize=8)
+        for zero in x[values == 0]:
+            classes.text(zero, 1.4, "0", ha="center", va="bottom", fontsize=8)
+    classes.set(title="Outcome counts before and after cleaning", ylabel="Bicycle rows (log scale)",
+                xticks=positions, xticklabels=["Original\nexport", "Deduplicated\nfull cohort", "Cleaned\nprimary cohort"],
+                yscale="log", ylim=(1, 180000))
+    classes.legend(loc="upper center", ncols=3, fontsize=8, frameon=False)
+    classes.yaxis.grid(True, alpha=.18)
+    classes.set_axisbelow(True)
+    fig.suptitle("Original and cleaned Toronto bicycle theft data", fontsize=15)
+    finish(fig, destination)
+
+
+def render_summary_figures(results_dir):
+    """Build the report's new charts directly from the saved study tables."""
+    fig_dir = results_dir / "figures"
+    fig_dir.mkdir(exist_ok=True)
+    metrics = pd.read_csv(results_dir / "test_metrics.csv", float_precision="round_trip")
+    exclusions = pd.read_csv(results_dir / "cohort_exclusions.csv")
+    model_comparison_figure(metrics, fig_dir / "model_comparison.png")
+    dataset_cleaning_figure(exclusions, fig_dir / "dataset_cleaning.png")
 
 
 def curve_figure(metrics, predictions, kind, destination):
@@ -186,3 +263,13 @@ def build_figures(raw, full, primary, exclusions, metrics, bootstrap, importance
            title=f"Compared with the validation-selected {chosen.author} {chosen.estimator}")
     ax.tick_params(axis="y", labelsize=8)
     finish(fig, fig_dir / "paired_ap.png")
+    render_summary_figures(out)
+
+
+if __name__ == "__main__":
+    import argparse
+    from pathlib import Path
+
+    parser = argparse.ArgumentParser(description=render_summary_figures.__doc__)
+    parser.add_argument("results", type=Path, help="Directory containing the saved study tables")
+    render_summary_figures(parser.parse_args().results)
