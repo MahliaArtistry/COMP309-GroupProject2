@@ -55,7 +55,7 @@ import numpy as np                 # numbers and maths (e.g. log, infinity)
 import pandas as pd                # tables (DataFrames) - our main tool for the data
 import matplotlib                  # chart engine (settings only)
 
-# CHART WINDOWS: False = charts are only saved as PNG files in the "figures" folder, so no
+# CHART WINDOWS: False = charts are only saved as PNG files in "outputs/figures", so no
 # windows pop up (best when running the whole script). Set to True if you want every chart
 # to open on screen as well (e.g. when running cell by cell in Spyder / VS Code Interactive).
 SHOW_PLOTS = False
@@ -80,20 +80,21 @@ except NameError:
     FOLDER = os.getcwd()
 
 # Look inside the folder and list every .csv file
-csv_files = [f for f in os.listdir(FOLDER) if f.lower().endswith(".csv")]
+DATA_DIR = os.path.join(FOLDER, "data")      # the downloaded CSV lives in the "data" folder
+csv_files = [f for f in os.listdir(DATA_DIR) if f.lower().endswith(".csv")] if os.path.isdir(DATA_DIR) else []
 print("CSV files found in folder:", csv_files)
 
 # Stop with a clear message if there is no CSV in the folder
 if not csv_files:
-    raise FileNotFoundError(f"No CSV file in {FOLDER} - move the downloaded dataset into this folder.")
+    raise FileNotFoundError(f"No CSV file in {DATA_DIR} - put the downloaded dataset in the \"data\" folder.")
 
 # If there are several CSVs, prefer the one with "bicycle" or "bike" in its name
 bike_files = [f for f in csv_files if "bicycle" in f.lower() or "bike" in f.lower()]
-CSV_PATH = os.path.join(FOLDER, (bike_files or csv_files)[0])
+CSV_PATH = os.path.join(DATA_DIR, (bike_files or csv_files)[0])
 print("Using:", CSV_PATH)
 
-# Create a "figures" folder to save every chart (useful for the slides / report)
-FIG_DIR = os.path.join(FOLDER, "figures")
+# Create an "outputs/figures" folder to save every chart (useful for the slides / report)
+FIG_DIR = os.path.join(FOLDER, "outputs", "figures")
 os.makedirs(FIG_DIR, exist_ok=True)
 
 # Show more columns and wider tables in the console
@@ -109,7 +110,7 @@ def save(name):
     only if SHOW_PLOTS is True (otherwise close it so memory is freed and no window opens)."""
     plt.tight_layout()
     plt.savefig(os.path.join(FIG_DIR, name + ".png"), bbox_inches="tight")
-    print(f"Saved chart: figures/{name}.png")
+    print(f"Saved chart: outputs/figures/{name}.png")
     if SHOW_PLOTS:
         plt.show()
     else:
@@ -489,6 +490,31 @@ plt.title("Map of bicycle thefts in Toronto"); plt.xlabel("Longitude"); plt.ylab
 plt.legend(markerscale=3)
 save("06_map")
 
+# INTERACTIVE MAP (HTML): the same map on a real street map that you can zoom, pan and
+# click/hover on each dot to see its neighbourhood, premises, bike type, cost and status.
+# Open outputs/figures/06_map_interactive.html in any browser (needs internet for the map tiles).
+import plotly.express as px
+geo_i = geo.copy()
+geo_i["Outcome"] = np.where(geo_i["RECOVERED"] == 1, "Recovered", "Not recovered")
+geo_i["Cost ($)"] = geo_i["BIKE_COST"].round(0)
+# Draw the green (recovered) dots last so they are not hidden under the grey ones
+geo_i = geo_i.sort_values("RECOVERED")
+fig_map = px.scatter_map(
+    geo_i, lat="LAT_WGS84", lon="LONG_WGS84", color="Outcome",
+    color_discrete_map={"Not recovered": "grey", "Recovered": "#27ae60"},
+    hover_name=HOOD,
+    hover_data={"PREMISES_TYPE": True, "BIKE_TYPE_NAME": True, "Cost ($)": True,
+                "OCC_YEAR": True, "OCC_HOUR": True, "Outcome": False,
+                "LAT_WGS84": False, "LONG_WGS84": False},
+    zoom=10, height=750, opacity=0.6, map_style="open-street-map",
+    title="Map of bicycle thefts in Toronto (interactive - zoom, pan, hover)")
+fig_map.update_traces(marker={"size": 5})
+fig_map.update_layout(legend_title_text="", margin={"l": 0, "r": 0, "t": 50, "b": 0})
+fig_map.write_html(os.path.join(FIG_DIR, "06_map_interactive.html"), include_plotlyjs="cdn")
+print("Saved interactive map: outputs/figures/06_map_interactive.html")
+if SHOW_PLOTS:
+    fig_map.show()
+
 
 # %% 9. What bikes are stolen?
 # =============================================================================
@@ -596,3 +622,88 @@ print(f"6. Premises type with the highest recovery rate: {recovery_rate('PREMISE
 print(f"7. Median bike cost ${df['BIKE_COST'].median():,.0f}; {df['BIKE_COST'].isna().mean()*100:.1f}% missing.")
 print("8. No numeric column is strongly correlated with recovery -> categories (premises, location, bike type) matter more.")
 print(f"9. BIKE_SPEED mixes gears and km/h: {len(high_speed):,} bikes (mostly e-bikes/scooters) have values over 30.")
+
+# %% 13. Export the results for the web app
+# =============================================================================
+# SECTION 13 - EXPORT FOR THE WEB APP
+# QUESTION: How does the React web app get its numbers?
+# Everything the web app draws is calculated HERE and saved as JSON files in the "outputs"
+# folder. The Flask API serves these files and the React app only draws them, so no value is
+# typed by hand in the web app: run this script again and the web app shows the new numbers.
+# =============================================================================
+import json
+
+OUT_DIR = os.path.join(FOLDER, "outputs")
+os.makedirs(OUT_DIR, exist_ok=True)
+
+
+def to_rows(series):
+    """pandas Series -> list of {"name": ..., "value": ...} that the web charts can read."""
+    return [{"name": str(k), "value": (None if pd.isna(v) else float(v))} for k, v in series.items()]
+
+
+def rate_rows(col, min_count):
+    """Recovery-rate table for one column -> list of rows for the web charts."""
+    r = recovery_rate(col, min_count)
+    if col in ("COST_BAND", "OCC_YEAR"):
+        r = r.sort_index()
+    return [{"name": str(k), "value": float(row["recovery_%"]), "count": int(row["count"])}
+            for k, row in r.iterrows()]
+
+
+status_counts = df["STATUS"].value_counts()
+yearly = df.loc[df["OCC_YEAR"].isin(YEARS), "OCC_YEAR"].value_counts().sort_index()
+cost_log = np.log10(df.loc[df["BIKE_COST"] > 0, "BIKE_COST"])
+cost_hist, cost_edges = np.histogram(cost_log, bins=30)
+corr_target = corr["RECOVERED"].drop("RECOVERED").sort_values(key=abs, ascending=False)
+
+exploration = {
+    "summary": {
+        "rows": int(len(df)),
+        "year_min": int(df["OCC_YEAR"].min()), "year_max": int(df["OCC_YEAR"].max()),
+        "recovered": int(df["RECOVERED"].sum()),
+        "recovery_rate": float(rate),
+        "median_cost": float(df["BIKE_COST"].median()),
+        "peak_month": str(df["MONTH_NAME"].value_counts().idxmax()),
+        "peak_hour": int(df["OCC_HOUR"].value_counts().idxmax()),
+        "top_hood": str(df[HOOD].value_counts().index[0]),
+        "top_premises": str(prem.index[0]), "top_premises_pct": float(prem.iloc[0]),
+        "missing_cost_pct": float(df["BIKE_COST"].isna().mean() * 100),
+    },
+    "status": to_rows(status_counts),
+    "by_year": to_rows(yearly),
+    "by_month": to_rows(df["MONTH_NAME"].value_counts().reindex(months)),
+    "by_dow": to_rows(df["DOW_NAME"].value_counts().reindex(days)),
+    "by_hour": to_rows(df["OCC_HOUR"].value_counts().sort_index()),
+    "top_hoods": to_rows(df[HOOD].value_counts().head(15)),
+    "premises": to_rows(df["PREMISES_TYPE"].value_counts()),
+    "bike_types": to_rows(df["BIKE_TYPE_NAME"].value_counts()),
+    "top_makes": to_rows(df["BIKE_MAKE"].astype(str).str.upper().value_counts().head(12)),
+    "top_colours": to_rows(df["BIKE_COLOUR"].astype(str).str.upper().value_counts().head(12)),
+    "cost_hist": [{"name": f"{10 ** cost_edges[i]:,.0f}", "value": int(cost_hist[i])}
+                  for i in range(len(cost_hist))],
+    "recovery": {
+        "premises": rate_rows("PREMISES_TYPE", 20),
+        "bike_type": rate_rows("BIKE_TYPE_NAME", 20),
+        "cost_band": rate_rows("COST_BAND", 20),
+        "year": rate_rows("OCC_YEAR", 20),
+        "overall": float(rate),
+    },
+    "correlation_with_recovered": to_rows(corr_target.round(3)),
+}
+with open(os.path.join(OUT_DIR, "exploration.json"), "w", encoding="utf-8") as f:
+    json.dump(exploration, f)
+
+# Map points (compact: one list per column, so the file stays small) for the interactive map
+mp = geo.sort_values("RECOVERED")
+map_points = {
+    "lat": mp["LAT_WGS84"].round(5).tolist(), "lon": mp["LONG_WGS84"].round(5).tolist(),
+    "recovered": mp["RECOVERED"].tolist(),
+    "hood": mp[HOOD].astype(str).tolist(), "premises": mp["PREMISES_TYPE"].astype(str).tolist(),
+    "bike_type": mp["BIKE_TYPE_NAME"].astype(str).tolist(),
+    "cost": [None if pd.isna(c) else float(c) for c in mp["BIKE_COST"].round(0)],
+    "year": mp["OCC_YEAR"].astype(int).tolist(), "hour": mp["OCC_HOUR"].astype(int).tolist(),
+}
+with open(os.path.join(OUT_DIR, "map_points.json"), "w", encoding="utf-8") as f:
+    json.dump(map_points, f)
+print("Saved web-app data: outputs/exploration.json and outputs/map_points.json")

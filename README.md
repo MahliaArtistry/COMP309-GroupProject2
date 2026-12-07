@@ -1,73 +1,102 @@
-# COMP309 Group Project 2 – Bicycle Theft (Checkpoint 1: Data Exploration)
+# COMP309 Group Project 2 – Toronto Bicycle Theft
 
-Goal: predict whether a stolen bike will be **recovered** (returned) using the
-Toronto Police Service "Bicycle Thefts" open data.
+**Purpose:** predict whether a stolen bike will be **recovered**, using the Toronto Police "Bicycle Thefts"
+open data, and show everything in a web app.
 
-## Files
+How the pieces fit together:
 
+```
+src/*.py scripts  ──►  outputs/ (JSON, PNG, model.pkl)  ──►  Flask API (src/api.py)  ──►  React app (client/)
+```
+
+## Quick start
+
+Needs [uv](https://docs.astral.sh/uv/) (installs Python 3.14 and all packages) and
+[Node.js](https://nodejs.org/) (only to rebuild the React app).
+
+```
+uv sync                                  # install Python packages (first time only)
+uv run src/api.py                        # start the app -> open http://localhost:5000
+```
+
+`outputs/` and `client/dist/` are already included, so that is all you need for a demo.
+To regenerate everything (run from the project root):
+
+```
+uv run src/Bicycle_Theft_Data_Exploration.py
+uv run src/Bicycle_Theft_Folium_Maps.py
+uv run src/Bicycle_Theft_Model_Building.py
+uv run src/Bicycle_Theft_Feature_and_Balancing_Tests.py
+cd client && npm install && npm run build
+```
+
+---
+
+## `data/`
 | File | Purpose |
 |---|---|
-| `Bicycle_Theft_Data_Exploration.py` | Checkpoint 1 script: loads, describes and visualizes the data |
-| `Bicycle_Thefts_Open_Data_*.csv` | The dataset (keep it in the same folder as the script) |
-| `figures/` | Created automatically; every chart is saved here as a PNG |
+| `Bicycle_Thefts_Open_Data_*.csv` | The Toronto Police dataset. Input for every script. |
 
-## Requirements
+## `src/` – Python code
+| File | Purpose |
+|---|---|
+| `Bicycle_Theft_Data_Exploration.py` | Loads and describes the data: columns, missing values, statistics, charts, correlations. |
+| `Bicycle_Theft_Folium_Maps.py` | Builds 3 interactive maps (theft heatmap, recovered bikes, neighbourhood recovery rates). |
+| `team_modelling.py` | Shared data prep: cleaning, feature list, train/validation/test split, SMOTE balancing. Used by the scripts **and** the API, so it must stay in `src/`. |
+| `Bicycle_Theft_Model_Building.py` | Trains all 6 models (Logistic Regression, Decision Tree, Random Forests, Gradient Boosting, KNN), compares them, saves the chosen one to `outputs/model.pkl`. |
+| `Bicycle_Theft_Feature_and_Balancing_Tests.py` | Tests different feature sets and balancing methods to justify our choices. |
+| `api.py` | The Flask API. Loads `model.pkl`, serves the results to the web app and answers `POST /api/predict`. |
 
-- Python 3.9+
-- `pandas`, `numpy`, `matplotlib`, `seaborn` (and `ipython` for nicer tables; optional)
+## `client/` – React web app
+| File | Purpose |
+|---|---|
+| `index.html`, `src/main.jsx` | Entry point of the app. |
+| `src/App.jsx` | Page header and the tabs. |
+| `src/pages.jsx` | Overview, When, Where, Bikes and Recovery tabs. |
+| `src/MapView.jsx` | Map tab (all thefts on a street map, plus the Folium maps). |
+| `src/Models.jsx` | Models tab: scores, confusion matrices, ROC curves, best model. |
+| `src/Predict.jsx` | Predict tab: form that sends a bike's details to the API and shows the result. |
+| `src/components.jsx` | Shared pieces (cards, charts, loader). |
+| `src/api.js` | Fetches data from the Flask API. |
+| `src/styles.css` | All the styling. |
+| `package.json`, `package-lock.json` | JavaScript packages and the `build` command. |
+| `vite.config.js` | Build settings (Vite). |
+| `dist/` | The built app that Flask serves. Created by `npm run build`; don't edit. |
+
+## `outputs/` – generated files
+Created by the scripts (safe to delete and regenerate): `figures/` (PNG charts), `maps/` (Folium maps),
+`*.json` (numbers the web app displays), `model.pkl` (the saved model used by the API).
+
+## Other files
+- `pyproject.toml`, `uv.lock` – Python packages and exact versions.
+- `.python-version` – Python version for uv.
+
+---
+
+## Test the API (Postman or curl)
 
 ```
-pip install pandas numpy matplotlib seaborn ipython
+POST http://localhost:5000/api/predict
+Content-Type: application/json
+
+{"PREMISES_TYPE": "Outside", "BIKE_MAKE": "GIANT", "DIVISION": "D43", "REPORT_DELAY_DAYS": 0.1}
 ```
+Returns e.g. `{"prediction": "Likely to be recovered", "probability": 0.94, "recovered": true, "threshold": 0.71}`.
+Missing fields are treated as unknown. The probability is a model score, not a real chance
+(only ~1% of stolen bikes are recovered).
 
-## How to run
+## Key decisions
+- Target: `RECOVERED` (1 = recovered). Only ~1% are recovered, so accuracy is misleading; we use ROC AUC and "top 10% found".
+- Split by theft event (60/20/20) so the same theft never lands in both train and test.
+- SMOTE balancing on the training data only.
+- `PRIMARY_OFFENCE` is not used (it leaks the answer).
+- Final model: **Logistic Regression** (simple and explainable). Random Forest scored slightly higher
+  (ROC AUC 0.71 vs 0.67), but the difference is small with only 75 recovered bikes in the test set.
 
-1. Put the CSV and the `.py` file in the **same folder**. The script finds the CSV
-   automatically (it prefers a file with "bicycle" or "bike" in its name).
-2. Run it either way:
-   - **Spyder / VS Code:** open the file and run it (or run cell by cell – cells start with `# %%`).
-   - **Terminal:** `python Bicycle_Theft_Data_Exploration.py`
-3. Charts are shown on screen and saved in `figures/`.
-
-## What the script does (sections)
-
-1. Load the data, create the target `RECOVERED` (1 = recovered, 0 = not), keep 2014 onwards
-2. Data dictionary – description, type, missing %, range of every column
-3. Statistics – mean, std, quartiles
-4. Target variable – class imbalance (≈1% recovered)
-5. Missing data – real NaNs, hidden missing values ($0 cost, 0 coordinates, unknown make), impossible values,
-   `BIKE_SPEED` mixing gears and km/h, and `PRIMARY_OFFENCE` problems
-6. When thefts happen (year, month, weekday, hour)
-7. Ribbon charts (premises type and bike type by year)
-8. Where thefts happen (neighbourhoods, premises, map)
-9. What bikes are stolen (type, cost, make, colour)
-10. Recovery rate by group
-11. Correlations
-12. Key findings (printed summary for the slides)
-
-## Key assumptions
-
-- `UNKNOWN` status is treated as **not recovered** (can be revisited; the alternative is dropping those 654 rows).
-- Records with theft dates before 2014 are removed (late reports).
-- The incomplete latest year (2026) is left out of yearly charts.
-- No cleaning is done here – problems are only identified. Fixing them is Checkpoint 2.
-
-## Known issues to handle in Checkpoint 2 (data modelling)
-
-- **Class imbalance:** ~1% recovered → use class weights / oversampling / undersampling.
-- **Missing values:** `BIKE_MODEL` (40%), `BIKE_COLOUR` (8.7%), `BIKE_COST` (6.5%).
-- **Hidden missing values:** 1,950 bikes at $0; 369 rows with 0 coordinates; unknown/other makes.
-- **Outliers / errors:** 1 negative cost; 68 bikes over $10,000.
-- **`BIKE_SPEED`** means gears for normal bikes but km/h for e-bikes/scooters (1,228 rows > 30).
-- **`PRIMARY_OFFENCE`:** contains non-theft offences and "PROPERTY - FOUND" (463 rows, 403 with
-  status UNKNOWN) → **target leakage; exclude it from model features.**
-- **Duplicated reports:** 41,352 rows come from 37,173 `EVENT_UNIQUE_ID`s (several bikes per report) –
-  keep related rows in the same train/test split.
-- Use only information known at theft time (avoid `REPORT_*` leakage if not available when predicting).
-
-## Next checkpoints
-
-2. Data modelling – cleaning, encoding, scaling, feature selection, train/test split, imbalance handling
-3. Model building – Logistic Regression and Decision Tree (minimum), scores, confusion matrix, ROC
-4. Deployment – Flask API + pickle, simple front end, Postman tests
-5. Report and Week 14 presentation. Name the zip `Bicycle_theft_Group_<Group#>_section_<section#>COMP309Project`.
+## Troubleshooting
+| Problem | Fix |
+|---|---|
+| `outputs/... not found` | Run the analysis scripts first. |
+| Page shows only JSON | Build the app: `cd client && npm install && npm run build`. |
+| Map is grey | Map tiles need internet. |
+| Port 5000 in use | Close the other program using it. |
