@@ -4,7 +4,7 @@ Serves the two models built by the clean pipeline (`clean/run_all.py` must have 
 
 | Model | Question | File (pickle, fingerprint-checked) |
 |---|---|---|
-| Recovery (Random Forest, calibrated) | Will this stolen bike be recovered? | `../outputs/model/model.pkl` (trained on **training bikes only**) |
+| Recovery (Logistic Regression, calibrated) | Will this stolen bike be recovered? | `../outputs/model/model.pkl` (trained on **training bikes only**) |
 | Hotspot forecast | How many bikes will be stolen in each neighbourhood next month? | `../outputs/model/hotspot_model.pkl` |
 
 ## Run it
@@ -18,7 +18,9 @@ python app.py            # http://127.0.0.1:5000  (web form + API)
 
 | Method | Path | What it returns |
 |---|---|---|
-| GET | `/` | Web page: recovery form, hotspot table, riskiest hours, map links |
+| GET | `/` | **Dashboard**: tabs Overview, When, Where, Map, Bikes, Recovery, Models, Team & leakage, Predict, Hotspots (our own HTML/CSS/JS + SVG charts; Leaflet map) |
+| GET | `/simple` | Simple one-page version (form + hotspot table) |
+| GET | `/api/dashboard/<part>` | The dashboard's numbers: `overview`, `when`, `where`, `bikes`, `recovery`, `models`, `team`, `map`, `hotspots` |
 | GET | `/api/health` | API status and both model fingerprints |
 | GET | `/api/model` | How each model was chosen and its **test** scores |
 | GET | `/api/options` | Allowed fields, number ranges, common values |

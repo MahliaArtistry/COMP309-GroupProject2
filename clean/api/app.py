@@ -32,6 +32,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))      # the clean
 import common as c  # noqa: E402
 from predict import predict  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dashboard_data  # noqa: E402
+
 
 # --------------------------------------------------------------------------- loading (deserialisation)
 def load_checked(name):
@@ -131,12 +134,30 @@ def security_headers(resp):
     return resp
 
 
+DASH = dashboard_data.build()          # every chart's numbers, from the pipeline's outputs (built once)
+DASH["hotspots"] = {"month": HOTSPOT["forecast_month"], "model": HOTSPOT["chosen"],
+                    "test": {k: round(v, 4) for k, v in HOTSPOT["test_scores"].items()},
+                    "forecast": HOTSPOT["forecast"].replace({np.nan: None}).to_dict(orient="records")}
+
+
 @app.get("/")
+def dashboard():
+    return render_template("dashboard.html")
+
+
+@app.get("/simple")
 def home():
     top = HOTSPOT["forecast"].head(10).to_dict(orient="records")
     when = HOTSPOT["when_risk"].head(5).to_dict(orient="records")
     return render_template("index.html", options=OPTIONS, hotspots=top, when=when, month=HOTSPOT["forecast_month"],
                            rec=RECOVERY, hot=HOTSPOT)
+
+
+@app.get("/api/dashboard/<part>")
+def dashboard_part(part):
+    if part not in DASH:
+        abort(404)
+    return jsonify(DASH[part])
 
 
 @app.get("/api/health")

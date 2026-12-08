@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toronto Bicycle Theft · Dashboard</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Toronto Bicycle Theft</h1>
+    <p>Will a stolen bike be recovered, and where will bikes be stolen next? Clean, leak-free models on Toronto Police open data.</p>
+  </div>
+  <nav id="tabs" aria-label="Sections"></nav>
+</header>
+
+<main id="view" aria-live="polite"></main>
+
+<footer>
+  <span>Data: Toronto Police Service open data, Jan 2014 – Aug 2026 (whole months). Leaky records (bikes the police already had) removed.</span>
+  <span><a href="/simple">Simple page</a> · <a href="/api/model">API: model</a> · <a href="/api/health">API: health</a></span>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="{{ url_for('static', filename='charts.js') }}"></script>
+<script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>

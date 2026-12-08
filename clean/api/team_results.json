@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-12-07",
+  "sources": {
+    "own_folder": "ROC-AUC each member reported from their own code and folder (Mahlia: clean/ pipeline, outputs/tables/07_test_scores.csv).",
+    "benchmark": "Team shared benchmark (7 Dec 2026): every member's model settings run through ONE shared pipeline and split, averaged over 5 seeds. 'All rows' keeps the found / police records; 'theft reports only' removes them.",
+    "drop": "AUC drop from the full 11-model leakage re-run (7 Dec 2026). Honest and all-rows scores come from the 6-model run; differences of up to 0.005 between the two runs are run-to-run noise.",
+    "leak_types": "Read from the code pushed on GitHub on 7 Dec 2026: src/team_modelling.py (main), Anthony_Models.py (Anthony branch), Reinaldo_ML_Analysis.py and recovery_comparison/ (Reinaldo branch), clean/ (Mahlia's-model branch)."
+  },
+  "benchmark": [
+    {"person": "Mahlia",   "model": "Logistic Regression", "own": 0.632,  "all_rows": 0.701, "honest": 0.637, "drop": 0.064},
+    {"person": "Sahil",    "model": "Logistic Regression", "own": 0.679,  "all_rows": 0.701, "honest": 0.637, "drop": 0.069},
+    {"person": "Mahlia",   "model": "Random Forest",       "own": 0.6145, "all_rows": 0.730, "honest": 0.630, "drop": 0.100},
+    {"person": "Anthony",  "model": "Random Forest",       "own": 0.7135, "all_rows": 0.710, "honest": 0.625, "drop": 0.085},
+    {"person": "Reinaldo", "model": "Random Forest",       "own": 0.6671, "all_rows": 0.700, "honest": 0.604, "drop": 0.096},
+    {"person": "Anthony",  "model": "Gradient Boosting",   "own": 0.6758, "all_rows": 0.677, "honest": 0.584, "drop": 0.093},
+    {"person": "Reinaldo", "model": "Decision Tree",       "own": 0.6428, "all_rows": null,  "honest": null,  "drop": 0.085},
+    {"person": "Reinaldo", "model": "Logistic Regression", "own": 0.6015, "all_rows": null,  "honest": null,  "drop": 0.054},
+    {"person": "Sahil",    "model": "Decision Tree",       "own": 0.646,  "all_rows": null,  "honest": null,  "drop": 0.069},
+    {"person": "Anthony",  "model": "KNN",                 "own": 0.5858, "all_rows": null,  "honest": null,  "drop": 0.087},
+    {"person": "Mahlia",   "model": "Decision Tree",       "own": 0.5682, "all_rows": null,  "honest": null,  "drop": 0.084}
+  ],
+  "leak_types": {
+    "people": ["Mahlia", "Sahil", "Anthony", "Reinaldo"],
+    "rows": [
+      {"type": "Found-property rows (police already had the bike)", "values": ["Removed", "Kept", "Kept", "Kept"]},
+      {"type": "Police-initiated rows (arrests, possession)",       "values": ["Removed", "Kept", "Kept", "Kept"]},
+      {"type": "Split by theft event (no 'twin' bikes in train and test)", "values": ["Yes", "Yes", "Yes (fixed 7 Dec)", "Yes"]},
+      {"type": "Model chosen before the test was opened",           "values": ["Yes (frozen, logged)", "Yes (CV)", "Yes (CV)", "Yes (frozen)"]},
+      {"type": "Filling, scaling and balancing inside the folds",   "values": ["Yes", "Yes", "Yes", "Yes"]}
+    ],
+    "left": ["None", "Found + police rows", "Found + police rows", "Found + police rows"]
+  },
+  "credits": [
+    {"person": "Reinaldo", "idea": "Split by theft event; freeze the choice before opening the test; document every decision"},
+    {"person": "Mahlia",   "idea": "Remove the found and police rows; data warehouse with a reason for every removed row; verification checks; hotspot model"},
+    {"person": "Anthony",  "idea": "Report delay as a feature; comparison of balancing methods"},
+    {"person": "Sahil",    "idea": "Model building, Flask API and React app; maps"}
+  ]
+}
