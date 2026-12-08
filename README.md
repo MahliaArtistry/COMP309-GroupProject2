@@ -265,11 +265,9 @@ the website shows the new numbers automatically.
 
 | Person | Main contribution |
 |---|---|
-| Mahlia | Found and removed the leak; data warehouse; checks; hotspot model |
-| Sahil | Model building; Flask API and React website; maps |
-| Anthony | Report delay as a feature; comparing ways to handle rare recoveries |
-| Reinaldo | Keeping bikes from the same report together; choosing the model before testing; documenting every decision |
-
-> **Mahlia, Anthony and Reinaldo:** feel free to amend this part so it describes your contribution the way you want.
+| Mahlia | Report delay as a feature; model building; Flask API and React website; maps |
+| Anthony | Model building: gradient boosting and random forest; model comparisons |
+| Reinaldo | Model building: random forest, decision tree and logistic regression; compared the models using ROC and AP scores |
+| Sahil | Logistic regression and decision tree models; UI: Flask API and React website; cleaned up the code and removed things that caused confusion (e.g. redundant files) |
 
 For every number and decision in detail, see [pipeline/README.md](pipeline/README.md).
