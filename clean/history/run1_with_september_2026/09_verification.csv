@@ -1,0 +1,23 @@
+check,result,detail
+every step ran on the same raw file,PASS,sha256 0f3f225bf940...
+all 8 steps have run,PASS,
+warehouse: no failed critical data-quality check,PASS,18 passed
+"LEAK: no found/seized, police-initiated or UNKNOWN row in the model data",PASS,0 found
+no police report on both sides of the split,PASS,0 shared
+every modelling row is in train or test,PASS,
+split unchanged since the choices were frozen,PASS,
+the test was opened with the current frozen choice,PASS,1 run(s)
+choices were frozen BEFORE the test was opened,PASS,"frozen 2026-12-07T20:22:42, first test 2026-12-07T20:24:27"
+the test was never opened under a different frozen choice,PASS,0 other run(s) in test_log.json
+all 35 raw columns have a written decision,PASS,
+model.pkl unchanged since it was saved,PASS,
+saved model belongs to the current frozen choice,PASS,
+saved model gives valid probabilities,PASS,
+saved model's average chance is realistic (0.3%-2%),PASS,0.74%
+hotspot: data unchanged since the choice was frozen,PASS,
+hotspot: choice frozen BEFORE its test months were opened,PASS,1 run(s)
+hotspot: test never opened under a different frozen choice,PASS,0 other run(s)
+hotspot: counts use only real theft reports (no found/seized or police-initiated rows),PASS,"39,374 counted of 39,931 theft reports"
+hotspot_model.pkl unchanged since it was saved,PASS,
+hotspot model belongs to the current frozen choice,PASS,
+hotspot forecast: one non-negative value per neighbourhood,PASS,158 neighbourhoods

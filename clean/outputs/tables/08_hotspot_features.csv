@@ -1,0 +1,8 @@
+feature,meaning (all from months BEFORE the target month)
+lag1 / lag2 / lag3,"thefts there 1, 2 and 3 months before"
+lag12,thefts there in the same month last year
+avg3 / avg12 / avg_all,average monthly thefts there over the last 3 months / 12 months / all earlier months
+same_month_avg,average for this calendar month in all earlier years (seasonality of the place)
+city_lag1 / city_lag12,thefts in the whole city last month / same month last year
+cal_month,calendar month (summer vs winter)
+km_from_downtown,distance of the neighbourhood centre from Yonge & Queen (centre from training months)

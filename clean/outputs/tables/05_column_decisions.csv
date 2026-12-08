@@ -1,0 +1,36 @@
+raw_column,decision,reason / feature
+OBJECTID,not used,row ID (kept as theft_id for lineage only)
+EVENT_UNIQUE_ID,not used,"report ID - used only to GROUP the split, never as a feature"
+OCC_DATE,used (derived),-> LOG_REPORT_DELAY (with REPORT_DATE)
+OCC_YEAR,used,OCC_YEAR - tested forward in time
+OCC_MONTH,used,OCC_MONTH
+OCC_DOW,used,OCC_DOW
+OCC_DAY,not used,day of month has no meaning on its own
+OCC_DOY,not used,repeats OCC_MONTH
+OCC_HOUR,used (derived),"-> HOUR_SIN, HOUR_COS (hour on a circle)"
+REPORT_DATE,used (derived),-> LOG_REPORT_DELAY; known at report time
+REPORT_YEAR,not used,repeats the report date
+REPORT_MONTH,not used,repeats the report date
+REPORT_DOW,not used,repeats the report date
+REPORT_DAY,not used,repeats the report date
+REPORT_DOY,not used,repeats the report date
+REPORT_HOUR,not used,repeats the report date
+DIVISION,used,DIVISION (police division)
+LOCATION_TYPE,used,LOCATION_TYPE (detailed place)
+PREMISES_TYPE,used,PREMISES_TYPE
+BIKE_MAKE,used (cleaned),BIKE_MAKE - spellings merged into brands
+BIKE_MODEL,not used,"40% empty, ~12,000 free-text values"
+BIKE_TYPE,used,BIKE_TYPE
+BIKE_SPEED,used (derived),-> BIKE_GEARS + SPEED_IS_KMH (gears vs km/h)
+BIKE_COLOUR,used (derived),-> BIKE_COLOUR (main colour) + MULTI_COLOUR
+BIKE_COST,used (derived),"-> LOG_BIKE_COST ($0/blank -> missing, capped); NO 'cost missing' flag (leak)"
+STATUS,TARGET,-> RECOVERED (1 = recovered); UNKNOWN rows removed
+PRIMARY_OFFENCE,not used - LEAK,reveals found/seized bikes; used only to REMOVE leaky rows
+HOOD_158,not used,number version of NEIGHBOURHOOD_158
+NEIGHBOURHOOD_158,used,NEIGHBOURHOOD -> theft density (area group); target-encoded version tested in place group
+HOOD_140,not used,"old 140-neighbourhood map, replaced by the 158 map"
+NEIGHBOURHOOD_140,not used,"old 140-neighbourhood map, replaced by the 158 map"
+LONG_WGS84,used,LONGITUDE (+ KM_FROM_DOWNTOWN)
+LAT_WGS84,used,LATITUDE (+ KM_FROM_DOWNTOWN)
+x,not used,same point as LAT/LONG in map units
+y,not used,same point as LAT/LONG in map units

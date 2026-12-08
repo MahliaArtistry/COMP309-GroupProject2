@@ -1,0 +1,4 @@
+chosen,versus,auc_difference,low,high,clear_difference
+Logistic Regression,final | Decision Tree,0.0642,-0.0207,0.1515,False
+Logistic Regression,final | Random Forest,0.0178,-0.0388,0.0782,False
+Logistic Regression,with detailed place | Logistic Regression,-0.0021,-0.0071,0.0025,False

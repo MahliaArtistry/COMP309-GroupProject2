@@ -1,0 +1,15 @@
+feature_set,model,grouped_auc,grouped_se,forward_auc
+all groups,Logistic Regression,0.6402,0.0087,0.6188
+all groups,Random Forest,0.649,0.0062,0.6127
+without bike,Logistic Regression,0.5876,0.0105,0.5752
+without bike,Random Forest,0.5773,0.0084,0.5533
+without time,Logistic Regression,0.6477,0.0086,0.6096
+without time,Random Forest,0.6609,0.0061,0.6366
+without year,Logistic Regression,0.624,0.0093,0.6204
+without year,Random Forest,0.6348,0.007,0.6106
+without report,Logistic Regression,0.6269,0.0079,0.6065
+without report,Random Forest,0.6339,0.009,0.5971
+without area,Logistic Regression,0.6362,0.0096,0.6122
+without area,Random Forest,0.6259,0.0102,0.583
+with place,Logistic Regression,0.6306,0.0077,0.6012
+with place,Random Forest,0.6389,0.0087,0.6305

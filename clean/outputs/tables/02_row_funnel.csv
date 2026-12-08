@@ -1,0 +1,8 @@
+step,removed,rows_left,recovered_left,why,recovered_%
+raw police file,0,41411,407,as downloaded,0.98
+remove: theft before 2014,59,41352,406,earlier years are only a few late reports,0.98
+remove: incomplete last month,218,41134,406,"file ends mid-month: late reports missing, too little time to be recovered",0.99
+remove: outcome UNKNOWN,651,40483,406,no answer to learn from (mostly found property),1.0
+remove: LEAK: found / seized property,136,40347,328,police already had the bike: 57% 'recovered',0.81
+remove: LEAK: police-initiated record,292,40055,294,"arrests, probation orders...: 11.5% 'recovered'",0.73
+remove: exact duplicate row,496,39559,290,same bike entered twice,0.73

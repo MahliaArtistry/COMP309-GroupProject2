@@ -1,0 +1,10 @@
+transformation,method,columns
+Missing categories,fill with the word 'MISSING' (its own category),"BIKE_TYPE, BIKE_MAKE, BIKE_COLOUR, OCC_MONTH, OCC_DOW, PREMISES_TYPE, LOCATION_TYPE, DIVISION, NEIGHBOURHOOD"
+Missing numbers,fill with the TRAINING median,"LOG_BIKE_COST, BIKE_GEARS, SPEED_IS_KMH, MULTI_COLOUR, HOUR_SIN, HOUR_COS, OCC_YEAR, LOG_REPORT_DELAY, KM_FROM_DOWNTOWN, LATITUDE, LONGITUDE"
+Categories -> numbers,one-hot; values seen < 30 times -> 'infrequent'; unseen values ignored,"BIKE_TYPE, BIKE_MAKE, BIKE_COLOUR, OCC_MONTH, OCC_DOW, PREMISES_TYPE, LOCATION_TYPE, DIVISION"
+Many-valued category,"target encoding: each neighbourhood -> smoothed recovery rate, CROSS-FITTED so a bike never sees its own answer",NEIGHBOURHOOD
+Theft density,"each neighbourhood -> log(1 + thefts there among the TRAINING bikes); counts only, never the answer; unseen -> 0",NEIGHBOURHOOD
+Skewed numbers,"log(1 + x), done in step 2","LOG_BIKE_COST, LOG_REPORT_DELAY"
+Circular numbers,sine and cosine of the hour,"HOUR_SIN, HOUR_COS"
+Coordinates,kept as numbers + distance to Yonge & Queen,"LATITUDE, LONGITUDE, KM_FROM_DOWNTOWN"
+Standardisation,"(x - mean) / sd, learned from the training bikes","LOG_BIKE_COST, BIKE_GEARS, SPEED_IS_KMH, MULTI_COLOUR, HOUR_SIN, HOUR_COS, OCC_YEAR, LOG_REPORT_DELAY, KM_FROM_DOWNTOWN, LATITUDE, LONGITUDE"

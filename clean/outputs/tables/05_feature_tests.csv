@@ -1,0 +1,21 @@
+feature,test,p_value,effect_size,mutual_info,group,significant_5%
+BIKE_MAKE,chi-square,0.0,0.2497,0.00478,bike,True
+NEIGHBOURHOOD,chi-square,0.13518,0.07485,0.00251,place,False
+LATITUDE,Mann-Whitney U,0.27516,0.04152,0.00148,place,False
+OCC_YEAR,Mann-Whitney U,1e-05,0.16637,0.00147,year,True
+LOG_BIKE_COST,Mann-Whitney U,0.0016,0.13649,0.00142,bike,True
+HOUR_COS,Mann-Whitney U,0.59255,0.0202,0.00115,time,False
+LOCATION_TYPE,chi-square,0.0,0.07477,0.00099,place,True
+LONGITUDE,Mann-Whitney U,0.35589,0.03513,0.00088,place,False
+LOG_REPORT_DELAY,Mann-Whitney U,0.00056,0.1266,0.00078,report,True
+HOUR_SIN,Mann-Whitney U,0.77537,0.01076,0.00069,time,False
+BIKE_GEARS,Mann-Whitney U,0.45161,0.02892,0.00055,bike,False
+BIKE_COLOUR,chi-square,0.21757,0.03027,0.00052,bike,False
+KM_FROM_DOWNTOWN,Mann-Whitney U,0.0041,0.1092,0.00043,area,True
+SPEED_IS_KMH,Mann-Whitney U,0.24808,0.01286,0.00042,bike,False
+DIVISION,chi-square,0.06104,0.02907,0.00041,place,False
+OCC_MONTH,chi-square,0.01682,0.02702,0.00036,time,True
+BIKE_TYPE,chi-square,0.02026,0.02751,0.00034,bike,True
+MULTI_COLOUR,Mann-Whitney U,0.00772,0.04467,0.00027,bike,True
+PREMISES_TYPE,chi-square,0.03225,0.02084,0.00023,area,True
+OCC_DOW,chi-square,0.87364,0.00879,4e-05,time,False

@@ -1,0 +1,122 @@
+[
+ {
+  "theft_id": 145,
+  "recovered": 1,
+  "offline_chance_pct": 2.56,
+  "report": "{\"BIKE_MAKE\": \"OTHER\", \"BIKE_TYPE\": \"SC\", \"BIKE_COST\": 4000.0, \"BIKE_SPEED\": 0.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"April\", \"OCC_DOW\": \"Wednesday\", \"OCC_HOUR\": 16, \"REPORT_DELAY_DAYS\": 1, \"PREMISES_TYPE\": \"Apartment\", \"LOCATION_TYPE\": \"Apartment (Rooming House, Condo)\", \"DIVISION\": \"D54\", \"NEIGHBOURHOOD_158\": \"Victoria Village (43)\", \"LAT_WGS84\": 43.72213045903, \"LONG_WGS84\": -79.3037295612056}"
+ },
+ {
+  "theft_id": 361,
+  "recovered": 1,
+  "offline_chance_pct": 1.7,
+  "report": "{\"BIKE_MAKE\": \"OTHER\", \"BIKE_TYPE\": \"OT\", \"BIKE_SPEED\": 0.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"May\", \"OCC_DOW\": \"Monday\", \"OCC_HOUR\": 8, \"REPORT_DELAY_DAYS\": 0, \"PREMISES_TYPE\": \"Other\", \"LOCATION_TYPE\": \"Private Property Structure (Pool, Shed, Detached Garage)\", \"DIVISION\": \"D32\", \"NEIGHBOURHOOD_158\": \"St.Andrew-Windfields (40)\", \"LAT_WGS84\": 43.7542032886344, \"LONG_WGS84\": -79.4031962140385}"
+ },
+ {
+  "theft_id": 546,
+  "recovered": 1,
+  "offline_chance_pct": 1.5,
+  "report": "{\"BIKE_MAKE\": \"OTHER\", \"BIKE_TYPE\": \"SC\", \"BIKE_COLOUR\": \"BLU\", \"BIKE_COST\": 3500.0, \"BIKE_SPEED\": 2.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"May\", \"OCC_DOW\": \"Friday\", \"OCC_HOUR\": 18, \"REPORT_DELAY_DAYS\": 6, \"PREMISES_TYPE\": \"Apartment\", \"LOCATION_TYPE\": \"Apartment (Rooming House, Condo)\", \"DIVISION\": \"D11\", \"NEIGHBOURHOOD_158\": \"Roncesvalles (86)\", \"LAT_WGS84\": 43.6429579913681, \"LONG_WGS84\": -79.4362519212481}"
+ },
+ {
+  "theft_id": 1495,
+  "recovered": 1,
+  "offline_chance_pct": 0.63,
+  "report": "{\"BIKE_MAKE\": \"HF\", \"BIKE_TYPE\": \"MT\", \"BIKE_COLOUR\": \"GRY\", \"BIKE_COST\": 200.0, \"BIKE_SPEED\": 21.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"July\", \"OCC_DOW\": \"Friday\", \"OCC_HOUR\": 8, \"REPORT_DELAY_DAYS\": 0, \"PREMISES_TYPE\": \"Educational\", \"LOCATION_TYPE\": \"Schools During Supervised Activity\", \"DIVISION\": \"D43\", \"NEIGHBOURHOOD_158\": \"Morningside (135)\", \"LAT_WGS84\": 43.790336992786, \"LONG_WGS84\": -79.1979776745696}"
+ },
+ {
+  "theft_id": 2097,
+  "recovered": 1,
+  "offline_chance_pct": 0.69,
+  "report": "{\"BIKE_MAKE\": \"GI\", \"BIKE_TYPE\": \"RC\", \"BIKE_COLOUR\": \"BLK\", \"BIKE_COST\": 1200.0, \"BIKE_SPEED\": 20.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"June\", \"OCC_DOW\": \"Sunday\", \"OCC_HOUR\": 21, \"REPORT_DELAY_DAYS\": 67, \"PREMISES_TYPE\": \"Apartment\", \"LOCATION_TYPE\": \"Apartment (Rooming House, Condo)\", \"DIVISION\": \"D14\", \"NEIGHBOURHOOD_158\": \"Fort York-Liberty Village (163)\", \"LAT_WGS84\": 43.6386707802279, \"LONG_WGS84\": -79.4139616286781}"
+ },
+ {
+  "theft_id": 12,
+  "recovered": 0,
+  "offline_chance_pct": 0.68,
+  "report": "{\"BIKE_MAKE\": \"MIELE\", \"BIKE_TYPE\": \"RG\", \"BIKE_COLOUR\": \"BLU\", \"BIKE_COST\": 200.0, \"BIKE_SPEED\": 21.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"January\", \"OCC_DOW\": \"Saturday\", \"OCC_HOUR\": 18, \"REPORT_DELAY_DAYS\": 0, \"PREMISES_TYPE\": \"Apartment\", \"LOCATION_TYPE\": \"Apartment (Rooming House, Condo)\", \"DIVISION\": \"D51\", \"NEIGHBOURHOOD_158\": \"Church-Wellesley (167)\", \"LAT_WGS84\": 43.6637800028837, \"LONG_WGS84\": -79.379651649712}"
+ },
+ {
+  "theft_id": 23,
+  "recovered": 0,
+  "offline_chance_pct": 1.22,
+  "report": "{\"BIKE_MAKE\": \"EMMO\", \"BIKE_TYPE\": \"SC\", \"BIKE_COLOUR\": \"BLK\", \"BIKE_COST\": 800.0, \"BIKE_SPEED\": 0.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"January\", \"OCC_DOW\": \"Friday\", \"OCC_HOUR\": 9, \"REPORT_DELAY_DAYS\": 0, \"PREMISES_TYPE\": \"Outside\", \"LOCATION_TYPE\": \"Streets, Roads, Highways (Bicycle Path, Private Road)\", \"DIVISION\": \"D14\", \"NEIGHBOURHOOD_158\": \"Kensington-Chinatown (78)\", \"LAT_WGS84\": 43.6494389885426, \"LONG_WGS84\": -79.3965402355603}"
+ },
+ {
+  "theft_id": 28,
+  "recovered": 0,
+  "offline_chance_pct": 0.92,
+  "report": "{\"BIKE_MAKE\": \"DEVINCI\", \"BIKE_TYPE\": \"MT\", \"BIKE_COLOUR\": \"BLURED\", \"BIKE_COST\": 900.0, \"BIKE_SPEED\": 18.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"January\", \"OCC_DOW\": \"Saturday\", \"OCC_HOUR\": 23, \"REPORT_DELAY_DAYS\": 2, \"PREMISES_TYPE\": \"Apartment\", \"LOCATION_TYPE\": \"Apartment (Rooming House, Condo)\", \"DIVISION\": \"D54\", \"NEIGHBOURHOOD_158\": \"Broadview North (57)\", \"LAT_WGS84\": 43.6885245915827, \"LONG_WGS84\": -79.3532935098141}"
+ },
+ {
+  "theft_id": 30,
+  "recovered": 0,
+  "offline_chance_pct": 0.96,
+  "report": "{\"BIKE_MAKE\": \"CA\", \"BIKE_TYPE\": \"RC\", \"BIKE_COLOUR\": \"WHI\", \"BIKE_COST\": 2399.0, \"BIKE_SPEED\": 20.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"January\", \"OCC_DOW\": \"Wednesday\", \"OCC_HOUR\": 17, \"REPORT_DELAY_DAYS\": 5, \"PREMISES_TYPE\": \"Apartment\", \"LOCATION_TYPE\": \"Apartment (Rooming House, Condo)\", \"DIVISION\": \"D32\", \"NEIGHBOURHOOD_158\": \"Avondale (153)\", \"LAT_WGS84\": 43.7559307884816, \"LONG_WGS84\": -79.4039038144616}"
+ },
+ {
+  "theft_id": 37,
+  "recovered": 0,
+  "offline_chance_pct": 0.59,
+  "report": "{\"BIKE_MAKE\": \"GT\", \"BIKE_TYPE\": \"MT\", \"BIKE_COLOUR\": \"BLK\", \"BIKE_COST\": 350.0, \"BIKE_SPEED\": 21.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"January\", \"OCC_DOW\": \"Thursday\", \"OCC_HOUR\": 14, \"REPORT_DELAY_DAYS\": 10, \"PREMISES_TYPE\": \"Other\", \"LOCATION_TYPE\": \"Private Property Structure (Pool, Shed, Detached Garage)\", \"DIVISION\": \"D11\", \"NEIGHBOURHOOD_158\": \"Junction-Wallace Emerson (171)\", \"LAT_WGS84\": 43.6624394188498, \"LONG_WGS84\": -79.4485364185212}"
+ },
+ {
+  "theft_id": 43,
+  "recovered": 0,
+  "offline_chance_pct": 0.88,
+  "report": "{\"BIKE_MAKE\": \"XINGYUE\", \"BIKE_TYPE\": \"SC\", \"BIKE_COLOUR\": \"BLK\", \"BIKE_COST\": 1800.0, \"BIKE_SPEED\": 1.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"January\", \"OCC_DOW\": \"Sunday\", \"OCC_HOUR\": 12, \"REPORT_DELAY_DAYS\": 19, \"PREMISES_TYPE\": \"Outside\", \"LOCATION_TYPE\": \"Parking Lots (Apt., Commercial Or Non-Commercial)\", \"DIVISION\": \"D51\", \"NEIGHBOURHOOD_158\": \"Cabbagetown-South St.James Town (71)\", \"LAT_WGS84\": 43.6652129043166, \"LONG_WGS84\": -79.3778790513714}"
+ },
+ {
+  "theft_id": 53,
+  "recovered": 0,
+  "offline_chance_pct": 1.23,
+  "report": "{\"BIKE_MAKE\": \"OTHER\", \"BIKE_TYPE\": \"EL\", \"BIKE_COLOUR\": \"WHI\", \"BIKE_COST\": 850.0, \"BIKE_SPEED\": 30.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"February\", \"OCC_DOW\": \"Saturday\", \"OCC_HOUR\": 15, \"REPORT_DELAY_DAYS\": 1, \"PREMISES_TYPE\": \"Outside\", \"LOCATION_TYPE\": \"Parking Lots (Apt., Commercial Or Non-Commercial)\", \"DIVISION\": \"D51\", \"NEIGHBOURHOOD_158\": \"Moss Park (73)\", \"LAT_WGS84\": 43.6533743924781, \"LONG_WGS84\": -79.3691329532559}"
+ },
+ {
+  "theft_id": 59,
+  "recovered": 0,
+  "offline_chance_pct": 1.1,
+  "report": "{\"BIKE_MAKE\": \"OTHER\", \"BIKE_TYPE\": \"EL\", \"BIKE_COLOUR\": \"BLK\", \"BIKE_SPEED\": 1.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"February\", \"OCC_DOW\": \"Friday\", \"OCC_HOUR\": 17, \"REPORT_DELAY_DAYS\": 0, \"PREMISES_TYPE\": \"Outside\", \"LOCATION_TYPE\": \"Streets, Roads, Highways (Bicycle Path, Private Road)\", \"DIVISION\": \"D51\", \"NEIGHBOURHOOD_158\": \"Moss Park (73)\", \"LAT_WGS84\": 43.6572984964023, \"LONG_WGS84\": -79.3734416516915}"
+ },
+ {
+  "theft_id": 63,
+  "recovered": 0,
+  "offline_chance_pct": 0.51,
+  "report": "{\"BIKE_MAKE\": \"OT\", \"BIKE_TYPE\": \"EL\", \"BIKE_COLOUR\": \"YEL\", \"BIKE_COST\": 1750.0, \"BIKE_SPEED\": 32.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"January\", \"OCC_DOW\": \"Wednesday\", \"OCC_HOUR\": 18, \"REPORT_DELAY_DAYS\": 41, \"PREMISES_TYPE\": \"Apartment\", \"LOCATION_TYPE\": \"Apartment (Rooming House, Condo)\", \"DIVISION\": \"D52\", \"NEIGHBOURHOOD_158\": \"Bay-Cloverhill (169)\", \"LAT_WGS84\": 43.6624776015813, \"LONG_WGS84\": -79.386365245813}"
+ },
+ {
+  "theft_id": 67,
+  "recovered": 0,
+  "offline_chance_pct": 1.3,
+  "report": "{\"BIKE_MAKE\": \"RALEIGH\", \"BIKE_TYPE\": \"RC\", \"BIKE_COLOUR\": \"BLK\", \"BIKE_COST\": 500.0, \"BIKE_SPEED\": 10.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"February\", \"OCC_DOW\": \"Sunday\", \"OCC_HOUR\": 19, \"REPORT_DELAY_DAYS\": 0, \"PREMISES_TYPE\": \"House\", \"LOCATION_TYPE\": \"Single Home, House (Attach Garage, Cottage, Mobile)\", \"DIVISION\": \"D51\", \"NEIGHBOURHOOD_158\": \"Cabbagetown-South St.James Town (71)\", \"LAT_WGS84\": 43.6665298056335, \"LONG_WGS84\": -79.3656152603307}"
+ },
+ {
+  "theft_id": 75,
+  "recovered": 0,
+  "offline_chance_pct": 2.48,
+  "report": "{\"BIKE_MAKE\": \"E-FADA\", \"BIKE_TYPE\": \"EL\", \"BIKE_COLOUR\": \"BLK\", \"BIKE_COST\": 2000.0, \"BIKE_SPEED\": 1.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"February\", \"OCC_DOW\": \"Monday\", \"OCC_HOUR\": 9, \"REPORT_DELAY_DAYS\": 0, \"PREMISES_TYPE\": \"House\", \"LOCATION_TYPE\": \"Single Home, House (Attach Garage, Cottage, Mobile)\", \"DIVISION\": \"D23\", \"NEIGHBOURHOOD_158\": \"Mount Olive-Silverstone-Jamestown (2)\", \"LAT_WGS84\": 43.7509834780816, \"LONG_WGS84\": -79.5870386777795}"
+ },
+ {
+  "theft_id": 77,
+  "recovered": 0,
+  "offline_chance_pct": 0.44,
+  "report": "{\"BIKE_MAKE\": \"GI\", \"BIKE_TYPE\": \"MT\", \"BIKE_COLOUR\": \"BLK\", \"BIKE_COST\": 1400.0, \"BIKE_SPEED\": 21.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"January\", \"OCC_DOW\": \"Saturday\", \"OCC_HOUR\": 0, \"REPORT_DELAY_DAYS\": 37, \"PREMISES_TYPE\": \"Apartment\", \"LOCATION_TYPE\": \"Apartment (Rooming House, Condo)\", \"DIVISION\": \"D52\", \"NEIGHBOURHOOD_158\": \"Bay-Cloverhill (169)\", \"LAT_WGS84\": 43.6674341066959, \"LONG_WGS84\": -79.3884986468509}"
+ },
+ {
+  "theft_id": 88,
+  "recovered": 0,
+  "offline_chance_pct": 1.27,
+  "report": "{\"BIKE_MAKE\": \"EMMO\", \"BIKE_TYPE\": \"EL\", \"BIKE_COLOUR\": \"YEL\", \"BIKE_COST\": 2000.0, \"BIKE_SPEED\": 1.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"March\", \"OCC_DOW\": \"Thursday\", \"OCC_HOUR\": 9, \"REPORT_DELAY_DAYS\": 0, \"PREMISES_TYPE\": \"Outside\", \"LOCATION_TYPE\": \"Open Areas (Lakes, Parks, Rivers)\", \"DIVISION\": \"D51\", \"NEIGHBOURHOOD_158\": \"Moss Park (73)\", \"LAT_WGS84\": 43.6561628952666, \"LONG_WGS84\": -79.3700991535413}"
+ },
+ {
+  "theft_id": 93,
+  "recovered": 0,
+  "offline_chance_pct": 2.12,
+  "report": "{\"BIKE_MAKE\": \"OT\", \"BIKE_TYPE\": \"OT\", \"BIKE_COLOUR\": \"WHI\", \"BIKE_COST\": 2500.0, \"BIKE_SPEED\": 18.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"March\", \"OCC_DOW\": \"Saturday\", \"OCC_HOUR\": 7, \"REPORT_DELAY_DAYS\": 0, \"PREMISES_TYPE\": \"Other\", \"LOCATION_TYPE\": \"Private Property Structure (Pool, Shed, Detached Garage)\", \"DIVISION\": \"D53\", \"NEIGHBOURHOOD_158\": \"Leaside-Bennington (56)\", \"LAT_WGS84\": 43.7112946594355, \"LONG_WGS84\": -79.3665076974801}"
+ },
+ {
+  "theft_id": 99,
+  "recovered": 0,
+  "offline_chance_pct": 0.78,
+  "report": "{\"BIKE_MAKE\": \"OTHER\", \"BIKE_TYPE\": \"MT\", \"BIKE_COLOUR\": \"GRN\", \"BIKE_COST\": 200.0, \"BIKE_SPEED\": 10.0, \"OCC_YEAR\": 2014, \"OCC_MONTH\": \"March\", \"OCC_DOW\": \"Monday\", \"OCC_HOUR\": 19, \"REPORT_DELAY_DAYS\": 0, \"PREMISES_TYPE\": \"Apartment\", \"LOCATION_TYPE\": \"Apartment (Rooming House, Condo)\", \"DIVISION\": \"D51\", \"NEIGHBOURHOOD_158\": \"North St.James Town (74)\", \"LAT_WGS84\": 43.6672884064532, \"LONG_WGS84\": -79.3737671550415}"
+ }
+]

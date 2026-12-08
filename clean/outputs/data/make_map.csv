@@ -1,0 +1,1250 @@
+raw,clean,rule,bikes
+OT,OTHER,manual abbreviation / typo,7781
+GI,GIANT,unique prefix,2241
+OTHER,OTHER,full brand name,2092
+TR,TREK,unique prefix,2018
+TREK,TREK,full brand name,904
+CC,CCM,unique prefix,856
+SU,SU,ambiguous prefix (kept),828
+GIANT,GIANT,full brand name,775
+CA,CANNONDALE,unique prefix,765
+RA,RALEIGH,unique prefix,719
+SC,SC,ambiguous prefix (kept),701
+SPECIALIZED,SPECIALIZED,full brand name,681
+GT,GT,kept as written,677
+OTHE,OTHER,manual abbreviation / typo,648
+KO,KONA,unique prefix,552
+CCM,CCM,full brand name,449
+EMMO,EMMO,full brand name,421
+NORCO,NORCO,full brand name,396
+FJ,FUJI,manual abbreviation / typo,366
+SUPERCYCLE,SUPERCYCLE,full brand name,342
+RM,ROCKY MOUNTAIN,manual abbreviation / typo,326
+MA,MA,ambiguous prefix (kept),308
+CANNONDALE,CANNONDALE,full brand name,285
+RALEIGH,RALEIGH,full brand name,262
+KH,KHS,unique prefix,260
+SCHWINN,SCHWINN,full brand name,244
+KONA,KONA,full brand name,202
+DB,DIAMONDBACK,manual abbreviation / typo,177
+EM,EMMO,unique prefix,157
+DEVINCI,DEVINCI,full brand name,155
+BI,BIANCHI,unique prefix,136
+SPEC,SPECIALIZED,unique prefix,133
+FUJI,FUJI,full brand name,125
+ROCKY MOUNTAIN,ROCKY MOUNTAIN,full brand name,121
+GF,GARY FISHER,manual abbreviation / typo,117
+OPUS,OPUS,full brand name,111
+GIAN,GIANT,unique prefix,106
+CERVELO,CERVELO,full brand name,104
+JAMIS,JAMIS,full brand name,102
+KHS,KHS,full brand name,102
+HF,HF,kept as written,91
+IN,INFINITY,unique prefix,89
+SUPE,SUPERCYCLE,unique prefix,83
+FELT,FELT,full brand name,77
+PE,PEUGEOT,unique prefix,76
+MO,MONGOOSE,unique prefix,75
+MARIN OR MARINO,MARIN OR MARINO,full brand name,74
+SCOTT,SCOTT,full brand name,73
+NORC,NORCO,unique prefix,72
+RALE,RALEIGH,unique prefix,68
+MIELE,MIELE,full brand name,66
+BIANCHI,BIANCHI,full brand name,65
+NCM,NCM,full brand name,63
+AMEG,AMEGO,unique prefix,60
+IH,IH,kept as written,55
+GARY FISHER,GARY FISHER,full brand name,50
+NAKAMURA,NAKAMURA,full brand name,46
+CANN,CANNONDALE,unique prefix,45
+NEXT,NEXT,full brand name,44
+BRODIE,BRODIE,full brand name,44
+DAYMAK,DAYMAK,full brand name,43
+LOUIS GARNEAU,LOUIS GARNEAU,full brand name,43
+HUFFY,HUFFY,full brand name,42
+MONGOOSE,MONGOOSE,full brand name,41
+INFINITY,INFINITY,full brand name,40
+AMEGO,AMEGO,full brand name,40
+DIAMONDBACK,DIAMONDBACK,full brand name,36
+SP,SPECIALIZED,unique prefix,36
+LIV,LIV,full brand name,34
+SEGWAY,SEGWAY,full brand name,32
+PEUGEOT,PEUGEOT,full brand name,32
+FORTRESS,FORTRESS,full brand name,29
+HYPER,HYPER,full brand name,29
+DEVI,DEVINCI,unique prefix,28
+AQUILA,AQUILA,full brand name,27
+DIAM,DIAMONDBACK,unique prefix,26
+IRON HORSE,IRON HORSE,full brand name,26
+MARI,MARIN OR MARINO,unique prefix,25
+AQUI,AQUILA,unique prefix,24
+MASI,MASI,full brand name,22
+HUFF,HUFFY,unique prefix,22
+SCHW,SCHWINN,unique prefix,22
+CR,CR,kept as written,22
+JETSON,JETSON,full brand name,22
+VELEC,VELEC,full brand name,20
+SURLY,SURLY,full brand name,20
+TANKX,TANKX,full brand name,20
+ROCK,ROCKY MOUNTAIN,unique prefix,19
+GOTRAX,GOTRAX,kept as written,19
+MARIN,MARIN,kept as written,19
+BMX,BMX,kept as written,19
+ZOOMO,ZOOMO,kept as written,19
+ARGON 18,ARGON 18,kept as written,18
+HARO,HARO,kept as written,18
+AVENTON,AVENTON,kept as written,18
+ELECTRA,ELECTRA,kept as written,18
+ELEC,ELEC,kept as written,17
+MOVIN,MOVIN,kept as written,17
+SCOT,SCOTT,unique prefix,17
+CUBE,CUBE,kept as written,16
+NINEBOT,NINEBOT,kept as written,16
+BIAN,BIANCHI,unique prefix,15
+MEC,MEC,kept as written,15
+SANTA CRUZ,SANTA CRUZ,kept as written,15
+DIADORA,DIADORA,kept as written,15
+DIAMOND BACK,DIAMONDBACK,only spaces differ,14
+BA,BA,kept as written,14
+U K,U K,kept as written,14
+GENESIS,GENESIS,kept as written,14
+SPORTEK,SPORTEK,kept as written,14
+DCO,DCO,kept as written,14
+NORTHROCK,NORTHROCK,kept as written,13
+GARNEAU,GARNEAU,kept as written,13
+AMIGO,AMIGO,kept as written,13
+RE,RE,kept as written,13
+YT,YT,kept as written,13
+JAMI,JAMIS,unique prefix,12
+LINUS,LINUS,kept as written,12
+EVO,EVO,kept as written,11
+EBIKE,EBIKE,kept as written,11
+SA,SA,kept as written,11
+RAZOR,RAZOR,kept as written,10
+ORBEA,ORBEA,kept as written,10
+BMC,BMC,kept as written,10
+FOCUS,FOCUS,kept as written,10
+EMO,EMO,kept as written,10
+LOUI,LOUIS GARNEAU,unique prefix,10
+STROMER,STROMER,kept as written,10
+RAD,RAD,kept as written,10
+NAKA,NAKAMURA,unique prefix,10
+YETI,YETI,kept as written,9
+BROD,BRODIE,unique prefix,9
+MOVELO,MOVELO,kept as written,9
+SUN,SUN,kept as written,9
+BL,BL,kept as written,9
+EVERYDAY,EVERYDAY,kept as written,9
+APOLLO,APOLLO,kept as written,9
+RIDLEY,RIDLEY,kept as written,9
+BTWI,BTWIN,manual abbreviation / typo,9
+INFI,INFINITY,unique prefix,8
+COLNAGO,COLNAGO,kept as written,8
+GIO,GIO,kept as written,8
+UNKN,UNKN,kept as written,8
+VELO SPORT,VELO SPORT,kept as written,8
+MIEL,MIELE,unique prefix,8
+ZYGG,ZYGG,kept as written,7
+TU,TU,kept as written,7
+TT,TT,kept as written,7
+GHOST,GHOST,kept as written,7
+CANADIAN TIRE,CANADIAN TIRE,kept as written,7
+URBANITE,URBANITE,kept as written,7
+K2,K2,kept as written,7
+VOLT,VOLT,kept as written,7
+ARGO,ARGO,kept as written,7
+CARRERA,CARRERA,kept as written,6
+TECH TEAM,TECH TEAM,kept as written,6
+LEMOND,LEMOND,kept as written,6
+CERV,CERVELO,unique prefix,6
+REEBOK,REEBOK,kept as written,6
+BTWIN,BTWIN,kept as written,6
+RAPTOR,RAPTOR,kept as written,6
+DAYM,DAYMAK,unique prefix,6
+PINARELLO,PINARELLO,kept as written,6
+DAYMARK,DAYMAK,manual abbreviation / typo,6
+REID,REID,kept as written,6
+CUSTOM,CUSTOM,kept as written,6
+HU,HUFFY,unique prefix,6
+HIBOY,HIBOY,kept as written,6
+ORYX,ORYX,kept as written,6
+ET CYCLE,ET CYCLE,kept as written,6
+KLEIN,KLEIN,kept as written,6
+MINELLI,MINELLI,kept as written,6
+MI,MIELE,unique prefix,6
+BARL,BARL,kept as written,5
+DECATHLON,DECATHLON,kept as written,5
+CINELLI,CINELLI,kept as written,5
+MONG,MONGOOSE,unique prefix,5
+PRIDE,PRIDE,kept as written,5
+BMW,BMW,kept as written,5
+NORTH ROCK,NORTHROCK,only spaces differ,5
+CAPIX,CAPIX,kept as written,5
+LITE SPEED,LITE SPEED,kept as written,5
+BIKE SHARE,BIKE SHARE,kept as written,5
+NIU,NIU,kept as written,5
+PR,PR,kept as written,5
+GO TRAX,GOTRAX,only spaces differ,5
+WHEELSPEED,WHEELSPEED,kept as written,5
+MARINONI,MARINONI,kept as written,5
+LOOK,LOOK,kept as written,5
+DAHO,DAHON,manual abbreviation / typo,5
+EAGLE,EAGLE,kept as written,5
+REGAL,REGAL,kept as written,5
+VELO,VELO,kept as written,5
+UNKOWN,UNKOWN,kept as written,5
+DAVINCI,DAVINCI,kept as written,5
+NCM MOSCOW,NCM MOSCOW,kept as written,5
+ALL CITY,ALL CITY,kept as written,5
+GYROCOPTERS,GYROCOPTERS,kept as written,4
+GAZELLE,GAZELLE,kept as written,4
+JEEP,JEEP,kept as written,4
+MOSCOW,MOSCOW,kept as written,4
+MOTORINO,MOTORINO,kept as written,4
+REDLINE,REDLINE,kept as written,4
+TRIUMPH,TRIUMPH,kept as written,4
+DA VINCI,DAVINCI,only spaces differ,4
+LANKELEISI,LANKELEISI,kept as written,4
+BASS,BASS,kept as written,4
+THIN BLUE LINE,THIN BLUE LINE,kept as written,4
+SIMCOE,SIMCOE,kept as written,4
+AVIGO,AVIGO,kept as written,4
+NISHIKI,NISHIKI,kept as written,4
+CRITICAL,CRITICAL,kept as written,4
+STATE,STATE,kept as written,4
+PBSC,PBSC,kept as written,4
+TMC,TMC,kept as written,4
+SWIFT,SWIFT,kept as written,4
+SUPER CYCLE,SUPERCYCLE,only spaces differ,4
+BEACHMAN,BEACHMAN,kept as written,4
+DELSOL,DELSOL,kept as written,4
+RIZE,RIZE,kept as written,4
+SHIMANO,SHIMANO,kept as written,4
+SPOR,SPOR,kept as written,4
+MCM,MCM,kept as written,4
+TAO TAO,TAO TAO,kept as written,4
+UNKNONW,UNKNONW,kept as written,3
+TALON,TALON,kept as written,3
+MERIDA,MERIDA,kept as written,3
+PIRELLI,PIRELLI,kept as written,3
+MIKA,MIKA,kept as written,3
+XINRI,XINRI,kept as written,3
+KUOTA,KUOTA,kept as written,3
+CARR,CARR,kept as written,3
+BONTRAGER,BONTRAGER,kept as written,3
+DAMCO,DAMCO,kept as written,3
+NO NAME,NO NAME,kept as written,3
+DAYMAC,DAYMAC,kept as written,3
+PROT,PROT,kept as written,3
+POPULO,POPULO,kept as written,3
+IBIS,IBIS,kept as written,3
+RAVEN,RAVEN,kept as written,3
+MERCIER,MERCIER,kept as written,3
+FORESTER,FORESTER,kept as written,3
+HEYBIKE,HEYBIKE,kept as written,3
+TRUE,TRUE,kept as written,3
+URBAN,URBAN,kept as written,3
+PEUG,PEUGEOT,unique prefix,3
+SALSA,SALSA,kept as written,3
+MOTOBECANE,MOTOBECANE,kept as written,3
+QUEST,QUEST,kept as written,3
+TEV,TEV,kept as written,3
+WICKED,WICKED,kept as written,3
+ZOOM,ZOOM,kept as written,3
+IRON,IRON HORSE,unique prefix,3
+IGO,IGO,kept as written,3
+TAO,TAO,kept as written,3
+TANK,TANKX,unique prefix,3
+TANK X,TANKX,only spaces differ,3
+DONKEY,DONKEY,kept as written,3
+VAGABOND,VAGABOND,kept as written,3
+MOVING,MOVING,kept as written,3
+MONSTER,MONSTER,kept as written,3
+ENVO,ENVO,kept as written,3
+GARY,GARY FISHER,unique prefix,3
+BISON,BISON,kept as written,3
+DYNACRAFT,DYNACRAFT,kept as written,3
+LAPIERRE,LAPIERRE,kept as written,3
+DAHON,DAHON,kept as written,3
+ABICI,ABICI,kept as written,3
+OTH,OTHER,manual abbreviation / typo,3
+ET,ET,kept as written,3
+TECH,TECH,kept as written,3
+UKNOWN,UKNOWN,kept as written,3
+RADPOWER,RADPOWER,kept as written,3
+KIWI,KIWI,kept as written,3
+CYCLEMANIA,CYCLEMANIA,kept as written,3
+PEDEGO,PEDEGO,kept as written,3
+LEADER,LEADER,kept as written,3
+E BIKE,EBIKE,only spaces differ,3
+CLASSIC,CLASSIC,kept as written,2
+PROTOUR,PROTOUR,kept as written,2
+LITE,LITE,kept as written,2
+FUSE,FUSE,kept as written,2
+ACID CUBE,ACID CUBE,kept as written,2
+CANONDALE,CANONDALE,kept as written,2
+CAN TIRE,CAN TIRE,kept as written,2
+ALLEZ,ALLEZ,kept as written,2
+CONA,CONA,kept as written,2
+MATE,MATE,kept as written,2
+VILANO,VILANO,kept as written,2
+BURLEY,BURLEY,kept as written,2
+REGULAR,REGULAR,kept as written,2
+DK,DK,kept as written,2
+SKYLINE,SKYLINE,kept as written,2
+CMT,CMT,kept as written,2
+BREEZER,BREEZER,kept as written,2
+PIVOT,PIVOT,kept as written,2
+SOLO ROCK,SOLO ROCK,kept as written,2
+UNKNOW,UNKNOW,kept as written,2
+GAINT,GAINT,kept as written,2
+ZYCLE,ZYCLE,kept as written,2
+STERN,STERN,kept as written,2
+HOOLIGAN,HOOLIGAN,kept as written,2
+SIXTHREEZERO,SIXTHREEZERO,kept as written,2
+THULE,THULE,kept as written,2
+BARLETTA,BARLETTA,kept as written,2
+BATAVUS,BATAVUS,kept as written,2
+DUTCHI,DUTCHI,kept as written,2
+PAVAN,PAVAN,kept as written,2
+RADCITY,RADCITY,kept as written,2
+DAYMACK,DAYMACK,kept as written,2
+LEO,LEO,kept as written,2
+MOTORX,MOTORX,kept as written,2
+ANCHEER,ANCHEER,kept as written,2
+MOME,MOME,kept as written,2
+SPECIALIZE,SPECIALIZE,kept as written,2
+ROCKRIDER,ROCKRIDER,kept as written,2
+WOLFF,WOLFF,kept as written,2
+BIXI,BIXI,kept as written,2
+REDL,REDL,kept as written,2
+HYPER BEAR,HYPER BEAR,kept as written,2
+NCM MILANO,NCM MILANO,kept as written,2
+AKEZ,AKEZ,kept as written,2
+SUPER 73,SUPER 73,kept as written,2
+AXIMA,AXIMA,kept as written,2
+CANNANDALE,CANNANDALE,kept as written,2
+JUNCTION,JUNCTION,kept as written,2
+RBSM,RBSM,kept as written,2
+TRIBAN,TRIBAN,kept as written,2
+COLN,COLN,kept as written,2
+KINGSONG,KINGSONG,kept as written,2
+BIKE SHARE T O,BIKE SHARE T O,kept as written,2
+BATCH,BATCH,kept as written,2
+ZDZA,ZDZA,kept as written,2
+EUYBIKE,EUYBIKE,kept as written,2
+EUY,EUY,kept as written,2
+RAD POWER,RADPOWER,only spaces differ,2
+ZUMO,ZUMO,kept as written,2
+RADWAGON,RADWAGON,kept as written,2
+TRUE NORTH,TRUE NORTH,kept as written,2
+HIMIWAY,HIMIWAY,kept as written,2
+MOMENTUM,MOMENTUM,kept as written,2
+PINA,PINA,kept as written,2
+TANKS,TANKS,kept as written,2
+ISINWHEEL,ISINWHEEL,kept as written,2
+VELEC CITI,VELEC CITI,kept as written,2
+STRO,STRO,kept as written,2
+BUTTER,BUTTER,kept as written,2
+0,0,kept as written,2
+B TWIN,BTWIN,only spaces differ,2
+YADEA,YADEA,kept as written,2
+DOST,DOST,kept as written,2
+SPARK,SPARK,kept as written,2
+XIAOMI,XIAOMI,kept as written,2
+ELBY,ELBY,kept as written,2
+VAGA,VAGA,kept as written,2
+WALMART,WALMART,kept as written,2
+ROAD MASTER,ROAD MASTER,kept as written,2
+SEVEN PEAKS,SEVEN PEAKS,kept as written,2
+PURE FIX,PURE FIX,kept as written,2
+JUGGERNAUT,JUGGERNAUT,kept as written,2
+VIVI,VIVI,kept as written,2
+SOMA,SOMA,kept as written,2
+COSTCO,COSTCO,kept as written,2
+CANYON,CANYON,kept as written,2
+MERCEDES,MERCEDES,kept as written,2
+NARCO,NARCO,kept as written,2
+VIKING,VIKING,kept as written,2
+BIOMEGA,BIOMEGA,kept as written,2
+GRAVEL,GRAVEL,kept as written,2
+GM,GM,kept as written,2
+ALGONQUIN,ALGONQUIN,kept as written,2
+VERZA,VERZA,kept as written,2
+ALVAS,ALVAS,kept as written,2
+FRIKE,FRIKE,kept as written,2
+RADRUNNER,RADRUNNER,kept as written,2
+RADROVER,RADROVER,kept as written,2
+FYXATION,FYXATION,kept as written,2
+HOVER WAY,HOVER WAY,kept as written,2
+LECTRIC,LECTRIC,kept as written,2
+9 BOT,9 BOT,kept as written,2
+VIPER,VIPER,kept as written,2
+RAD POWER BIKE,RAD POWER BIKE,kept as written,2
+GO PLUS,GO PLUS,kept as written,2
+LEMO,LEMO,kept as written,2
+SPEACIALIZED,SPEACIALIZED,kept as written,2
+BEAR MOUNTAIN,BEAR MOUNTAIN,kept as written,2
+MONTANA,MONTANA,kept as written,2
+PRAGUE,PRAGUE,kept as written,2
+VICTORY,VICTORY,kept as written,2
+HONDA,HONDA,kept as written,2
+AVALANCHE,AVALANCHE,kept as written,2
+DIAMANT,DIAMANT,kept as written,2
+A Z SOURCES,A Z SOURCES,kept as written,2
+CUSTOM MADE,CUSTOM MADE,kept as written,2
+RETROSPEC,RETROSPEC,kept as written,2
+SCORPION,SCORPION,kept as written,2
+BLUE AVENUE,BLUE AVENUE,kept as written,2
+A2B,A2B,kept as written,2
+MCKINLEY,MCKINLEY,kept as written,2
+KARAKORAM,KARAKORAM,kept as written,2
+MKM,MKM,kept as written,2
+BASSO,BASSO,kept as written,2
+EASY MOTION,EASY MOTION,kept as written,2
+BLACK,BLACK,kept as written,2
+FREE SPIRIT,FREE SPIRIT,kept as written,2
+DIAMOND,DIAMOND,kept as written,2
+KONO,KONO,kept as written,2
+KUWAHARA,KUWAHARA,kept as written,2
+PUREFIX,PURE FIX,only spaces differ,2
+PEUGOT,PEUGOT,kept as written,2
+HEAD,HEAD,kept as written,2
+PIERROT,PIERROT,kept as written,2
+DYNASTY,DYNASTY,kept as written,2
+LINUX,LINUX,kept as written,2
+BLADE,BLADE,kept as written,2
+ECOPED,ECOPED,kept as written,2
+WHEELER,WHEELER,kept as written,2
+SEKINE,SEKINE,kept as written,2
+ROCKHOPPER,ROCKHOPPER,kept as written,2
+JANGO,JANGO,kept as written,2
+SE DRAFT,SE DRAFT,kept as written,2
+DECATHALON,DECATHALON,kept as written,2
+MIKADO,MIKADO,kept as written,2
+MURRAY,MURRAY,kept as written,2
+MOUNTAIN CO OP,MOUNTAIN CO OP,kept as written,2
+BIKE,BIKE,kept as written,2
+PATHFINDER,PATHFINDER,kept as written,2
+WISPER,WISPER,kept as written,2
+BLUE GIANT,BLUE GIANT,kept as written,2
+SOLOROCK,SOLO ROCK,only spaces differ,2
+FIORI,FIORI,kept as written,2
+ORANGE,ORANGE,kept as written,2
+POWERTRAIL,POWERTRAIL,kept as written,1
+MERCEDES BENZ,MERCEDES BENZ,kept as written,1
+TWITTER,TWITTER,kept as written,1
+RAID PRO,RAID PRO,kept as written,1
+TYPHOON,TYPHOON,kept as written,1
+CYGOLITE,CYGOLITE,kept as written,1
+EWILD,EWILD,kept as written,1
+RMB,RMB,kept as written,1
+GHOST BICYCLE,GHOST BICYCLE,kept as written,1
+KANIS,KANIS,kept as written,1
+SCWHINN,SCWHINN,kept as written,1
+JM,JM,kept as written,1
+WAHOO 26,WAHOO 26,kept as written,1
+KHS BICYCLES,KHS BICYCLES,kept as written,1
+ARGON,ARGON,kept as written,1
+S MAX,S MAX,kept as written,1
+BERLIN,BERLIN,kept as written,1
+REAR,REAR,kept as written,1
+INTENSE,INTENSE,kept as written,1
+JAMIES,JAMIES,kept as written,1
+ENNO,ENNO,kept as written,1
+KNIFE,KNIFE,kept as written,1
+FELT SIX,FELT SIX,kept as written,1
+CAPITOL,CAPITOL,kept as written,1
+GIMELLI,GIMELLI,kept as written,1
+HEMO,HEMO,kept as written,1
+PURE CITY,PURE CITY,kept as written,1
+UNO RISER,UNO RISER,kept as written,1
+TRAILRUNNER,TRAILRUNNER,kept as written,1
+KENT INTERNATIO,KENT INTERNATIO,kept as written,1
+NROCO,NROCO,kept as written,1
+META,META,kept as written,1
+VIPERMAX APOLLO,VIPERMAX APOLLO,kept as written,1
+HIGHLAND,HIGHLAND,kept as written,1
+BIKE SHARE TORO,BIKE SHARE TORO,kept as written,1
+JAMESON,JAMESON,kept as written,1
+NORDIC,NORDIC,kept as written,1
+THOMPSON,THOMPSON,kept as written,1
+CIVIA,CIVIA,kept as written,1
+V BIKE,V BIKE,kept as written,1
+NORGO,NORGO,kept as written,1
+TREX 2X 8000,TREX 2X 8000,kept as written,1
+HSM,HSM,kept as written,1
+VADADO,VADADO,kept as written,1
+GEN 3,GEN 3,kept as written,1
+EWIN,EWIN,kept as written,1
+SHENGMIL,SHENGMIL,kept as written,1
+HILANDER,HILANDER,kept as written,1
+GTE,GTE,kept as written,1
+RONDO,RONDO,kept as written,1
+GORTRAX,GORTRAX,kept as written,1
+9 BOT MAX,9 BOT MAX,kept as written,1
+SWOBO,SWOBO,kept as written,1
+SUJI,SUJI,kept as written,1
+CITY BIKE,CITY BIKE,kept as written,1
+UNKNONN,UNKNONN,kept as written,1
+LYON,LYON,kept as written,1
+XIN RI,XINRI,only spaces differ,1
+BIKESHARET O,BIKE SHARE T O,only spaces differ,1
+GOLDEN,GOLDEN,kept as written,1
+SPECIALISED,SPECIALISED,kept as written,1
+SCOTT ASPECT,SCOTT ASPECT,kept as written,1
+VELTEC,VELTEC,kept as written,1
+EWHEEL,EWHEEL,kept as written,1
+NUI,NUI,kept as written,1
+ITALIO,ITALIO,kept as written,1
+EBAIK,EBAIK,kept as written,1
+JAMISON,JAMISON,kept as written,1
+PLUTO R,PLUTO R,kept as written,1
+LEGACY,LEGACY,kept as written,1
+DAY MARK PARIS,DAY MARK PARIS,kept as written,1
+HATCH,HATCH,kept as written,1
+TOBA,TOBA,kept as written,1
+TANIK,TANIK,kept as written,1
+KICK SCOOTER,KICK SCOOTER,kept as written,1
+VERGE,VERGE,kept as written,1
+VELEACITY,VELEACITY,kept as written,1
+JOSE,JOSE,kept as written,1
+YUKON,YUKON,kept as written,1
+ROSSIN,ROSSIN,kept as written,1
+HIGH PEAK,HIGH PEAK,kept as written,1
+MAX S,MAX S,kept as written,1
+MECHANICAL,MECHANICAL,kept as written,1
+UXWING,UXWING,kept as written,1
+SPELIAZED,SPELIAZED,kept as written,1
+LUV,LUV,kept as written,1
+PATH RIDER,PATH RIDER,kept as written,1
+RUSH,RUSH,kept as written,1
+NANROBOT SEGWAY,NANROBOT SEGWAY,kept as written,1
+CHEROKEE,CHEROKEE,kept as written,1
+BAJA,BAJA,kept as written,1
+SPYDER,SPYDER,kept as written,1
+YONGE IS,YONGE IS,kept as written,1
+MCM MOSCOW,MCM MOSCOW,kept as written,1
+BANANA,BANANA,kept as written,1
+KONA KILAUEA,KONA KILAUEA,kept as written,1
+MIRRACO,MIRRACO,kept as written,1
+DAYTONA,DAYTONA,kept as written,1
+WORKSMAN,WORKSMAN,kept as written,1
+OP,OPUS,unique prefix,1
+STORMER,STORMER,kept as written,1
+ELECTRA FADA,ELECTRA FADA,kept as written,1
+GITANE,GITANE,kept as written,1
+ONYX,ONYX,kept as written,1
+ZAP,ZAP,kept as written,1
+STARK,STARK,kept as written,1
+NYCPF,NYCPF,kept as written,1
+TAGA,TAGA,kept as written,1
+GT PRO,GT PRO,kept as written,1
+FREEDOM,FREEDOM,kept as written,1
+EUROPEAN,EUROPEAN,kept as written,1
+JMC,JMC,kept as written,1
+HAMPSTEN,HAMPSTEN,kept as written,1
+1 FASHION,1 FASHION,kept as written,1
+NSM,NSM,kept as written,1
+UNKONWN,UNKONWN,kept as written,1
+GRASSHOPPER,GRASSHOPPER,kept as written,1
+MOSCOW PLUS,MOSCOW PLUS,kept as written,1
+DIABORA,DIABORA,kept as written,1
+MADD GEAR,MADD GEAR,kept as written,1
+CITI PLUS,CITI PLUS,kept as written,1
+DEL SOL,DELSOL,only spaces differ,1
+BENTLEY,BENTLEY,kept as written,1
+STRONG,STRONG,kept as written,1
+SUNDAY,SUNDAY,kept as written,1
+BOROUGH,BOROUGH,kept as written,1
+BROMPTON,BROMPTON,kept as written,1
+MIELE UMBRIA,MIELE UMBRIA,kept as written,1
+EGLOBAL,EGLOBAL,kept as written,1
+SCOTT SPEEDSTER,SCOTT SPEEDSTER,kept as written,1
+WAGON,WAGON,kept as written,1
+AZOR,AZOR,kept as written,1
+RIESE MULLER,RIESE MULLER,kept as written,1
+UNKNOWNN,UNKNOWNN,kept as written,1
+SACHS,SACHS,kept as written,1
+SE,SEGWAY,unique prefix,1
+ET CYCLES,ET CYCLES,kept as written,1
+EPIC CYCLE,EPIC CYCLE,kept as written,1
+SEARS,SEARS,kept as written,1
+NCM MOOSCOW,NCM MOOSCOW,kept as written,1
+INMOTION,INMOTION,kept as written,1
+SUPER73,SUPER 73,only spaces differ,1
+TRAK,TRAK,kept as written,1
+SLANE,SLANE,kept as written,1
+SILVER SPRING,SILVER SPRING,kept as written,1
+FEIT,FEIT,kept as written,1
+GOTREX,GOTREX,kept as written,1
+TUNDRA,TUNDRA,kept as written,1
+SYNERGY,SYNERGY,kept as written,1
+VAYMAK,VAYMAK,kept as written,1
+POMONA,POMONA,kept as written,1
+GYRO,GYRO,kept as written,1
+VELCO,VELCO,kept as written,1
+TAO LEO,TAO LEO,kept as written,1
+GRIZZLY,GRIZZLY,kept as written,1
+RS5000,RS5000,kept as written,1
+FUGI,FUGI,kept as written,1
+GYRO COPTER,GYRO COPTER,kept as written,1
+METAKOO,METAKOO,kept as written,1
+RED SKY,RED SKY,kept as written,1
+ULTRAMOTOR,ULTRAMOTOR,kept as written,1
+CRITICAL CYCLES,CRITICAL CYCLES,kept as written,1
+EMMOZONE,EMMOZONE,kept as written,1
+CROSSROADS,CROSSROADS,kept as written,1
+RATTAN,RATTAN,kept as written,1
+EUROAIKE,EUROAIKE,kept as written,1
+TRAVELLER,TRAVELLER,kept as written,1
+SUNRISE,SUNRISE,kept as written,1
+IDEAL,IDEAL,kept as written,1
+ECO,ECO,kept as written,1
+KONAR,KONAR,kept as written,1
+MAX BIKE,MAX BIKE,kept as written,1
+KOUGOO,KOUGOO,kept as written,1
+URBAN EXPRESS,URBAN EXPRESS,kept as written,1
+RAD POWER BIKES,RAD POWER BIKES,kept as written,1
+RALEIGT,RALEIGT,kept as written,1
+MICRO,MICRO,kept as written,1
+BRIDGESTONE,BRIDGESTONE,kept as written,1
+OT DIVERGE SPOR,OT DIVERGE SPOR,kept as written,1
+VERDE,VERDE,kept as written,1
+FUJI FEATHER,FUJI FEATHER,kept as written,1
+DAS KIT AMEGO,DAS KIT AMEGO,kept as written,1
+AUTOMINI,AUTOMINI,kept as written,1
+RIED,RIED,kept as written,1
+SMLRO,SMLRO,kept as written,1
+GREEN BIKE,GREEN BIKE,kept as written,1
+NIRVE,NIRVE,kept as written,1
+JUNCTION SIMPLI,JUNCTION SIMPLI,kept as written,1
+EGO,EGO,kept as written,1
+HARDO,HARDO,kept as written,1
+EWHEELS,EWHEELS,kept as written,1
+HITWAY,HITWAY,kept as written,1
+GO TRACK,GO TRACK,kept as written,1
+NITROUS,NITROUS,kept as written,1
+UT,UT,kept as written,1
+INISWHEEL,INISWHEEL,kept as written,1
+FAIRDALE,FAIRDALE,kept as written,1
+ROLEIGH,ROLEIGH,kept as written,1
+EFFI,EFFI,kept as written,1
+KONA SUTRA,KONA SUTRA,kept as written,1
+HEY BIKE,HEYBIKE,only spaces differ,1
+FLOURISH,FLOURISH,kept as written,1
+COBRA,COBRA,kept as written,1
+NORCO SCENE VLT,NORCO SCENE VLT,kept as written,1
+SIRRIUS,SIRRIUS,kept as written,1
+SPECILIZED,SPECILIZED,kept as written,1
+SEEYES,SEEYES,kept as written,1
+YAMEA,YAMEA,kept as written,1
+BLUE TRON,BLUE TRON,kept as written,1
+GT 11,GT 11,kept as written,1
+OVERTAKE,OVERTAKE,kept as written,1
+SHCWINN,SHCWINN,kept as written,1
+XTI,XTI,kept as written,1
+MYIATA,MYIATA,kept as written,1
+NINE BOT,NINEBOT,only spaces differ,1
+PROPELLA,PROPELLA,kept as written,1
+EUNORAU,EUNORAU,kept as written,1
+CONCORD,CONCORD,kept as written,1
+DIRTBIKE,DIRTBIKE,kept as written,1
+ROCKYMOUNTAIN,ROCKY MOUNTAIN,only spaces differ,1
+SAMEBIKE,SAMEBIKE,kept as written,1
+IBIKE,IBIKE,kept as written,1
+JANSNO,JANSNO,kept as written,1
+9BOT,9 BOT,only spaces differ,1
+FINDI,FINDI,kept as written,1
+NAVEE,NAVEE,kept as written,1
+DECACHLON,DECACHLON,kept as written,1
+JASION EB7,JASION EB7,kept as written,1
+ARIES,ARIES,kept as written,1
+BERTUS,BERTUS,kept as written,1
+TANX,TANX,kept as written,1
+JAVA,JAVA,kept as written,1
+ROCK RIDER,ROCKRIDER,only spaces differ,1
+WARRIOR,WARRIOR,kept as written,1
+TAMARACK,TAMARACK,kept as written,1
+OXFORD,OXFORD,kept as written,1
+CARLA TRAILER,CARLA TRAILER,kept as written,1
+TRIOBIKE,TRIOBIKE,kept as written,1
+CRAMEROTTI,CRAMEROTTI,kept as written,1
+HAOQI,HAOQI,kept as written,1
+MAXAM,MAXAM,kept as written,1
+LI,LIV,unique prefix,1
+WHEEL SPEED,WHEELSPEED,only spaces differ,1
+TERNVERG,TERNVERG,kept as written,1
+AAIRSK,AAIRSK,kept as written,1
+YUBA,YUBA,kept as written,1
+BROOKLYN CO,BROOKLYN CO,kept as written,1
+FALCON PRO,FALCON PRO,kept as written,1
+RIDE SHARE,RIDE SHARE,kept as written,1
+XINGYUE,XINGYUE,kept as written,1
+BH,BH,kept as written,1
+SURRON,SURRON,kept as written,1
+GIMELLY,GIMELLY,kept as written,1
+VELOTEQ,VELOTEQ,kept as written,1
+SUPARE,SUPARE,kept as written,1
+NEUTRONIC,NEUTRONIC,kept as written,1
+PBSC EFIT,PBSC EFIT,kept as written,1
+RAD ROVER 6PLUS,RAD ROVER 6PLUS,kept as written,1
+5THE WHEEL,5THE WHEEL,kept as written,1
+RANGER,RANGER,kept as written,1
+SWISS,SWISS,kept as written,1
+ADMIT,ADMIT,kept as written,1
+FUNHANG,FUNHANG,kept as written,1
+KUOTA KHARMA,KUOTA KHARMA,kept as written,1
+DIAMOND RACK,DIAMOND RACK,kept as written,1
+HUSK,HUSK,kept as written,1
+MERI,MERI,kept as written,1
+NAMI,NAMI,kept as written,1
+TRANSITION,TRANSITION,kept as written,1
+NS BIKES,NS BIKES,kept as written,1
+SCOTT ASPECT 10,SCOTT ASPECT 10,kept as written,1
+JASION,JASION,kept as written,1
+WIND,WIND,kept as written,1
+SANT,SANT,kept as written,1
+MCKINELY,MCKINELY,kept as written,1
+MINNOW,MINNOW,kept as written,1
+COSWHEEL,COSWHEEL,kept as written,1
+CIPHER,CIPHER,kept as written,1
+3T,3T,kept as written,1
+BEMIS,BEMIS,kept as written,1
+MANHATTAN,MANHATTAN,kept as written,1
+CIRCOOTER,CIRCOOTER,kept as written,1
+ZIZZO,ZIZZO,kept as written,1
+YAMANO,YAMANO,kept as written,1
+EMMA,EMMA,kept as written,1
+SPER73,SPER73,kept as written,1
+SURL,SURLY,unique prefix,1
+MICGARGI,MICGARGI,kept as written,1
+E FADA,E FADA,kept as written,1
+SCAPIN,SCAPIN,kept as written,1
+SWINN,SWINN,kept as written,1
+NAKANURA,NAKANURA,kept as written,1
+MASSI,MASSI,kept as written,1
+GOLD TRAX,GOLD TRAX,kept as written,1
+CHARGE,CHARGE,kept as written,1
+MOBIN,MOBIN,kept as written,1
+LAZER,LAZER,kept as written,1
+VELEC CITY,VELEC CITY,kept as written,1
+AMMO,AMMO,kept as written,1
+MIRRANCO,MIRRANCO,kept as written,1
+GLOBE,GLOBE,kept as written,1
+TRAX,TRAX,kept as written,1
+DONEKY,DONEKY,kept as written,1
+STRATUS,STRATUS,kept as written,1
+EWIND,EWIND,kept as written,1
+HORNEDX,HORNEDX,kept as written,1
+REDSKY,RED SKY,only spaces differ,1
+TANGERINE BIKE,TANGERINE BIKE,kept as written,1
+BROADIE,BROADIE,kept as written,1
+9 BOTS,9 BOTS,kept as written,1
+MARLIN,MARLIN,kept as written,1
+UJ,UJ,kept as written,1
+VELEC CITI PRO,VELEC CITI PRO,kept as written,1
+MICHAEL BLAST,MICHAEL BLAST,kept as written,1
+GREEN MOTO,GREEN MOTO,kept as written,1
+GARRY FISHER,GARRY FISHER,kept as written,1
+MOLTEN,MOLTEN,kept as written,1
+CROSS PHANTOM,CROSS PHANTOM,kept as written,1
+NORTH LOCK,NORTH LOCK,kept as written,1
+HYPER CYCLE,HYPER CYCLE,kept as written,1
+AOSTIRMOTOR,AOSTIRMOTOR,kept as written,1
+MAGNUM,MAGNUM,kept as written,1
+SIRRUS,SIRRUS,kept as written,1
+TERN,TERN,kept as written,1
+RAD CITY,RADCITY,only spaces differ,1
+URBE,URBE,kept as written,1
+DANALI,DANALI,kept as written,1
+E CRUISE,E CRUISE,kept as written,1
+BICYSTAR,BICYSTAR,kept as written,1
+KRONOS,KRONOS,kept as written,1
+VECTOR,VECTOR,kept as written,1
+SMARTKICK,SMARTKICK,kept as written,1
+LECRTIC,LECRTIC,kept as written,1
+MEST,MEST,kept as written,1
+KOKANEE,KOKANEE,kept as written,1
+SSM,SSM,kept as written,1
+VITESSE,VITESSE,kept as written,1
+SWFT,SWFT,kept as written,1
+LECTRO,LECTRO,kept as written,1
+MIATA,MIATA,kept as written,1
+I GO,IGO,only spaces differ,1
+CONCORDE,CONCORDE,kept as written,1
+ASPEN,ASPEN,kept as written,1
+SIOMI,SIOMI,kept as written,1
+VELIC,VELIC,kept as written,1
+FATHOM 2,FATHOM 2,kept as written,1
+FUCARE,FUCARE,kept as written,1
+MOUNTAIN,MOUNTAIN,kept as written,1
+REARSPEED,REARSPEED,kept as written,1
+LISEN,LISEN,kept as written,1
+EPACK,EPACK,kept as written,1
+SCHWIN,SCHWIN,kept as written,1
+BULLS,BULLS,kept as written,1
+PACER,PACER,kept as written,1
+KVANN,KVANN,kept as written,1
+POWERFLY,POWERFLY,kept as written,1
+UNBRANDED,UNBRANDED,kept as written,1
+FIT,FIT,kept as written,1
+WORKMAN,WORKMAN,kept as written,1
+NIU CANADA,NIU CANADA,kept as written,1
+LIMIT,LIMIT,kept as written,1
+ZERO,ZERO,kept as written,1
+HYBRID,HYBRID,kept as written,1
+TANGERINE,TANGERINE,kept as written,1
+NONEBOT,NONEBOT,kept as written,1
+HYPER V,HYPER V,kept as written,1
+ARL,ARL,kept as written,1
+GUSTON,GUSTON,kept as written,1
+CROSSTRAIL,CROSSTRAIL,kept as written,1
+APPOLO,APPOLO,kept as written,1
+MAGICYCLE,MAGICYCLE,kept as written,1
+ICONIC,ICONIC,kept as written,1
+BLUE MOUNTAIN,BLUE MOUNTAIN,kept as written,1
+RIDE I UP,RIDE I UP,kept as written,1
+FS,FS,kept as written,1
+BOTTECCHIA,BOTTECCHIA,kept as written,1
+RADRUNNER2,RADRUNNER2,kept as written,1
+TIME,TIME,kept as written,1
+CANNON,CANNON,kept as written,1
+KING TUT,KING TUT,kept as written,1
+AOSTIR,AOSTIR,kept as written,1
+FIXATION,FIXATION,kept as written,1
+VIKING TRAIL PR,VIKING TRAIL PR,kept as written,1
+BLUTRON,BLUTRON,kept as written,1
+TRANKS,TRANKS,kept as written,1
+TEK,TEK,kept as written,1
+MOUNTAIN TRAIL,MOUNTAIN TRAIL,kept as written,1
+GYROCOPTER,GYRO COPTER,only spaces differ,1
+ALIEN,ALIEN,kept as written,1
+VEVOR,VEVOR,kept as written,1
+RIVET,RIVET,kept as written,1
+HIGH BOY,HIGH BOY,kept as written,1
+BEACHMEN,BEACHMEN,kept as written,1
+SUPERSPEED,SUPERSPEED,kept as written,1
+NANO,NANO,kept as written,1
+TANGRINE,TANGRINE,kept as written,1
+ADVENTURE,ADVENTURE,kept as written,1
+ALTER EGO,ALTER EGO,kept as written,1
+SIERRA,SIERRA,kept as written,1
+BOBBIN,BOBBIN,kept as written,1
+TESSA,TESSA,kept as written,1
+STUMY ARCHER,STUMY ARCHER,kept as written,1
+FIT VH1,FIT VH1,kept as written,1
+RIDELY,RIDELY,kept as written,1
+WEST COAST,WEST COAST,kept as written,1
+SMART,SMART,kept as written,1
+SMOA SAN MARCOS,SMOA SAN MARCOS,kept as written,1
+PIDGEON,PIDGEON,kept as written,1
+GIANT SEDONA,GIANT SEDONA,kept as written,1
+PHOENIX,PHOENIX,kept as written,1
+GANT,GANT,kept as written,1
+URBAN X,URBAN X,kept as written,1
+ELEGANCE,ELEGANCE,kept as written,1
+FOLDING,FOLDING,kept as written,1
+RHINO,RHINO,kept as written,1
+RICKSAW,RICKSAW,kept as written,1
+GLOBAL,GLOBAL,kept as written,1
+MOTOBIKE,MOTOBIKE,kept as written,1
+DAMA,DAMA,kept as written,1
+MERRIN BICYCLE,MERRIN BICYCLE,kept as written,1
+BERIA,BERIA,kept as written,1
+TREK4100,TREK4100,kept as written,1
+BLACK LABEL,BLACK LABEL,kept as written,1
+LUNIS,LUNIS,kept as written,1
+TREK 6500,TREK 6500,kept as written,1
+BIRA,BIRA,kept as written,1
+KUOTO,KUOTO,kept as written,1
+SAFARI,SAFARI,kept as written,1
+EC1,EC1,kept as written,1
+CATALYST,CATALYST,kept as written,1
+SEDONA,SEDONA,kept as written,1
+CHILDS,CHILDS,kept as written,1
+KUO,KUO,kept as written,1
+KOTTER,KOTTER,kept as written,1
+PEGAUS,PEGAUS,kept as written,1
+DAMAKI,DAMAKI,kept as written,1
+THC,THC,kept as written,1
+CULT,CULT,kept as written,1
+URBANE CYCLE,URBANE CYCLE,kept as written,1
+MARYN,MARYN,kept as written,1
+MOTIVICANE,MOTIVICANE,kept as written,1
+APEGO,APEGO,kept as written,1
+FEXIE,FEXIE,kept as written,1
+THEODOR,THEODOR,kept as written,1
+E BIKE AMEGO,E BIKE AMEGO,kept as written,1
+STORK,STORK,kept as written,1
+6KU,6KU,kept as written,1
+DEVICE,DEVICE,kept as written,1
+SUNRA,SUNRA,kept as written,1
+BEJING,BEJING,kept as written,1
+TURCO,TURCO,kept as written,1
+PEGASUS,PEGASUS,kept as written,1
+ASCOTT,ASCOTT,kept as written,1
+DIAMON,DIAMON,kept as written,1
+MACNIEL,MACNIEL,kept as written,1
+CAMION,CAMION,kept as written,1
+SONDORS,SONDORS,kept as written,1
+TAKARA,TAKARA,kept as written,1
+DIRECT JUMP,DIRECT JUMP,kept as written,1
+JINHUALUYUAN,JINHUALUYUAN,kept as written,1
+NORCO BFR4,NORCO BFR4,kept as written,1
+MIELIE,MIELIE,kept as written,1
+TAARNBY,TAARNBY,kept as written,1
+AGGRESSER,AGGRESSER,kept as written,1
+NO NAME ST BIKE,NO NAME ST BIKE,kept as written,1
+EZRIDERS,EZRIDERS,kept as written,1
+CANNONDALR,CANNONDALR,kept as written,1
+COLANGO,COLANGO,kept as written,1
+CAMBER,CAMBER,kept as written,1
+BROOKLYN,BROOKLYN,kept as written,1
+CINELLI VIGOREL,CINELLI VIGOREL,kept as written,1
+BEECH CRUISER,BEECH CRUISER,kept as written,1
+DIVERGEV,DIVERGEV,kept as written,1
+GIANT ESCAPE,GIANT ESCAPE,kept as written,1
+GHETTO,GHETTO,kept as written,1
+GT PANTERA,GT PANTERA,kept as written,1
+GATTO,GATTO,kept as written,1
+GAMMA VISION,GAMMA VISION,kept as written,1
+TIAN NE NG,TIAN NE NG,kept as written,1
+SELT,SELT,kept as written,1
+TRICROSS,TRICROSS,kept as written,1
+SUPER,SUPER,kept as written,1
+GR1ND,GR1ND,kept as written,1
+GTA EBIKE,GTA EBIKE,kept as written,1
+NIXON,NIXON,kept as written,1
+LBS1,LBS1,kept as written,1
+QUANTUM,QUANTUM,kept as written,1
+TEO,TEO,kept as written,1
+ROUBAUX,ROUBAUX,kept as written,1
+CYCLONE,CYCLONE,kept as written,1
+DYNAMO,DYNAMO,kept as written,1
+NORCLE,NORCLE,kept as written,1
+KINK,KINK,kept as written,1
+URBANIT,URBANIT,kept as written,1
+SPECIAL,SPECIAL,kept as written,1
+CODEX,CODEX,kept as written,1
+ROUBAIX,ROUBAIX,kept as written,1
+DAHONE,DAHONE,kept as written,1
+SPECILAIZED,SPECILAIZED,kept as written,1
+DOWNHILL GENERA,DOWNHILL GENERA,kept as written,1
+INVACARE,INVACARE,kept as written,1
+STINGER,STINGER,kept as written,1
+RVNATE,RVNATE,kept as written,1
+MIA DORA,MIA DORA,kept as written,1
+HIMO,HIMO,kept as written,1
+BOULDER,BOULDER,kept as written,1
+CROSS TRAIL,CROSSTRAIL,only spaces differ,1
+LITESPEED,LITE SPEED,only spaces differ,1
+ROME,ROME,kept as written,1
+CHALLENGER,CHALLENGER,kept as written,1
+DIODARA,DIODARA,kept as written,1
+MAUHEM,MAUHEM,kept as written,1
+VICE,VICE,kept as written,1
+SE RACING,SE RACING,kept as written,1
+CHAMPION,CHAMPION,kept as written,1
+S AND M,S AND M,kept as written,1
+HERO,HERO,kept as written,1
+CCM 26 APEX 19,CCM 26 APEX 19,kept as written,1
+FRAME,FRAME,kept as written,1
+GREEN,GREEN,kept as written,1
+TELLURIDE,TELLURIDE,kept as written,1
+ABIBABA,ABIBABA,kept as written,1
+ELECTRA CRUISER,ELECTRA CRUISER,kept as written,1
+GIANT SEEK 3,GIANT SEEK 3,kept as written,1
+OPUS BAROPCCO,OPUS BAROPCCO,kept as written,1
+CYCLOCROSS,CYCLOCROSS,kept as written,1
+SALSA CYCLE,SALSA CYCLE,kept as written,1
+WOLLY WAGON,WOLLY WAGON,kept as written,1
+BIRIA,BIRIA,kept as written,1
+CAMPAGNOLO,CAMPAGNOLO,kept as written,1
+BAYMAK,BAYMAK,kept as written,1
+BLATU,BLATU,kept as written,1
+DRAGON,DRAGON,kept as written,1
+CARA,CARA,kept as written,1
+FLY Z,FLY Z,kept as written,1
+TEV BIKE,TEV BIKE,kept as written,1
+SHAWDOWLAND,SHAWDOWLAND,kept as written,1
+PINERELO,PINERELO,kept as written,1
+CANNADALE,CANNADALE,kept as written,1
+RAHN,RAHN,kept as written,1
+CDN TIRE,CDN TIRE,kept as written,1
+MAINSTREET PEDI,MAINSTREET PEDI,kept as written,1
+ROAM,ROAM,kept as written,1
+NEXUS,NEXUS,kept as written,1
+GIANT ROAM,GIANT ROAM,kept as written,1
+EQUATOR,EQUATOR,kept as written,1
+TUXEDO,TUXEDO,kept as written,1
+INVERNESS 55CM,INVERNESS 55CM,kept as written,1
+AMIGO BOLD RED,AMIGO BOLD RED,kept as written,1
+SPEALIZED,SPEALIZED,kept as written,1
+XENITH,XENITH,kept as written,1
+SET ME FREE,SET ME FREE,kept as written,1
+DECORATION,DECORATION,kept as written,1
+MILANO HYBRID,MILANO HYBRID,kept as written,1
+UNIVUGA,UNIVUGA,kept as written,1
+ABC,ABC,kept as written,1
+THS,THS,kept as written,1
+REPUBLICA,REPUBLICA,kept as written,1
+FAT BIKE,FAT BIKE,kept as written,1
+WAKIE,WAKIE,kept as written,1
+SO,SO,kept as written,1
+OZARK TRAIL,OZARK TRAIL,kept as written,1
+FUZION,FUZION,kept as written,1
+NOVARA,NOVARA,kept as written,1
+OZARK,OZARK,kept as written,1
+LOUIS GARDINER,LOUIS GARDINER,kept as written,1
+SUPER 6,SUPER 6,kept as written,1
+NIVOLET,NIVOLET,kept as written,1
+MYKA,MYKA,kept as written,1
+CUBE AIM,CUBE AIM,kept as written,1
+MOUNTAINEQUIP,MOUNTAINEQUIP,kept as written,1
+NORTHWOODS,NORTHWOODS,kept as written,1
+CRONUS,CRONUS,kept as written,1
+GREENMOTO,GREEN MOTO,only spaces differ,1
+SYM,SYM,kept as written,1
+PEDICAB,PEDICAB,kept as written,1
+FAT BOY,FAT BOY,kept as written,1
+WILLIER,WILLIER,kept as written,1
+DLO,DLO,kept as written,1
+STATE BICYCLE,STATE BICYCLE,kept as written,1
+AMEGO BOLD,AMEGO BOLD,kept as written,1
+JAMES,JAMES,kept as written,1
+CLAUDE BUTLER,CLAUDE BUTLER,kept as written,1
+NEO,NEO,kept as written,1
+BYRON BIKES,BYRON BIKES,kept as written,1
+BRIANT ROAM,BRIANT ROAM,kept as written,1
+STORCK,STORCK,kept as written,1
+2005 HARDROCK,2005 HARDROCK,kept as written,1
+AUSTIN,AUSTIN,kept as written,1
+IRO,IRON HORSE,unique prefix,1
+WETHEPEOPLE,WETHEPEOPLE,kept as written,1
+WIKE,WIKE,kept as written,1
+2016 GIANT,2016 GIANT,kept as written,1
+GURU,GURU,kept as written,1
+SM,SM,kept as written,1
+SELLE ROYAL,SELLE ROYAL,kept as written,1
+BLACK DIAMOND,BLACK DIAMOND,kept as written,1
+SATORI ALUMINUM,SATORI ALUMINUM,kept as written,1
+EASY RIDER,EASY RIDER,kept as written,1
+PLANET X,PLANET X,kept as written,1
+AGRESSOR,AGRESSOR,kept as written,1
+SCHWINS,SCHWINS,kept as written,1
+KIDS,KIDS,kept as written,1
+MOTOR,MOTOR,kept as written,1
+PURE CYCLES,PURE CYCLES,kept as written,1
+SIRIUS,SIRIUS,kept as written,1
+BABYLON,BABYLON,kept as written,1
+GT AVALANCHE,GT AVALANCHE,kept as written,1
+KTM,KTM,kept as written,1
+ALIBI,ALIBI,kept as written,1
+RUSH HOUR,RUSH HOUR,kept as written,1
+SHEMANO,SHEMANO,kept as written,1
+CCM PRAGUE,CCM PRAGUE,kept as written,1
+BALLAD 56,BALLAD 56,kept as written,1
+GIANT ESCAPE 1,GIANT ESCAPE 1,kept as written,1
+MCN,MCN,kept as written,1
+NORTHLOCK,NORTH LOCK,only spaces differ,1
+SIRRUSCOMP,SIRRUSCOMP,kept as written,1
+DOHAN,DOHAN,kept as written,1
+SCHWININ,SCHWININ,kept as written,1
+ZIPPER,ZIPPER,kept as written,1
+OTS,OTS,kept as written,1
+MEMECYCLE,MEMECYCLE,kept as written,1
+KANE,KANE,kept as written,1
+VCO,VCO,kept as written,1
+VERMONT,VERMONT,kept as written,1
+DUAL PED,DUAL PED,kept as written,1
+BONELLI,BONELLI,kept as written,1
+ZENGBU,ZENGBU,kept as written,1
+DJ CITY,DJ CITY,kept as written,1
+GULU,GULU,kept as written,1
+FONDRIEST,FONDRIEST,kept as written,1
+XINLAIKE,XINLAIKE,kept as written,1
+CTM,CTM,kept as written,1
+TRK,TRK,kept as written,1
+PHONEIX,PHONEIX,kept as written,1
+NAKANARA,NAKANARA,kept as written,1
+FIX WHEEL,FIX WHEEL,kept as written,1
+MAD CAT,MAD CAT,kept as written,1
+MADCAT,MAD CAT,only spaces differ,1
+MOSKINO,MOSKINO,kept as written,1
+OPUS TRITON,OPUS TRITON,kept as written,1
+ROSSIGNOL,ROSSIGNOL,kept as written,1
+AMIS,AMIS,kept as written,1
+DAYBAK,DAYBAK,kept as written,1
+BT WIN,BTWIN,only spaces differ,1
+CARVER,CARVER,kept as written,1
+PURE CYCLE,PURE CYCLE,kept as written,1
+METRO 10,METRO 10,kept as written,1
+HINDLEY,HINDLEY,kept as written,1
+KMS,KMS,kept as written,1
+XTRA CYCLE,XTRA CYCLE,kept as written,1
+ELECTRA BIKE,ELECTRA BIKE,kept as written,1
+GIANT REVOLT 1,GIANT REVOLT 1,kept as written,1
+MARK GARNEAU,MARK GARNEAU,kept as written,1
+DARTMOOR,DARTMOOR,kept as written,1
+FSA,FSA,kept as written,1
+EVOLUTION,EVOLUTION,kept as written,1
+GXL GOTRAX,GXL GOTRAX,kept as written,1
+TAOTAO,TAO TAO,only spaces differ,1
+MERCANE,MERCANE,kept as written,1
+RADPOWERBIKES,RAD POWER BIKES,only spaces differ,1
+MOTO BE,MOTO BE,kept as written,1
+FLEX,FLEX,kept as written,1
+GOPOWER,GOPOWER,kept as written,1
+MOSKOW,MOSKOW,kept as written,1
+AGGRESSOR,AGGRESSOR,kept as written,1
+CITY HYBRID,CITY HYBRID,kept as written,1
+CLIQ,CLIQ,kept as written,1
+6 UK,6 UK,kept as written,1
+MODELO,MODELO,kept as written,1
+COLONY,COLONY,kept as written,1
+BIKE TORONTO,BIKE TORONTO,kept as written,1
+SATELLITE,SATELLITE,kept as written,1
+VELECCITI,VELEC CITI,only spaces differ,1
+ADAMS,ADAMS,kept as written,1
+CANTURION,CANTURION,kept as written,1
+DAWES,DAWES,kept as written,1
+VANHAWK,VANHAWK,kept as written,1
+GENISIS,GENISIS,kept as written,1
+LECTRON,LECTRON,kept as written,1
+CERVELLO,CERVELLO,kept as written,1
+TREKK,TREKK,kept as written,1
+MANGOOSE,MANGOOSE,kept as written,1
+REPUBLIC,REPUBLIC,kept as written,1
+MIELA,MIELA,kept as written,1
+WILIER,WILIER,kept as written,1
+SPECIAL Z,SPECIAL Z,kept as written,1
+NARIN,NARIN,kept as written,1
+SHADOW,SHADOW,kept as written,1
+MARINOMI,MARINOMI,kept as written,1
+MARC GARNEAU,MARC GARNEAU,kept as written,1
+NORVO,NORVO,kept as written,1
+PROCTOR,PROCTOR,kept as written,1
+SPOT,SPOT,kept as written,1
+MOTO,MOTO,kept as written,1
+GYROPOPTERS,GYROPOPTERS,kept as written,1
+AUTO BIKE,AUTO BIKE,kept as written,1
+TNG,TNG,kept as written,1
+CULOMBS,CULOMBS,kept as written,1
+INFINITE PLUS,INFINITE PLUS,kept as written,1
+AMO,AMO,kept as written,1
+XRANGER,XRANGER,kept as written,1
+MAYMAK,MAYMAK,kept as written,1
+TORONTO BIKE,TORONTO BIKE,kept as written,1
+EURO,EURO,kept as written,1
+AUTHOR,AUTHOR,kept as written,1
+CAMAROWTI,CAMAROWTI,kept as written,1
+UNO,UNO,kept as written,1
+ZBH3,ZBH3,kept as written,1
+JOURNEYMAN,JOURNEYMAN,kept as written,1
+FIT CO,FIT CO,kept as written,1
+FLASH,FLASH,kept as written,1
+SPORT VELO,SPORT VELO,kept as written,1
+VITESS,VITESS,kept as written,1
+CYCLE MANIA,CYCLEMANIA,only spaces differ,1
+KRANKED,KRANKED,kept as written,1
+SAVAT,SAVAT,kept as written,1
+RETRO SPEC,RETROSPEC,only spaces differ,1
+VENTURA,VENTURA,kept as written,1
+AZ SOURCES,A Z SOURCES,only spaces differ,1
+LITTLE MISS MAT,LITTLE MISS MAT,kept as written,1
+TRANSEO,TRANSEO,kept as written,1
+SCWINN,SCWINN,kept as written,1
+AMIRIN,AMIRIN,kept as written,1
+CYCLING,CYCLING,kept as written,1
+ATALA,ATALA,kept as written,1
+BATAVUS FRYSLYN,BATAVUS FRYSLYN,kept as written,1
+TRAVEL SCOOT,TRAVEL SCOOT,kept as written,1
+MARIN SC HYPR,MARIN SC HYPR,kept as written,1
+MARTIN,MARTIN,kept as written,1
+SOHO,SOHO,kept as written,1
+MOTORINA,MOTORINA,kept as written,1
+KINDHUMAN,KINDHUMAN,kept as written,1
+DAYMAR,DAYMAR,kept as written,1
+FELTS,FELTS,kept as written,1
+E MOTION,E MOTION,kept as written,1
+LEJUNE,LEJUNE,kept as written,1
+GENESIS MORACCI,GENESIS MORACCI,kept as written,1
+BIKTRIX,BIKTRIX,kept as written,1
+MANITOU,MANITOU,kept as written,1
+VOLT BIKE,VOLT BIKE,kept as written,1
+MED,MED,kept as written,1
+WUDI,WUDI,kept as written,1
+AGTA,AGTA,kept as written,1
+SPECIALIST,SPECIALIST,kept as written,1
+BEAR,BEAR,kept as written,1
+DAMAK,DAMAK,kept as written,1
+BARE,BARE,kept as written,1
+STROMMER,STROMMER,kept as written,1
+DCO 702 18 INCH,DCO 702 18 INCH,kept as written,1
+MOVELLO,MOVELLO,kept as written,1
+OPUS SPARK,OPUS SPARK,kept as written,1
+KILIMINJARO,KILIMINJARO,kept as written,1
+KNIU,KNIU,kept as written,1
+TEC,TEC,kept as written,1
+SUBROSA,SUBROSA,kept as written,1
+COLUMBIA,COLUMBIA,kept as written,1
+JHOHT,JHOHT,kept as written,1
+TRIBAL,TRIBAL,kept as written,1
+BLUE ICE,BLUE ICE,kept as written,1
+KENT,KENT,kept as written,1
+SPEADWAY,SPEADWAY,kept as written,1
+CHWINN,CHWINN,kept as written,1
+DEL SOL PROJEKT,DEL SOL PROJEKT,kept as written,1
+CANADIANA,CANADIANA,kept as written,1
+GREENSPEED,GREENSPEED,kept as written,1
+B BREEZER,B BREEZER,kept as written,1
+EAGLE2,EAGLE2,kept as written,1
+PURE,PURE,kept as written,1
+EVIL,EVIL,kept as written,1
+DIAGORA,DIAGORA,kept as written,1
+CADEX,CADEX,kept as written,1
+BIRZY,BIRZY,kept as written,1
+YAMAHA,YAMAHA,kept as written,1
+WHISPER,WHISPER,kept as written,1
+DOLCEVITA,DOLCEVITA,kept as written,1
+VANMOOF,VANMOOF,kept as written,1
+CRITICAL CYCLE,CRITICAL CYCLE,kept as written,1
+REDHORSE,REDHORSE,kept as written,1
+ROADMASTER,ROAD MASTER,only spaces differ,1
+DAHLON,DAHLON,kept as written,1
+GEMILLI,GEMILLI,kept as written,1
+BIKESHARE,BIKE SHARE,only spaces differ,1
+PRO,PRO,kept as written,1
+IRONHORSE,IRON HORSE,only spaces differ,1
+HUMMER,HUMMER,kept as written,1
+GEAX,GEAX,kept as written,1
+QUICK,QUICK,kept as written,1
+S E RACING,SE RACING,only spaces differ,1
+VITANO,VITANO,kept as written,1
+WTB,WTB,kept as written,1
+TRIBE,TRIBE,kept as written,1
+VITUS,VITUS,kept as written,1
+DDOREL INDUSTRY,DDOREL INDUSTRY,kept as written,1
+FAHRRAD,FAHRRAD,kept as written,1
+EURO MINI ZIZO,EURO MINI ZIZO,kept as written,1
+GRAVITY BLADE,GRAVITY BLADE,kept as written,1
+CRITICIAL CYCLE,CRITICIAL CYCLE,kept as written,1
+XIOMI,XIOMI,kept as written,1
+TTC TRAUSEO,TTC TRAUSEO,kept as written,1
+ENO,ENO,kept as written,1
+KALKHOFF,KALKHOFF,kept as written,1
+ALIGHT,ALIGHT,kept as written,1
+ACHIELLE,ACHIELLE,kept as written,1
+BENT,BENT,kept as written,1
+SUPERBIKE,SUPERBIKE,kept as written,1
+KHS GRITT,KHS GRITT,kept as written,1
+DIANCHI,DIANCHI,kept as written,1
+ZANAY,ZANAY,kept as written,1
+TO BE CALLED IN,TO BE CALLED IN,kept as written,1
+EVIAN,EVIAN,kept as written,1
+GENNIX,GENNIX,kept as written,1
+GO,GO,kept as written,1
+ULTIMATE,ULTIMATE,kept as written,1
+GT AIRSTREAM,GT AIRSTREAM,kept as written,1
+SEGWAY NINEBOT,SEGWAY NINEBOT,kept as written,1

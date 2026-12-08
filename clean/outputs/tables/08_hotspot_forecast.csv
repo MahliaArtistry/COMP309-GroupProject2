@@ -1,0 +1,159 @@
+NEIGHBOURHOOD,forecast,avg_last_12_months,same_month_last_year,rank,risk_level
+St Lawrence-East Bayfront-The Islands (166),15.05,11.75,22.0,1,Hotspot (top 10%)
+Yonge-Bay Corridor (170),14.18,8.75,20.0,2,Hotspot (top 10%)
+Downtown Yonge East (168),11.79,8.0,14.0,3,Hotspot (top 10%)
+Kensington-Chinatown (78),10.47,8.25,9.0,4,Hotspot (top 10%)
+Wellington Place (164),8.42,6.5,13.0,5,Hotspot (top 10%)
+Church-Wellesley (167),7.5,5.58,6.0,6,Hotspot (top 10%)
+Annex (95),7.24,5.58,13.0,7,Hotspot (top 10%)
+Moss Park (73),6.69,4.42,7.0,8,Hotspot (top 10%)
+Harbourfront-CityPlace (165),6.55,4.42,5.0,9,Hotspot (top 10%)
+University (79),5.68,4.0,14.0,10,Hotspot (top 10%)
+South Riverdale (70),5.11,3.33,2.0,11,Hotspot (top 10%)
+Bay-Cloverhill (169),4.16,2.5,7.0,12,Hotspot (top 10%)
+Fort York-Liberty Village (163),3.95,3.08,5.0,13,Hotspot (top 10%)
+Trinity-Bellwoods (81),3.81,2.83,4.0,14,Hotspot (top 10%)
+Rosedale-Moore Park (98),3.38,2.58,5.0,15,Hotspot (top 10%)
+Cabbagetown-South St.James Town (71),3.01,1.92,0.0,16,Hotspot (top 10%)
+North St.James Town (74),2.93,2.17,2.0,17,Above average (next 20%)
+South Parkdale (85),2.83,2.42,5.0,18,Above average (next 20%)
+Regent Park (72),2.63,2.25,2.0,19,Above average (next 20%)
+Junction-Wallace Emerson (171),2.35,1.83,2.0,20,Above average (next 20%)
+The Beaches (63),2.33,2.0,2.0,21,Above average (next 20%)
+Dufferin Grove (83),2.31,2.08,6.0,22,Above average (next 20%)
+Palmerston-Little Italy (80),2.2,1.58,6.0,23,Above average (next 20%)
+East End-Danforth (62),2.16,2.08,3.0,24,Above average (next 20%)
+Little Portugal (84),1.9,1.08,1.0,25,Above average (next 20%)
+Dovercourt Village (172),1.83,1.5,3.0,26,Above average (next 20%)
+Roncesvalles (86),1.83,1.33,5.0,27,Above average (next 20%)
+High Park North (88),1.78,1.08,0.0,28,Above average (next 20%)
+High Park-Swansea (87),1.74,1.58,3.0,29,Above average (next 20%)
+West Queen West (162),1.71,0.5,0.0,30,Above average (next 20%)
+Greenwood-Coxwell (65),1.62,0.92,2.0,31,Above average (next 20%)
+Humber Bay Shores (161),1.51,1.42,5.0,32,Above average (next 20%)
+Junction Area (90),1.47,1.17,1.0,33,Above average (next 20%)
+Yonge-St.Clair (97),1.43,1.17,2.0,34,Above average (next 20%)
+South Eglinton-Davisville (174),1.4,0.83,1.0,35,Above average (next 20%)
+North Toronto (173),1.29,1.08,5.0,36,Above average (next 20%)
+Wychwood (94),1.28,0.83,2.0,37,Above average (next 20%)
+North Riverdale (68),1.22,0.58,1.0,38,Above average (next 20%)
+York University Heights (27),1.19,1.25,2.0,39,Above average (next 20%)
+Woodbine Corridor (64),1.13,0.58,0.0,40,Above average (next 20%)
+Danforth East York (59),1.13,0.83,1.0,41,Above average (next 20%)
+Mount Pleasant East (99),1.13,0.42,0.0,42,Above average (next 20%)
+Danforth (66),1.12,0.58,1.0,43,Above average (next 20%)
+Mimico-Queensway (160),1.11,0.83,1.0,44,Above average (next 20%)
+Avondale (153),1.11,1.08,1.0,45,Above average (next 20%)
+Yorkdale-Glen Park (31),1.11,0.67,1.0,46,Above average (next 20%)
+Yonge-Eglinton (100),1.09,0.83,2.0,47,Above average (next 20%)
+Thorncliffe Park (55),1.07,0.58,0.0,48,Lower
+Playter Estates-Danforth (67),1.06,0.67,1.0,49,Lower
+Casa Loma (96),1.06,0.5,1.0,50,Lower
+Newtonbrook West (36),1.01,1.08,1.0,51,Lower
+Bedford Park-Nortown (39),1.01,0.67,1.0,52,Lower
+Weston-Pelham Park (91),0.97,0.83,3.0,53,Lower
+Yonge-Doris (151),0.95,0.58,0.0,54,Lower
+Corso Italia-Davenport (92),0.9,0.67,2.0,55,Lower
+Runnymede-Bloor West Village (89),0.9,0.42,0.0,56,Lower
+Lawrence Park South (103),0.89,0.58,1.0,57,Lower
+Oakwood Village (107),0.89,0.5,1.0,58,Lower
+Etobicoke City Centre (159),0.89,0.67,1.0,59,Lower
+Stonegate-Queensway (16),0.88,0.67,0.0,60,Lower
+Birchcliffe-Cliffside (122),0.88,0.67,0.0,61,Lower
+Blake-Jones (69),0.87,0.25,0.0,62,Lower
+Willowdale West (37),0.86,0.75,1.0,63,Lower
+Taylor-Massey (61),0.85,0.33,0.0,64,Lower
+Kingsway South (15),0.84,0.58,1.0,65,Lower
+Humewood-Cedarvale (106),0.82,0.25,1.0,66,Lower
+Wexford/Maryvale (119),0.81,0.58,1.0,67,Lower
+Englemount-Lawrence (32),0.8,0.5,1.0,68,Lower
+Forest Hill South (101),0.8,0.17,0.0,69,Lower
+Beechborough-Greenbrook (112),0.8,0.67,0.0,70,Lower
+Leaside-Bennington (56),0.8,0.17,0.0,71,Lower
+Briar Hill-Belgravia (108),0.79,0.33,0.0,72,Lower
+Clanton Park (33),0.79,0.67,2.0,73,Lower
+Westminster-Branson (35),0.79,0.83,3.0,74,Lower
+Broadview North (57),0.78,0.17,0.0,75,Lower
+Bayview Village (52),0.77,0.42,0.0,76,Lower
+Eglinton East (138),0.77,0.75,0.0,77,Lower
+West Hill (136),0.76,1.17,6.0,78,Lower
+Long Branch (19),0.75,0.5,0.0,79,Lower
+Kennedy Park (124),0.75,0.42,0.0,80,Lower
+Lawrence Park North (105),0.73,0.17,0.0,81,Lower
+New Toronto (18),0.73,0.5,1.0,82,Lower
+Oakdale-Beverley Heights (154),0.7,0.58,2.0,83,Lower
+Caledonia-Fairbank (109),0.7,0.42,0.0,84,Lower
+West Humber-Clairville (1),0.7,0.75,1.0,85,Lower
+Lansing-Westgate (38),0.69,0.5,1.0,86,Lower
+Bathurst Manor (34),0.68,0.58,1.0,87,Lower
+Downsview (155),0.68,0.33,0.0,88,Lower
+Dorset Park (126),0.67,0.5,3.0,89,Lower
+Don Valley Village (47),0.67,0.42,0.0,90,Lower
+Tam O'Shanter-Sullivan (118),0.65,0.5,0.0,91,Lower
+Forest Hill North (102),0.64,0.08,1.0,92,Lower
+Rockcliffe-Smythe (111),0.64,0.17,1.0,93,Lower
+Clairlea-Birchmount (120),0.62,0.17,0.0,94,Lower
+Oakridge (121),0.62,0.33,1.0,95,Lower
+Banbury-Don Mills (42),0.62,0.25,0.0,96,Lower
+Bridle Path-Sunnybrook-York Mills (41),0.62,0.17,0.0,97,Lower
+Bendale-Glen Andrew (156),0.61,0.58,2.0,98,Lower
+L'Amoreaux West (147),0.61,0.67,1.0,99,Lower
+Glenfield-Jane Heights (25),0.6,0.5,0.0,100,Lower
+Black Creek (24),0.6,0.42,0.0,101,Lower
+Old East York (58),0.59,0.08,0.0,102,Lower
+Flemingdon Park (44),0.57,0.17,1.0,103,Lower
+Fenside-Parkwoods (150),0.57,0.42,0.0,104,Lower
+Golfdale-Cedarbrae-Woburn (141),0.56,0.5,2.0,105,Lower
+Henry Farm (53),0.56,0.25,0.0,106,Lower
+St.Andrew-Windfields (40),0.55,0.25,1.0,107,Lower
+Kingsview Village-The Westway (6),0.54,0.25,0.0,108,Lower
+Weston (113),0.53,0.08,0.0,109,Lower
+Lambton Baby Point (114),0.53,0.17,1.0,110,Lower
+Elms-Old Rexdale (5),0.52,0.42,0.0,111,Lower
+Woodbine-Lumsden (60),0.52,0.0,0.0,112,Lower
+Edenbridge-Humber Valley (9),0.52,0.17,0.0,113,Lower
+O'Connor-Parkview (54),0.52,0.0,0.0,114,Lower
+Islington (158),0.51,0.17,0.0,115,Lower
+Agincourt North (129),0.51,0.5,2.0,116,Lower
+Keelesdale-Eglinton West (110),0.51,0.08,0.0,117,Lower
+Agincourt South-Malvern West (128),0.5,0.33,2.0,118,Lower
+Cliffcrest (123),0.5,0.42,1.0,119,Lower
+Woburn North (142),0.49,0.33,0.0,120,Lower
+Brookhaven-Amesbury (30),0.49,0.08,0.0,121,Lower
+Pelmo Park-Humberlea (23),0.49,0.42,0.0,122,Lower
+Victoria Village (43),0.48,0.08,0.0,123,Lower
+Malvern East (146),0.48,0.33,0.0,124,Lower
+Scarborough Village (139),0.48,0.33,2.0,125,Lower
+East Willowdale (152),0.48,0.08,0.0,126,Lower
+Humbermede (22),0.48,0.17,0.0,127,Lower
+Ionview (125),0.48,0.08,0.0,128,Lower
+Etobicoke West Mall (13),0.47,0.25,0.0,129,Lower
+Mount Olive-Silverstone-Jamestown (2),0.47,0.33,0.0,130,Lower
+Hillcrest Village (48),0.47,0.25,0.0,131,Lower
+Parkwoods-O'Connor Hills (149),0.46,0.08,0.0,132,Lower
+Mount Dennis (115),0.45,0.0,0.0,133,Lower
+Malvern West (145),0.43,0.25,0.0,134,Lower
+Rustic (28),0.43,0.08,0.0,135,Lower
+Newtonbrook East (50),0.43,0.0,0.0,136,Lower
+Bayview Woods-Steeles (49),0.42,0.17,0.0,137,Lower
+Maple Leaf (29),0.42,0.0,0.0,138,Lower
+Humber Heights-Westmount (8),0.41,0.0,0.0,139,Lower
+Princess-Rosethorn (10),0.41,0.0,0.0,140,Lower
+West Rouge (143),0.41,0.25,0.0,141,Lower
+Pleasant View (46),0.4,0.08,0.0,142,Lower
+Alderwood (20),0.4,0.0,0.0,143,Lower
+Markland Wood (12),0.4,0.0,0.0,144,Lower
+Willowridge-Martingrove-Richview (7),0.39,0.0,0.0,145,Lower
+East L'Amoreaux (148),0.39,0.17,0.0,146,Lower
+Humber Summit (21),0.38,0.08,0.0,147,Lower
+Milliken (130),0.38,0.25,2.0,148,Lower
+Rexdale-Kipling (4),0.38,0.08,0.0,149,Lower
+Bendale South (157),0.37,0.0,0.0,150,Lower
+Steeles (116),0.37,0.08,0.0,151,Lower
+Eringate-Centennial-West Deane (11),0.36,0.0,0.0,152,Lower
+Guildwood (140),0.35,0.08,1.0,153,Lower
+Highland Creek (134),0.34,0.08,0.0,154,Lower
+Morningside (135),0.34,0.08,0.0,155,Lower
+Thistletown-Beaumond Heights (3),0.34,0.0,0.0,156,Lower
+Morningside Heights (144),0.31,0.17,0.0,157,Lower
+Centennial Scarborough (133),0.3,0.08,0.0,158,Lower

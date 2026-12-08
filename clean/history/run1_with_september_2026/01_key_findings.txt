@@ -1,0 +1,14 @@
+1. 41,411 rows (one per stolen bike), 35 columns, 37,224 police reports, years 1975-2026.
+2. BIKE_COST: mean $1,017 but median $700 (skew 27) -> very skewed, use a log scale.
+3. STATUS: 40,350 stolen, 407 recovered (0.98%), 654 unknown -> extremely imbalanced classes.
+4. Only victim THEFT / B&E / ROBBERY reports answer our question. 'Found / seized' records are 57% recovered and police-initiated records 11.5%, against 0.73% for theft reports -> they leak the answer and must be removed.
+5. Missing: BIKE_MODEL 40% empty; BIKE_COLOUR 8.7%; BIKE_COST 11.2% (incl. 1,952 at $0); BIKE_MAKE 18.2% once 'UNKNOWN' spellings are counted.
+6. Thefts peak in July (6,181) and are lowest in February (963). Hours 00:00 and 12:00 have spikes (2,219 and 2,380): often a default when the owner does not know the time.
+7. Most thefts happen at 'Outside' premises (29%); top neighbourhood: Yonge-Bay Corridor. 339 reports have no usable location.
+8. Most stolen type: MT (30%). Median cost $700. Brand text is messy (e.g. 'OT' and 'OTHER', 'GI' and 'GIANT').
+9. Recovery is falling: 0.97% for 2014-2018 vs 0.44% for 2022+. This may be real, or recent cases may not have been updated yet -> OCC_YEAR is tested forward in time (steps 5 and 7).
+10. Bikes reported the same day are recovered 0.98% of the time vs 0.39% when reported over 30 days later.
+11. Bikes with a $0 or BLANK cost are recovered 1.64% of the time, about double any priced band. A blank cost may be filled in AFTER the bike is found (brand read off the bike, price unknown) -> 'cost is missing' must NOT become a feature (step 2).
+12. Recovery by type of place ranges only 0.34%-0.95%: location mostly tells us where bikes are STOLEN; how much it adds to predicting RECOVERY is measured in step 5.
+13. No number column is strongly correlated with recovery (largest |r| = 0.03): recovery is hard to predict, expect modest model scores.
+14. Folium map: thefts concentrate downtown - top 5 neighbourhoods: Yonge-Bay Corridor 2,463; Downtown Yonge East 1,846; St Lawrence-East Bayfront-T… 1,558; Wellington Place 1,482; Annex 1,445.

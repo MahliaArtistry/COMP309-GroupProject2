@@ -1,0 +1,7 @@
+feature_set,model,cv_roc_auc,cv_roc_auc_se,cv_avg_precision,cv_top10_capture,flag_cutoff_top10
+final,Logistic Regression,0.6431,0.0076,0.0127,0.2213,0.6725
+final,Decision Tree,0.5416,0.0117,0.0093,0.1362,0.7364
+final,Random Forest,0.6484,0.0084,0.0151,0.2,0.455
+with detailed place,Logistic Regression,0.6401,0.0075,0.0126,0.2213,0.6749
+with detailed place,Decision Tree,0.5422,0.0117,0.0093,0.1362,0.7364
+with detailed place,Random Forest,0.6377,0.0096,0.0154,0.2298,0.4602
