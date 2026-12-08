@@ -133,7 +133,9 @@ app.json.sort_keys = False
 @app.after_request
 def security_headers(resp):
     resp.headers["X-Content-Type-Options"] = "nosniff"
-    resp.headers["Referrer-Policy"] = "no-referrer"
+    # Send only our origin (e.g. http://localhost:5000), never the full page address. OpenStreetMap's tile servers
+    # refuse requests with no Referer ("Access blocked"), so "no-referrer" broke every map.
+    resp.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
     return resp
 
 
