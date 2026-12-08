@@ -1,0 +1,141 @@
+{
+  "frozen_at": "2026-12-07T21:21:25",
+  "rule": "final model = best mean CV ROC-AUC (5x3) on final features; simpler model wins within one SE",
+  "imbalance_strategy": "class weights",
+  "feature_sets": {
+    "final": {
+      "groups": [
+        "bike",
+        "time",
+        "year",
+        "report",
+        "area",
+        "place"
+      ],
+      "cat": [
+        "BIKE_TYPE",
+        "BIKE_MAKE",
+        "BIKE_COLOUR",
+        "OCC_MONTH",
+        "OCC_DOW",
+        "PREMISES_TYPE",
+        "LOCATION_TYPE",
+        "DIVISION"
+      ],
+      "te": [
+        "NEIGHBOURHOOD"
+      ],
+      "freq": [
+        "NEIGHBOURHOOD"
+      ],
+      "num": [
+        "LOG_BIKE_COST",
+        "BIKE_GEARS",
+        "SPEED_IS_KMH",
+        "MULTI_COLOUR",
+        "HOUR_SIN",
+        "HOUR_COS",
+        "OCC_YEAR",
+        "LOG_REPORT_DELAY",
+        "KM_FROM_DOWNTOWN",
+        "LATITUDE",
+        "LONGITUDE"
+      ]
+    },
+    "with detailed place": {
+      "groups": [
+        "bike",
+        "time",
+        "year",
+        "report",
+        "area",
+        "place",
+        "place"
+      ],
+      "cat": [
+        "BIKE_TYPE",
+        "BIKE_MAKE",
+        "BIKE_COLOUR",
+        "OCC_MONTH",
+        "OCC_DOW",
+        "PREMISES_TYPE",
+        "LOCATION_TYPE",
+        "DIVISION",
+        "LOCATION_TYPE",
+        "DIVISION"
+      ],
+      "te": [
+        "NEIGHBOURHOOD",
+        "NEIGHBOURHOOD"
+      ],
+      "freq": [
+        "NEIGHBOURHOOD"
+      ],
+      "num": [
+        "LOG_BIKE_COST",
+        "BIKE_GEARS",
+        "SPEED_IS_KMH",
+        "MULTI_COLOUR",
+        "HOUR_SIN",
+        "HOUR_COS",
+        "OCC_YEAR",
+        "LOG_REPORT_DELAY",
+        "KM_FROM_DOWNTOWN",
+        "LATITUDE",
+        "LONGITUDE",
+        "LATITUDE",
+        "LONGITUDE"
+      ]
+    }
+  },
+  "tuned_settings": {
+    "final | Logistic Regression": {
+      "C": 0.01
+    },
+    "final | Decision Tree": {
+      "criterion": "entropy",
+      "max_depth": 12,
+      "min_samples_leaf": 100
+    },
+    "final | Random Forest": {
+      "max_depth": 8,
+      "min_samples_leaf": 30
+    },
+    "with detailed place | Logistic Regression": {
+      "C": 0.01
+    },
+    "with detailed place | Decision Tree": {
+      "criterion": "entropy",
+      "max_depth": 12,
+      "min_samples_leaf": 100
+    },
+    "with detailed place | Random Forest": {
+      "max_depth": 8,
+      "min_samples_leaf": 60
+    }
+  },
+  "flag_cutoff_top10": {
+    "final | Logistic Regression": 0.6725090178245986,
+    "final | Decision Tree": 0.7364402317008981,
+    "final | Random Forest": 0.45503048075700786,
+    "with detailed place | Logistic Regression": 0.6749256574341082,
+    "with detailed place | Decision Tree": 0.7364402317008963,
+    "with detailed place | Random Forest": 0.460233081074175
+  },
+  "chosen": {
+    "feature_set": "final",
+    "model": "Logistic Regression",
+    "calibration": "sigmoid, grouped 5-fold",
+    "tiers": {
+      "high_share": 0.1,
+      "medium_share": 0.2,
+      "cutoffs": {
+        "high": 0.011655097326525515,
+        "medium": 0.008433656396306874
+      }
+    }
+  },
+  "comparison_only": "the 'with detailed place' models are scored on the test set for reporting, never selected",
+  "train_base_rate": 0.007408341477254815,
+  "split_sha256": "ab90b6dd2b9096ea79af530fd8517e9786a6543a5f6624c5f8124523b00cabdc"
+}

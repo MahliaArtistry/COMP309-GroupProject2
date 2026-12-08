@@ -1,0 +1,12 @@
+1. Baseline (always 'not recovered'): accuracy 99.3%, finds 0 of 55 recovered bikes, ROC-AUC 0.500 -> accuracy is the wrong measure here.
+2. CHOSEN Logistic Regression (frozen before the test): test ROC-AUC 0.632 (95% 0.557-0.703), average precision 0.0132 = 1.9x random; its top 10% holds 20% of the recovered bikes.
+3. Flagging the top 10% (frozen cut-off): 12 of 55 recovered bikes found, 810 false alarms (precision 1.5%, recall 22%).
+4. Logistic Regression: test ROC-AUC 0.632 with final features vs 0.634 with detailed place added.
+5. Decision Tree: test ROC-AUC 0.568 with final features vs 0.568 with detailed place added.
+6. Random Forest: test ROC-AUC 0.614 with final features vs 0.628 with detailed place added.
+7. Paired test differences (chosen minus other, 95% interval): vs final | Decision Tree: +0.064 (-0.021 to +0.151); vs final | Random Forest: +0.018 (-0.039 to +0.078); vs with detailed place | Logistic Regression: -0.002 (-0.007 to +0.003).
+8. Calibrated chance: average 0.75% vs actual 0.70%. Brier 0.00696 vs 0.00697 for 'everyone gets the average' -> individual percentages are only slightly better than the average; use the TIERS.
+9. Test tiers: High 956.0 bikes, 12.0 recovered = 1.26% (1.8x average); Medium 1,471.0 bikes, 17.0 recovered = 1.16% (1.6x average); Low 5,411.0 bikes, 26.0 recovered = 0.48% (0.7x average).
+10. Forward in time (learn 2014-2022, predict 48 recoveries in 2023-2026): Logistic Regression ROC-AUC 0.645 (0.573-0.718); Decision Tree (final) 0.492; Random Forest (final) 0.605; Logistic Regression (with detailed place) 0.634; Decision Tree (with detailed place) 0.492; Random Forest (with detailed place) 0.626.
+11. Most important (permutation, test): OCC_YEAR (+0.029), BIKE_MAKE (+0.023), LOG_REPORT_DELAY (+0.020), OCC_MONTH (+0.018), DIVISION (+0.015).
+12. Deployed model: Logistic Regression + sigmoid calibration trained on the 31,721 training bikes only - the same model the test scores above describe, so test bikes sent to the API are unseen data.

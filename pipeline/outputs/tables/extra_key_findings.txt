@@ -1,0 +1,1 @@
+1. Learning curve (Logistic Regression, training bikes only): ROC-AUC 0.608 with 6,342 bikes, 0.633 with 12,691 bikes, 0.636 with 19,044 bikes, 0.645 with 25,377 bikes. Last step (75% -> 100%) gained +0.009.

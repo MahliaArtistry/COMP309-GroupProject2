@@ -1,0 +1,7 @@
+candidate,MAE,Poisson deviance,hotspot capture,best possible capture,rank correlation,dev_minus_best,paired_se
+Rule: same as last month,1.263,2.7082,0.4369,0.5812,0.4776,1.3816,0.116
+Rule: same month last year,1.3451,2.8208,0.4048,0.5812,0.4752,1.4942,0.1502
+Rule: 12-month average,1.3285,1.8931,0.4877,0.5812,0.5969,0.5665,0.108
+Poisson regression,1.0246,1.3266,0.4889,0.5812,0.5984,0.0,0.0
+Random Forest,1.067,1.383,0.494,0.5812,0.6049,0.0564,0.016
+Gradient Boosting (Poisson),1.0718,1.3916,0.4911,0.5812,0.6048,0.065,0.0134

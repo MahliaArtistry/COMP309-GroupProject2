@@ -1,0 +1,36 @@
+,type,missing,missing_%,unique_values,example,meaning
+OBJECTID,int64,0,0.0,41411,2,row number (ID)
+EVENT_UNIQUE_ID,object,0,0.0,37224,GO-20141263784,police report number (one report can list several bikes)
+OCC_DATE,object,0,0.0,4499,1/1/2014 5:00:00 AM,date of the theft
+OCC_YEAR,int64,0,0.0,23,2014,year of the theft
+OCC_MONTH,object,0,0.0,12,January,month of the theft
+OCC_DOW,object,0,0.0,7,Wednesday,weekday of the theft
+OCC_DAY,int64,0,0.0,31,1,day of month of the theft
+OCC_DOY,int64,0,0.0,366,1,day of year of the theft
+OCC_HOUR,int64,0,0.0,24,18,hour of the theft (0-23)
+REPORT_DATE,object,0,0.0,4464,1/1/2014 5:00:00 AM,date reported to police
+REPORT_YEAR,int64,0,0.0,13,2014,year reported
+REPORT_MONTH,object,0,0.0,12,January,month reported
+REPORT_DOW,object,0,0.0,7,Wednesday,weekday reported
+REPORT_DAY,int64,0,0.0,31,1,day of month reported
+REPORT_DOY,int64,0,0.0,366,1,day of year reported
+REPORT_HOUR,int64,0,0.0,24,18,hour reported
+DIVISION,object,0,0.0,18,D14,police division
+LOCATION_TYPE,object,10,0.02,48,"Single Home, House (Attach Garage, Cottage, Mobile)",detailed type of place
+PREMISES_TYPE,object,0,0.0,7,House,type of place (7 groups)
+BIKE_MAKE,object,188,0.45,1330,TREK,brand (free text)
+BIKE_MODEL,object,16642,40.19,12067,SOHO S,model (free text)
+BIKE_TYPE,object,0,0.0,13,RG,"bike type code (MT, RG, EL...)"
+BIKE_SPEED,float64,1590,3.84,75,1.0,number of gears - or top speed for e-bikes
+BIKE_COLOUR,object,3590,8.67,265,BLK,"colour code (BLK, BLKRED...)"
+BIKE_COST,float64,2675,6.46,2380,,value of the bike ($)
+STATUS,object,0,0.0,3,RECOVERED,TARGET: STOLEN / RECOVERED / UNKNOWN
+PRIMARY_OFFENCE,object,0,0.0,80,PROPERTY - FOUND,offence on the police record
+HOOD_158,object,0,0.0,159,080,neighbourhood number (158 model)
+NEIGHBOURHOOD_158,object,0,0.0,159,Palmerston-Little Italy (80),neighbourhood name (158 model)
+HOOD_140,object,0,0.0,141,080,neighbourhood number (old 140 model)
+NEIGHBOURHOOD_140,object,0,0.0,141,Palmerston-Little Italy (80),neighbourhood name (old 140 model)
+LONG_WGS84,float64,0,0.0,7490,-79.4146535298481,longitude
+LAT_WGS84,float64,0,0.0,7490,43.6605248046894,latitude
+x,float64,0,0.0,7489,-8840398.79248384,map x (web mercator)
+y,float64,0,0.0,7489,5413057.03169546,map y (web mercator)

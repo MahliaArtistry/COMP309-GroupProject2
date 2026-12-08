@@ -1,0 +1,20 @@
+[project]
+name = "bicycle-theft-pipeline"
+version = "1.0.0"
+description = "COMP309 Group 2 - leak-free bicycle theft pipeline, Flask API and React app"
+# Pinned to the versions the official run used (outputs/run_log.json).
+# The saved models (outputs/model/*.pkl) only load with this scikit-learn version.
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "pandas==2.3.3",
+    "numpy==2.3.5",
+    "scikit-learn==1.7.2",
+    "imbalanced-learn",
+    "scipy",
+    "matplotlib",
+    "folium",
+    "flask",
+]
+
+[tool.uv]
+package = false

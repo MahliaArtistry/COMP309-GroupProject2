@@ -1,0 +1,9 @@
+[
+  {
+    "opened": "2026-12-07T21:22:55",
+    "frozen_sha256": "b61d31b6a6c5f1348010f95c79738658c99bd62f837b07f3d7f8318218f7242c",
+    "frozen_at": "2026-12-07T21:21:25",
+    "chosen": "Logistic Regression",
+    "test_roc_auc": 0.6323841005454779
+  }
+]

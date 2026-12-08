@@ -1,0 +1,3 @@
+model,A_clean_auc,A_se,B_with_leak_auc,B_se,C_with_leak_scored_on_real_thefts,inflation_B_minus_A
+Logistic Regression,0.6431,0.0076,0.6911,0.0083,0.6414,0.0479
+Random Forest,0.6484,0.0084,0.7327,0.0062,0.6675,0.0843

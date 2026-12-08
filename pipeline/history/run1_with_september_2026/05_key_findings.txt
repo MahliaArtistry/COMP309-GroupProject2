@@ -1,0 +1,9 @@
+1. All 35 raw columns have a written decision: 17 used (some combined or derived), 17 not used, 1 target.
+2. Related to recovery on their own (p < 0.05): BIKE_MAKE, NEIGHBOURHOOD, KM_FROM_DOWNTOWN, LOG_BIKE_COST, LOCATION_TYPE, OCC_YEAR, MULTI_COLOUR, OCC_MONTH, LOG_REPORT_DELAY, BIKE_TYPE.
+3. Group 'bike': AUC gain grouped CV LR +0.051 / RF +0.074; forward in time LR +0.063 / RF +0.040 -> keep.
+4. Group 'time': AUC gain grouped CV LR -0.006 / RF -0.013; forward in time LR +0.011 / RF -0.012 -> keep.
+5. Group 'year': AUC gain grouped CV LR +0.017 / RF +0.009; forward in time LR -0.002 / RF -0.009 -> keep.
+6. Group 'report': AUC gain grouped CV LR +0.014 / RF +0.011; forward in time LR +0.017 / RF +0.012 -> keep.
+7. Group 'area': AUC gain grouped CV LR +0.001 / RF +0.002; forward in time LR -0.007 / RF -0.002 -> keep.
+8. Group 'place': AUC gain grouped CV LR -0.004 / RF -0.010; forward in time LR -0.009 / RF -0.032 -> DROP (hurts on both tests, both models).
+9. Final features (16): BIKE_TYPE, BIKE_MAKE, BIKE_COLOUR, OCC_MONTH, OCC_DOW, PREMISES_TYPE, NEIGHBOURHOOD, LOG_BIKE_COST, BIKE_GEARS, SPEED_IS_KMH, MULTI_COLOUR, HOUR_SIN, HOUR_COS, OCC_YEAR, LOG_REPORT_DELAY, KM_FROM_DOWNTOWN.

@@ -1,0 +1,40 @@
+{
+  "groups": [
+    "bike",
+    "time",
+    "year",
+    "report",
+    "area",
+    "place"
+  ],
+  "cat": [
+    "BIKE_TYPE",
+    "BIKE_MAKE",
+    "BIKE_COLOUR",
+    "OCC_MONTH",
+    "OCC_DOW",
+    "PREMISES_TYPE",
+    "LOCATION_TYPE",
+    "DIVISION"
+  ],
+  "te": [
+    "NEIGHBOURHOOD"
+  ],
+  "freq": [
+    "NEIGHBOURHOOD"
+  ],
+  "num": [
+    "LOG_BIKE_COST",
+    "BIKE_GEARS",
+    "SPEED_IS_KMH",
+    "MULTI_COLOUR",
+    "HOUR_SIN",
+    "HOUR_COS",
+    "OCC_YEAR",
+    "LOG_REPORT_DELAY",
+    "KM_FROM_DOWNTOWN",
+    "LATITUDE",
+    "LONGITUDE"
+  ],
+  "rule": "keep every report-time group unless removing it improves ROC-AUC on both grouped CV and forward-in-time CV for both models"
+}

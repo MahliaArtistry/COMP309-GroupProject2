@@ -1,0 +1,10 @@
+column,problem,fix,before,after,rows_affected
+BIKE_MAKE,same brand written many ways (GI / GIAN / GIANT); 'UNKNOWN' words,"unknown words -> missing; abbreviations merged (spelling rules only, never the outcome)","1,270 spellings","1,149 brands",18362
+BIKE_COLOUR,"codes such as BLK, BLKRED, DBL",main colour as a word + MULTI_COLOUR flag,260 codes,24 colours,2820
+BIKE_COST,"$0 values, typos up to $1M+, very skewed","$0 -> missing, cap $15,000, log(1 + cost)","1,906 at $0",10.0% missing (filled in model),1934
+BIKE_SPEED,mixes number of gears with top speed in km/h,BIKE_GEARS (0-30) + SPEED_IS_KMH flag,"1,174 values over 30",two clean columns,1174
+OCC_HOUR,23:00 and 00:00 are far apart as numbers,HOUR_SIN + HOUR_COS,0-23,2 columns,39559
+OCC_DATE / REPORT_DATE,delay before reporting is not a column,"days between them, negative -> 0, log(1 + days)",two dates,LOG_REPORT_DELAY,39559
+LAT / LONG,"0,0 and points outside Toronto",outside the Toronto box -> missing; + KM_FROM_DOWNTOWN,333 bad,333 missing,333
+NEIGHBOURHOOD / DIVISION,'NSA' = not specified,NSA -> missing,NSA,missing,343
+all text columns,"case, spaces, punctuation differ","upper case, letters/digits only, single spaces",-,-,39559

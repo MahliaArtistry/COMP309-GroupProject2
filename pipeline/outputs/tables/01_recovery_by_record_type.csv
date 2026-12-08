@@ -1,0 +1,4 @@
+RECORD_TYPE,bikes,recovered,rate_%,low_%,high_%
+found / seized,137,78,56.934,48.565,64.925
+police-initiated,295,34,11.525,8.366,15.674
+theft report,40325,295,0.732,0.653,0.82

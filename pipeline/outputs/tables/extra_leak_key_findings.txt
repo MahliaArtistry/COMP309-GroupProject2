@@ -1,0 +1,2 @@
+1. Logistic Regression: clean 0.643 -> with the leaky rows 0.691 (+0.048); trained with them but scored on real theft reports only: 0.641.
+2. Random Forest: clean 0.648 -> with the leaky rows 0.733 (+0.084); trained with them but scored on real theft reports only: 0.667.

@@ -1,0 +1,11 @@
+name,type,rows,layer
+bronze_thefts,table,41411,bronze
+dim_bike_make,table,1249,gold
+dim_bike_type,table,13,gold
+dim_date,table,4631,gold
+dim_location,table,2844,gold
+dim_record_type,table,3,gold
+dq_results,table,19,quality
+fact_theft,table,41411,gold
+silver_thefts,table,41411,silver
+vw_model_dataset,view,39559,gold
