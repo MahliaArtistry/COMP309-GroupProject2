@@ -4,13 +4,24 @@ COMP309 Group Project #2 · Reinaldo's contribution · 7 December 2026
 
 ## Findings
 
-Anthony's **histogram gradient boosting** was selected under the predeclared rule. It led validation with AP **0.01595** and scored **0.01195 AP** and **0.59880 ROC-AUC** on the primary holdout. Reinaldo's **random forest** had the highest observed holdout AP (**0.02073**) and a ROC-AUC of **0.66463**. Mahlia's 200-tree forest had the highest observed holdout ROC-AUC (**0.68652**). The forest's AP lead over the validation choice was +0.00877 (paired event-cluster 95% CI -0.00266 to +0.04900). The paired ROC-AUC difference was +0.06583 (-0.01453 to +0.14068). Validation-selected boosting's AP interval was 0.00779 to 0.02055. The paired AP interval spans zero, so the study does not establish a stable winner.
+**For the current branch submissions, select Reinaldo's logistic regression.** It led that group's validation AP at **0.01422**. On the 7,958-row primary test set, it reached **0.01453 AP** and ranked **13 of 56** recorded recoveries in the top 795.
 
-The primary holdout contained **7,958 bicycle rows and 56 recorded recoveries**. At the fixed review budget of 795 rows, Reinaldo's forest captured **14 of 56 recoveries** (25.0% recall, 1.76% precision, 2.50× lift), and Anthony's validation-selected boosting model captured **11 of 56** (19.6% recall, 1.38% precision, 1.97× lift). Mahlia's logistic regression captured **15 of 56** (26.8% recall, 1.89% precision, 2.68× lift), the highest observed capture at that budget. These are descriptive results from one holdout and 56 positives.
+Across all 22 variants, including the earlier models, Anthony's earlier histogram gradient boosting led validation AP at **0.01595**. Its holdout AP was **0.01195**, its ROC-AUC was **0.59880**, and it ranked 11 recoveries in the top 795.
 
-Training CV chose 400 boosting iterations, a learning rate of 0.1 and depth 6 for Anthony's model. It chose a class-balanced 150-tree forest with depth 8 and a minimum leaf size of 10 for Reinaldo. The complete grids and selected settings are in [cv_candidates.csv](results/cv_candidates.csv) and [cv_selected.csv](results/cv_selected.csv).
+Reinaldo's random forest had the highest observed test AP (**0.02073**). Mahlia's 200-tree forest led test ROC-AUC (**0.68652**), and her earlier logistic regression captured the most recoveries at the fixed budget (**15 of 56**). Reinaldo's forest led Anthony's earlier boosting by **0.00877 AP**, with a paired 95% interval of **−0.00266 to +0.04900**. The interval includes zero.
 
-The [comparison summary](SUMMARY.md) joins grouped CV, validation and holdout metrics for every model and identifies the leader for each metric.
+Anthony's branch supplied three fixed configurations. Mahlia's clean branch supplied the three class-weighted recovery configurations for her documented final feature set. All six were fitted on the shared features and event partitions. Four grouped training folds measured each fixed setting. The table shows each earlier result followed by the refreshed configuration's result. The 300-tree v3 base forest is the earlier reference for Mahlia's new 300-tree forest. [Source commits and adaptation details](CONTEXT.md)
+
+| Recovery model | Validation AP | Holdout AP | Holdout ROC-AUC | Recoveries in top 795 |
+| --- | --- | --- | --- | --- |
+| Anthony · Random forest (new branch) | 0.01219 → 0.01157 | 0.01365 → 0.01201 | 0.60733 → 0.63539 | 7 → 9 of 56 |
+| Anthony · Histogram gradient boosting (new branch) | 0.01595 → 0.01208 | 0.01195 → 0.01322 | 0.59880 → 0.58048 | 11 → 10 of 56 |
+| Anthony · K-nearest neighbors (new branch) | 0.00723 → 0.00725 | 0.00901 → 0.00905 | 0.58425 → 0.58355 | 10 → 10 of 56 |
+| Mahlia · Logistic regression (clean branch) | 0.01027 → 0.01271 | 0.01319 → 0.01900 | 0.61763 → 0.62683 | 15 → 8 of 56 |
+| Mahlia · Decision tree (clean branch) | 0.00866 → 0.00836 | 0.00979 → 0.00823 | 0.58336 → 0.51882 | 14 → 8 of 56 |
+| Mahlia · Random forest (clean branch) | 0.01114 → 0.01124 | 0.01781 → 0.01977 | 0.68035 → 0.66917 | 12 → 12 of 56 |
+
+Anthony's updated forest reached 0.63539 ROC-AUC versus 0.60733 for his earlier configuration. Its AP fell from 0.01365 to 0.01201, while its top 795 captured 9 recoveries versus 7.
 
 ## Data and evaluation
 
@@ -29,7 +40,7 @@ The target is the bicycle's recorded status at snapshot time. The primary cohort
 
 The delay-free analysis uses the exact primary rows and event assignments.
 
-The 16 model variants share identical event assignments and common input fields. Four grouped training folds evaluated 55 parameter configurations plus two baselines. Validation AP selected one model per cohort and a separate cutoff was frozen for every model before holdout scoring. Anthony's SMOTE uses only fold-training or final-training rows. The held-out class distribution is natural. The bootstrap resamples events in paired draws and gives pointwise 95% intervals. Historical source runs used their own cohorts and are recorded separately in [native_runs.csv](results/native_runs.csv).
+The 22 model variants share identical event assignments and common input fields. Four grouped training folds evaluated 61 parameter configurations plus two baselines. Validation AP selected one model per cohort and a separate cutoff was frozen for every model before holdout scoring. Anthony's SMOTE uses only fold-training or final-training rows. The held-out class distribution is natural. The bootstrap resamples events in paired draws and gives pointwise 95% intervals. Historical source runs used their own cohorts and are recorded separately in [native_runs.csv](results/native_runs.csv).
 
 ![Original and cleaned dataset row counts and class distributions for the raw, full and primary cohorts](results/figures/dataset_cleaning.png)
 
@@ -46,6 +57,8 @@ The dotted lines show primary-holdout prevalence for AP, 0.50 for ROC-AUC and th
 | Model | Validation AP | Test AP | ROC-AUC | Top 10% TP | Top precision | Top recall | Lift |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Reinaldo · Random forest | 0.01074 | 0.02073 | 0.66463 | 14 | 1.76% | 25.00% | 2.50× |
+| Mahlia · Random forest (clean branch) | 0.01124 | 0.01977 | 0.66917 | 12 | 1.51% | 21.43% | 2.15× |
+| Mahlia · Logistic regression (clean branch) | 0.01271 | 0.01900 | 0.62683 | 8 | 1.01% | 14.29% | 1.43× |
 | Mahlia · Random forest (v3 base) | 0.01114 | 0.01781 | 0.68035 | 12 | 1.51% | 21.43% | 2.15× |
 | Mahlia · Random forest (v1) | 0.01123 | 0.01757 | 0.68652 | 12 | 1.51% | 21.43% | 2.15× |
 | Mahlia · Soft vote (v3 base) | 0.01162 | 0.01579 | 0.66914 | 11 | 1.38% | 19.64% | 1.97× |
@@ -54,12 +67,16 @@ The dotted lines show primary-holdout prevalence for AP, 0.50 for ROC-AUC and th
 | Anthony · Random forest | 0.01219 | 0.01365 | 0.60733 | 7 | 0.88% | 12.50% | 1.25× |
 | Anthony · Logistic regression | 0.01135 | 0.01359 | 0.61394 | 10 | 1.26% | 17.86% | 1.79× |
 | Sahil · Logistic regression | 0.01085 | 0.01331 | 0.61658 | 11 | 1.38% | 19.64% | 1.97× |
+| Anthony · Histogram gradient boosting (new branch) | 0.01208 | 0.01322 | 0.58048 | 10 | 1.26% | 17.86% | 1.79× |
 | Mahlia · Logistic regression | 0.01027 | 0.01319 | 0.61763 | 15 | 1.89% | 26.79% | 2.68× |
+| Anthony · Random forest (new branch) | 0.01157 | 0.01201 | 0.63539 | 9 | 1.13% | 16.07% | 1.61× |
 | **Anthony · Histogram gradient boosting** | 0.01595 | 0.01195 | 0.59880 | 11 | 1.38% | 19.64% | 1.97× |
 | Reinaldo · Decision tree | 0.00884 | 0.01167 | 0.62707 | 11 | 1.38% | 19.64% | 1.97× |
 | Sahil · Decision tree | 0.00834 | 0.01073 | 0.56663 | 11 | 1.38% | 19.64% | 1.97× |
 | Mahlia · Decision tree | 0.00866 | 0.00979 | 0.58336 | 14 | 1.76% | 25.00% | 2.50× |
+| Anthony · K-nearest neighbors (new branch) | 0.00725 | 0.00905 | 0.58355 | 10 | 1.26% | 17.86% | 1.79× |
 | Anthony · K-nearest neighbors | 0.00723 | 0.00901 | 0.58425 | 10 | 1.26% | 17.86% | 1.79× |
+| Mahlia · Decision tree (clean branch) | 0.00836 | 0.00823 | 0.51882 | 8 | 1.01% | 14.29% | 1.43× |
 | Anthony · Decision tree | 0.00747 | 0.00715 | 0.50360 | 7 | 0.88% | 12.50% | 1.25× |
 | Majority baseline | 0.00704 | 0.00704 | 0.50000 | 5 | 0.63% | 8.93% | 0.89× |
 | Random ranking baseline | 0.00598 | 0.00624 | 0.45588 | 3 | 0.38% | 5.36% | 0.54× |
@@ -77,6 +94,8 @@ Each cutoff applies the strict score comparison learned on validation. The confu
 | Model | Flags | Accuracy | Balanced accuracy | Precision | Recall | F1 | TP | FP | TN | FN |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Reinaldo · Random forest | 758 | 90.12% | 57.79% | 1.85% | 25.00% | 3.44% | 14 | 744 | 7158 | 42 |
+| Mahlia · Random forest (clean branch) | 711 | 90.66% | 56.29% | 1.69% | 21.43% | 3.13% | 12 | 699 | 7203 | 44 |
+| Mahlia · Logistic regression (clean branch) | 719 | 90.46% | 52.64% | 1.11% | 14.29% | 2.06% | 8 | 711 | 7191 | 48 |
 | Mahlia · Random forest (v3 base) | 699 | 90.79% | 55.47% | 1.57% | 19.64% | 2.91% | 11 | 688 | 7214 | 45 |
 | Mahlia · Random forest (v1) | 696 | 90.85% | 56.39% | 1.72% | 21.43% | 3.19% | 12 | 684 | 7218 | 44 |
 | Mahlia · Soft vote (v3 base) | 722 | 90.47% | 54.42% | 1.39% | 17.86% | 2.57% | 10 | 712 | 7190 | 46 |
@@ -85,12 +104,16 @@ Each cutoff applies the strict score comparison learned on validation. The confu
 | Anthony · Random forest | 738 | 90.17% | 50.73% | 0.81% | 10.71% | 1.51% | 6 | 732 | 7170 | 50 |
 | Anthony · Logistic regression | 709 | 90.64% | 54.51% | 1.41% | 17.86% | 2.61% | 10 | 699 | 7203 | 46 |
 | Sahil · Logistic regression | 707 | 90.66% | 54.52% | 1.41% | 17.86% | 2.62% | 10 | 697 | 7205 | 46 |
+| Anthony · Histogram gradient boosting (new branch) | 817 | 89.28% | 53.82% | 1.22% | 17.86% | 2.29% | 10 | 807 | 7095 | 46 |
 | Mahlia · Logistic regression | 732 | 90.47% | 58.86% | 2.05% | 26.79% | 3.81% | 15 | 717 | 7185 | 41 |
+| Anthony · Random forest (new branch) | 753 | 90.04% | 52.43% | 1.06% | 14.29% | 1.98% | 8 | 745 | 7157 | 48 |
 | **Anthony · Histogram gradient boosting** | 792 | 89.62% | 54.88% | 1.39% | 19.64% | 2.59% | 11 | 781 | 7121 | 45 |
 | Reinaldo · Decision tree | 595 | 92.10% | 56.13% | 1.85% | 19.64% | 3.38% | 11 | 584 | 7318 | 45 |
 | Sahil · Decision tree | 581 | 92.27% | 56.21% | 1.89% | 19.64% | 3.45% | 11 | 570 | 7332 | 45 |
 | Mahlia · Decision tree | 684 | 90.95% | 54.66% | 1.46% | 17.86% | 2.70% | 10 | 674 | 7228 | 46 |
+| Anthony · K-nearest neighbors (new branch) | 744 | 90.17% | 53.38% | 1.21% | 16.07% | 2.25% | 9 | 735 | 7167 | 47 |
 | Anthony · K-nearest neighbors | 764 | 89.95% | 54.16% | 1.31% | 17.86% | 2.44% | 10 | 754 | 7148 | 46 |
+| Mahlia · Decision tree (clean branch) | 549 | 92.52% | 51.02% | 0.91% | 8.93% | 1.65% | 5 | 544 | 7358 | 51 |
 | Anthony · Decision tree | 330 | 95.20% | 49.71% | 0.61% | 3.57% | 1.04% | 2 | 328 | 7574 | 54 |
 | Majority baseline | 0 | 99.30% | 50.00% | 0.00% | 0.00% | 0.00% | 0 | 0 | 7902 | 56 |
 | Random ranking baseline | 774 | 89.65% | 47.80% | 0.39% | 5.36% | 0.72% | 3 | 771 | 7131 | 53 |
@@ -101,21 +124,19 @@ Each cutoff applies the strict score comparison learned on validation. The confu
 
 | Cohort | Test rows / recoveries | Validation selection | Selected test AP / AUC | Selected top TP / k | Highest observed test AP | Paired AP difference 95% CI |
 | --- | --- | --- | --- | --- | --- | --- |
-| Full known outcome | 8,040 / 77 | **Mahlia · Soft vote (v3 base)** | 0.03481 / 0.72257 | 22 / 804 | Mahlia · Histogram gradient boosting (v3) (0.03723) | -0.00199 to +0.00893 |
-| Primary without delay | 7,958 / 56 | **Reinaldo · Logistic regression** | 0.01402 / 0.59535 | 10 / 795 | Anthony · Logistic regression (0.01623) | -0.01029 to +0.02804 |
+| Full known outcome | 8,040 / 77 | **Mahlia · Soft vote (v3 base)** | 0.03481 / 0.72257 | 22 / 804 | Mahlia · Histogram gradient boosting (v3) (0.03723) | Mahlia · Histogram gradient boosting (v3) minus selection, -0.00199 to +0.00893 |
+| Primary without report delay | 7,958 / 56 | **Anthony · Histogram gradient boosting (new branch)** | 0.00927 / 0.57101 | 9 / 795 | Mahlia · Logistic regression (clean branch) (0.03105) | Mahlia · Logistic regression (clean branch) minus selection, -0.00241 to +0.08532 |
 
-Removing delay lowered Anthony's boosting AP from 0.01195 to 0.00945 and Reinaldo's forest AP from 0.02073 to 0.01374. Reinaldo's logistic regression retained AP of 0.01402 and recovered 10 of 56 at the 795-row budget. The two sensitivity leaders also have paired AP intervals that span zero against their own validation selection.
+The full cohort adds offence categories with a higher recovery rate. A change in AP reflects cohort composition, prevalence and training examples. The delay-free analysis uses the same primary rows and omits log report delay. It reuses the primary training CV settings.
 
-The full cohort adds offence categories with a markedly higher recovery rate. A change in its AP reflects the differing composition and prevalence as well as the change in training examples. Its outcome mix does not establish performance for confirmed owner reports. The no-delay version uses the same primary rows and therefore offers a direct comparison of the available feature set, using fixed primary CV options.
-
-For the validation-selected boosting model, the largest mean AP drops after permutation were log bike cost (0.00417), bike make (0.00325), and log report delay (0.00305). The two validation permutations per field describe reliance on that input in this fitted model. Correlated fields can share their signal and the drops have no causal interpretation. The transformed coefficients for the logistic models are in [logistic_coefficients.csv](results/logistic_coefficients.csv).
+The validation permutation chart shows Anthony · Histogram gradient boosting. The largest mean AP drops were log bike cost (0.00417), bike make (0.00325), log report delay (0.00305). Each estimate uses two permutations and describes how the fitted model uses the feature. [Logistic-model coefficients](results/logistic_coefficients.csv)
 
 ![Validation permutation importance for the selected model](results/figures/validation_importance.png)
 
 ## Recommendation and limits
 
-Treat Anthony's boosting configuration as the preselected research benchmark and Reinaldo's forest as the leading holdout candidate to retest. The measured review precision is too low for automatic case decisions. Reinaldo's delay-free logistic regression gives the follow-up study a simpler model to audit when timestamp availability is uncertain. Compare it prospectively against the forest and the original validation winner. Confirm report-time feature availability, use time-ordered or prospective testing with adequate follow-up, and reassess calibration and review workload before any operational use.
+The refresh reuses the published test split. The source branches developed their settings on other partitions of the same underlying export, so the results describe a retrospective comparison. The shared selection uses validation AP and the shared test is scored after selection. A fresh cohort would be needed to confirm the new estimates.
 
-The snapshot records an administrative status with no common recovery horizon. A row marked stolen can change later. Some reports, costs or offence codes may have been updated after recovery. The 2026 coverage stops on September 30. Toronto Police observes reports received by the service, and the event split mixes years. Model scores are uncalibrated. The small positive count makes AP sensitive to a few highly ranked bikes, and event bootstrapping describes uncertainty for this holdout without capturing future drift, tuning uncertainty or changes in reporting practices.
+The dataset records bicycle status at the snapshot date. It has no standard recovery follow-up horizon, the label can change and the model scores are uncalibrated. The snapshot ends in September 2026 and the event split mixes years. The offence-based cohort is a report-origin proxy. The small positive count makes AP sensitive to a few highly ranked records, and precision at the review budget limits case-level use.
 
-The complete holdout results for all three cohorts are in [test_metrics.csv](results/test_metrics.csv). [paired_event_bootstrap.csv](results/paired_event_bootstrap.csv) contains AP and ROC-AUC intervals, and [selection_frozen.json](results/selection_frozen.json) contains the validation decisions. The row-level outputs and runnable setup are described in [README.md](README.md).
+[Comparison summary and metric leaders](SUMMARY.md) · [Holdout metrics for all cohorts](results/test_metrics.csv) · [Paired event-bootstrap intervals](results/paired_event_bootstrap.csv) · [Frozen validation choices](results/selection_frozen.json)

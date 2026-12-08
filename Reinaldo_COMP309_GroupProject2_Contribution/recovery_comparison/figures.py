@@ -28,7 +28,7 @@ def model_comparison_figure(metrics, destination):
     labels = estimators.where(ranked.author.eq("Baseline"), ranked.author + " · " + estimators)
     positions = np.arange(len(ranked))
     colors = ranked.author.map(contributor_colors)
-    fig, axes = plt.subplots(1, 3, sharey=True, figsize=(13, 7.6), layout="constrained")
+    fig, axes = plt.subplots(1, 3, sharey=True, figsize=(13, max(7.6, len(ranked) * .42)), layout="constrained")
     for ax, (metric, title, baseline, fmt) in zip(axes, (
         ("ap", "Average precision", ranked.prevalence.iloc[0], "{:.4f}"),
         ("roc_auc", "ROC-AUC", .5, "{:.3f}"),
@@ -103,13 +103,14 @@ def curve_figure(metrics, predictions, kind, destination):
     for ax, (author, models) in zip(axes.flat, metrics.loc[metrics.author.ne("Baseline")].groupby("author")):
         for i, row in enumerate(models.itertuples()):
             s = predictions[f"{row.model}_score"]
+            style = "-" if i < len(COLORS) else "--"
             if kind == "pr":
                 precision, recall, _ = precision_recall_curve(y, s)
-                ax.step(recall, precision, where="post", color=COLORS[i % len(COLORS)], lw=1.35,
+                ax.step(recall, precision, where="post", color=COLORS[i % len(COLORS)], ls=style, lw=1.35,
                         label=f"{row.estimator} ({getattr(row, metric):.3f})")
             else:
                 fpr, tpr, _ = roc_curve(y, s)
-                ax.plot(fpr, tpr, color=COLORS[i % len(COLORS)], lw=1.35,
+                ax.plot(fpr, tpr, color=COLORS[i % len(COLORS)], ls=style, lw=1.35,
                         label=f"{row.estimator} ({getattr(row, metric):.3f})")
         if kind == "pr":
             ax.axhline(y.mean(), linestyle=":", color="#474747", label="Prevalence baseline")
@@ -254,7 +255,7 @@ def build_figures(raw, full, primary, exclusions, metrics, bootstrap, importance
     top = ranked.loc[ranked.author.ne("Baseline"), ["model", "author", "estimator", "ap"]]
     col = bootstrap.loc[bootstrap.cohort.eq("primary") & bootstrap.metric.eq("ap")]
     diffs = top.merge(col, on="model").sort_values("ap")
-    fig, ax = plt.subplots(figsize=(9.5, 7), layout="constrained")
+    fig, ax = plt.subplots(figsize=(9.5, max(7, len(diffs) * .38)), layout="constrained")
     ax.hlines(np.arange(len(diffs)), diffs.difference_ci_low, diffs.difference_ci_high, color="#185985")
     ax.plot(diffs.ap - chosen.ap, np.arange(len(diffs)), "o", color="#185985", markersize=4)
     ax.axvline(0, color="#666666", linestyle=":")

@@ -67,4 +67,4 @@ The Spyder console also accepts this command from the script directory.
 
 ## Key results
 
-The primary holdout has 7,958 rows and 56 observed recoveries. Anthony's histogram gradient boosting led validation by AP (0.01595) and reached test AP of 0.01195. Reinaldo's random forest led observed test AP (0.02073) and captured 14 recoveries in 795 reviews. The paired 95% AP-difference interval spans zero. See the [full report](REPORT.md) for deployment limits and both sensitivity analyses.
+The December 7 branch refresh adds three settings each from Anthony and Mahlia. Anthony · Histogram gradient boosting led by validation AP (0.01595). Reinaldo · Random forest led holdout AP (0.02073). Among current branch configurations, Reinaldo · Logistic regression led validation AP (0.01422). The updated study includes all 22 trained variants, two baselines and three cohorts. [Full comparison](SUMMARY.md) · [Report and figures](REPORT.md)

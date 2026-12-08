@@ -1,6 +1,6 @@
 {
   "bootstrap_draws": 1500,
-  "candidate_count": 55,
+  "candidate_count": 61,
   "dataset_sha256": "0f3f225bf9407b23063bf4e59a11389e82b3809c3626f999f16a3fe623e7f988",
   "event_manifest_sha256": "30a88a4777d303fd940b8cad5b8b73e161d273f66e48fdbc6e9e607a1c25e985",
   "packages": {

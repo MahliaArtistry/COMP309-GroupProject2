@@ -56,6 +56,13 @@ def specs():
               tuple(dict(learning_rate=r, max_depth=d, max_iter=i)
                     for r, d, i in ((.05, 3, 200), (.1, 3, 400), (.05, 6, 200), (.1, 6, 400))),
               "smote_round"),
+        # Published settings from Anthony's personal branch at 3a826c5.
+        Model("a_latest_rf", "Anthony", "Random forest (new branch)", forest(200),
+              (dict(max_depth=20, min_samples_leaf=20),), "smote_round"),
+        Model("a_latest_gb", "Anthony", "Histogram gradient boosting (new branch)", gradient(),
+              (dict(learning_rate=.05, max_depth=3, max_iter=200),), "smote_round"),
+        Model("a_latest_knn", "Anthony", "K-nearest neighbors (new branch)", KNeighborsClassifier(n_jobs=1),
+              (dict(n_neighbors=101, weights="uniform"),), "smote_round"),
         Model("s_lr", "Sahil", "Logistic regression",
               LogisticRegression(class_weight="balanced", max_iter=2000, random_state=42),
               tuple(dict(C=c) for c in (.001, .01, .1, 1))),
@@ -78,4 +85,11 @@ def specs():
                   ("lr", LogisticRegression(C=.1, max_iter=4000)),
                   ("rf", forest(300, **original_rf)), ("gb", gradient(**original_gb))
               ], voting="soft"), ({},)),
+        # Mahlia's clean pipeline (4793e12) uses these settings for its final recovery features.
+        Model("m_clean_lr", "Mahlia", "Logistic regression (clean branch)", LogisticRegression(max_iter=5000),
+              (dict(C=.01, class_weight="balanced"),)),
+        Model("m_clean_dt", "Mahlia", "Decision tree (clean branch)", DecisionTreeClassifier(random_state=42),
+              (dict(criterion="entropy", max_depth=12, min_samples_leaf=100, class_weight="balanced"),)),
+        Model("m_clean_rf", "Mahlia", "Random forest (clean branch)", forest(300),
+              (dict(max_depth=8, min_samples_leaf=30, class_weight="balanced"),)),
     )
