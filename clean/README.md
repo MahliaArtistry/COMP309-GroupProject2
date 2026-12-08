@@ -16,7 +16,7 @@ All numbers below come from the official run (run 2). Each step's findings are i
 | **Key finding 2** | The data contains records where **the police already had the bike** (found/seized: 57% "recovered"; police-initiated: 11.5%). They **leak the answer**. Earlier team models kept them and scored ROC-AUC 0.67–0.71. Removed, the honest score is lower. |
 | **Model A — recovery (required classifier)** | **Logistic Regression** (class weights, calibrated). Test ROC-AUC **0.632** (95%: 0.557–0.703); forward in time **0.645**. It sorts reports into tiers: **High-tier bikes were recovered 1.8× more often than average**, Low-tier 0.7×. |
 | **Model B — theft hotspots (extra)** | **Poisson regression** forecasting next month's thefts per neighbourhood. The 10% of neighbourhoods it flags held **52% of all thefts** on the sealed test months (random: 10%). |
-| **Deployment** | Flask API + web form + Postman (9 requests with tests). **All 7,838 test bikes** sent through the API get exactly the answer the evaluation reported. |
+| **Deployment** | Flask API + **10-tab web dashboard** (charts, map, live prediction, hotspots, team & leakage comparison) + Postman (9 requests with tests). **All 7,838 test bikes** sent through the API get exactly the answer the evaluation reported. |
 | **Advice for users** | **Report the same day** (0.98% recovered vs 0.39% when reported after 30+ days). Take extra care downtown, in summer, and on weekdays 5–7 pm. |
 
 ---
@@ -26,7 +26,7 @@ All numbers below come from the official run (run 2). Each step's findings are i
 ```
 raw CSV ─► 1 explore ─► 2 clean (silver) ─► 3 data warehouse (SQLite) ─► 4 split 80/20
         ─► 5 choose features ─► 6 build + tune models ─► FREEZE choice
-        ─► 7 open test once ─► 8 hotspot model ─► 9 verify ─► Flask API + web + Postman
+        ─► 7 open test once ─► 8 hotspot model ─► 9 verify ─► Flask API + dashboard + Postman
 ```
 
 | Folder / file | What it is |
@@ -36,7 +36,8 @@ raw CSV ─► 1 explore ─► 2 clean (silver) ─► 3 data warehouse (SQLite
 | `run_all.py` | Runs steps 1–9 in order (about 25 minutes) |
 | `predict.py` | Command-line prediction for one report |
 | `extra_learning_curve.py` | Would more data help? (training data only) |
-| `api/` | Flask API, web page, Postman collection, test-data client ([api/README.md](api/README.md)) |
+| `extra_leak_check.py` | Proof of the leak: our own models with and without the found / police rows |
+| `api/` | Flask API, web dashboard, Postman collection, test-data client ([api/README.md](api/README.md)) |
 | `outputs/` | Everything the pipeline creates: `figures/`, `tables/`, `maps/`, `data/`, `warehouse/`, `model/` |
 | `history/` | Record of the first run (section 11) |
 
@@ -46,7 +47,7 @@ raw CSV ─► 1 explore ─► 2 clean (silver) ─► 3 data warehouse (SQLite
 cd clean
 python run_all.py          # steps 1-9
 cd api
-python app.py              # http://127.0.0.1:5000
+python app.py              # open http://127.0.0.1:5000 for the dashboard
 python test_client.py      # (second terminal) send test bikes to the API
 ```
 
@@ -252,12 +253,33 @@ Charts: `figures/07_roc_pr_curves.png`, `07_confusion_matrices.png`, `07_calibra
 |---|---|
 | Flask API | `api/app.py`: `POST /api/predict`, `GET /api/health`, `/api/model`, `/api/options`, `/api/hotspots`, `/api/when`, `/maps/...` |
 | Pickle serialisation / deserialisation | Step 7 saves `model/model.pkl` with `pickle.dump`; the API loads it with `pickle.load` **only after its SHA-256 fingerprint matches** |
-| Front end | Jinja HTML page: a stolen-bike form → chance + tier; hotspot table; riskiest hours; map links |
+| Front end | **Web dashboard** at `/` with 10 tabs (section 6.1); a simple one-page version at `/simple` |
 | Postman | `api/postman/Bicycle_Theft_Clean_API.postman_collection.json`: 9 requests with automatic tests (including bad input → HTTP 400). Request 9 runs 20 unseen test bikes from `api/postman/test_bikes_data.json`. |
 | Tested with **unseen test data** | The deployed model is trained on the **31,721 training bikes only**. `api/test_client.py` sent all **7,838 test bikes**: **all HTTP 200**, **7,838 / 7,838 identical** to the step 7 evaluation, API ROC-AUC **0.632**, 4 / 4 bad inputs refused. |
 | Input safety | Allowed fields only; type and range checks; 32 KB limit; only our own files are served |
 
 **A bug our test client caught:** rows read from the SQLite warehouse store a blank text value as `None`, but a new report's blank arrives as `NaN`. The encoders treat these differently, so at first 1,898 of 7,838 test bikes got a slightly different answer from the API. `predict.py` now gives blanks the same form as in training. After the fix, all 7,838 match exactly. The trained model and its scores were not affected.
+
+### 6.1 The dashboard
+
+Our own HTML, CSS and JavaScript with hand-built SVG charts (`api/static/charts.js`) and a Leaflet map. Every number comes from the pipeline's outputs through `/api/dashboard/<part>` (`api/dashboard_data.py`); nothing is retrained when it starts. Each chart has a **"Show as table"** view and hover details.
+
+| Tab | What it shows |
+|---|---|
+| **Overview** | Key numbers; why found / police records were removed; the cleaning funnel (41,411 → 39,559 rows) |
+| **When** | Thefts by year, month, weekday, hour, and an hour × weekday heat map |
+| **Where** | Top neighbourhoods, premises and location types |
+| **Map** | All 39,226 thefts with coordinates; recovered bikes in orange; year filter |
+| **Bikes** | Bike types, cost bands, cleaned brands, colours |
+| **Recovery** | Recovery rate with 95% ranges by report delay, cost, premises, bike type and year |
+| **Models** | Test scores, ROC curves, confusion matrix, tiers, calibration, cross-validation, feature importance, learning curve, imbalance methods |
+| **Team & leakage** | Every member's honest vs leaky score, our leak test, types of leakage per person, leaky rows each pipeline keeps, who contributed what |
+| **Predict** | Live form → chance of recovery, times the average bike, High / Medium / Low priority (calls `POST /api/predict`) |
+| **Hotspots** | Next month's forecast per neighbourhood, top 15, riskiest hours, searchable table |
+
+The team scores on the Team & leakage tab come from the team's shared benchmark (7 Dec 2026) and are stored with their sources in `api/team_results.json`. If a member re-runs their model, update that file and restart the server.
+
+**Display-only fix:** the police colour codes DGR and LGR are shown as "dark grey" and "light grey". The cleaning step keeps them as their own codes; the model's inputs were not changed.
 
 ---
 
@@ -268,7 +290,8 @@ Charts: `figures/07_roc_pr_curves.png`, `07_confusion_matrices.png`, `07_calibra
 | **Model B: theft hotspot forecast** (step 8) | One row = neighbourhood × month (158 × 152), 39,374 theft reports; every feature uses **only earlier months**. Train 2015–20 → choose on 2021–22 → freeze → test 2023 – Aug 2026 (44 months) once. **Poisson regression: flagged 10% of neighbourhoods hold 52% of thefts** (best possible 61%), average error 0.88 thefts. It beats "same as last month" by +6.3 points and "same month last year" by +7.3 (both significant). |
 | "When" analysis | Riskiest: Wed 6 pm (2.0× the average hour), Fri 6 pm (1.8×), Tue 5 pm (1.7×). The pattern held in 2023+ (correlation 0.89). |
 | Data warehouse | Bronze/silver/gold star schema, 18 data-quality checks |
-| Leak audit | Measured how much each leak inflated the earlier team scores |
+| Leak audit and proof | Measured how much each leak inflated the earlier team scores. `extra_leak_check.py` adds the found / police rows back to **our own** training data: Random Forest CV ROC-AUC rises **0.648 → 0.733** (the team's number), Logistic Regression 0.643 → 0.691. Scored on real thefts only, most of the gain disappears (0.667 / 0.641). |
+| Web dashboard | 10 tabs of our own SVG charts, a Leaflet map, live prediction and a team & leakage comparison (section 6.1) |
 | Test lock + verification | Tests cannot run without a frozen choice; step 9 re-checks **23 rules (all pass)** |
 | Fingerprints | SHA-256 of raw data, split, frozen choices, models and every output (`outputs/SHA256SUMS.txt`) |
 | Folium maps | `maps/01_thefts_and_recoveries.html`, `07_predicted_chance.html`, `08_hotspot_forecast.html` |
@@ -307,6 +330,8 @@ Charts: `figures/07_roc_pr_curves.png`, `07_confusion_matrices.png`, `07_calibra
 | Split grouped by police report | Mostly not | Yes |
 | How the model was picked | After comparing test scores | Rule frozen before the test |
 | Extras | — | Hotspot model, warehouse, verification, test-data API check |
+
+**On equal terms** (team shared benchmark, 7 Dec 2026: every member's settings through one pipeline, 5 seeds, theft reports only), the honest scores are: Logistic Regression (Mahlia, Sahil) **0.637**, Random Forest Mahlia 0.630, Anthony 0.625, Reinaldo 0.604, Gradient Boosting 0.584. With the leaky rows kept, the same models score 0.68–0.73. The full table is on the dashboard's **Team & leakage** tab.
 
 This work builds on the team's: Mahlia's leak removal, Reinaldo's process discipline (frozen selection, fingerprints, verification), and Sahil's and Anthony's model comparisons.
 
