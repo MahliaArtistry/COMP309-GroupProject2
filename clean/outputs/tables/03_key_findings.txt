@@ -1,0 +1,4 @@
+1. Warehouse built: bronze (41,411 raw rows), silver (same rows + lineage), gold star schema (fact_theft + 2,844 locations, 4,631 dates, 1,249 brand spellings, 13 bike types, 3 record types).
+2. Model view vw_model_dataset: 39,559 rows, 290 recovered - the only input the models read.
+3. Data-quality: 18 of 18 checks passed (13 critical, incl. 3 leak checks).
+4. 212 bikes share a report with an identical-looking bike (they differ only in raw text, mostly BIKE_MODEL, e.g. 'NITROUS' vs 'NITROUS 24'): real separate bikes, kept; the grouped split stops them from appearing on both sides of train/test.

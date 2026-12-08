@@ -1,0 +1,20 @@
+level,check,expected,got,result
+critical,bronze row count = raw file,41411,41411,PASS
+critical,silver keeps every raw row (no silent loss),41411,41411,PASS
+critical,fact_theft keeps every raw row,41411,41411,PASS
+critical,theft_id is unique in fact_theft,0,0,PASS
+critical,every excluded row has a reason,0,0,PASS
+critical,no in-scope row has an exclusion reason,0,0,PASS
+critical,LEAK: no found/seized or police-initiated row in the model view,0,0,PASS
+critical,no UNKNOWN outcome in the model view,0,0,PASS
+critical,target is only 0 or 1,0,0,PASS
+critical,no exact duplicate raw rows in the model view,0,0,PASS
+info,same-report bikes identical on model features (kept; split is grouped),-,212,INFO
+critical,every fact location_key exists in dim_location,0,0,PASS
+critical,every fact date exists in dim_date,0,0,PASS
+critical,LEAK: no outcome columns in the model view,0,0,PASS
+warning,model view: theft year >= 2014,0,0,PASS
+warning,model view: report delay not negative,0,0,PASS
+warning,model view: gears in 0-30,0,0,PASS
+warning,model view: coordinates inside Toronto,0,0,PASS
+warning,model view: recovery rate between 0.3% and 2%,0,0,PASS

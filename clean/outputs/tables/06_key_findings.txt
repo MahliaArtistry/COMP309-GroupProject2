@@ -1,0 +1,7 @@
+1. No imbalance handling: models flag 0.0% of bikes at the 0.5 cut-off and find 0% of recoveries.
+2. Imbalance strategy chosen by CV ROC-AUC: class weights (0.644; others 0.625-0.641).
+3. CV ROC-AUC (5x3), final features: Logistic Regression 0.643 (SE 0.008); Decision Tree 0.542 (SE 0.012); Random Forest 0.648 (SE 0.008).
+4. Same models WITH detailed place: Logistic Regression 0.640; Decision Tree 0.542; Random Forest 0.638.
+5. Chosen by the one-standard-error rule: Logistic Regression (best was Random Forest; Logistic Regression is simpler and within one SE).
+6. Calibrated chance (training, out-of-fold): mean 0.74% vs actual 0.74%. Tiers: High = top 10% (recovered 1.51%), Medium = next 20% (1.02%), Low = rest (0.55%).
+7. All choices frozen to frozen_selection.json BEFORE the test set is opened.

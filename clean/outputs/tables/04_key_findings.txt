@@ -1,0 +1,2 @@
+1. Split: 31,721 training bikes (235 recovered) / 7,838 test bikes (55 recovered); same recovery rate both sides; 0 police reports on both sides (asserted).
+2. 20 candidate features -> 164 model columns. Neighbourhood uses cross-fitted target encoding (1 column instead of ~130 one-hot columns). All fills, encodings and scalings are learned inside the pipeline from training rows only.

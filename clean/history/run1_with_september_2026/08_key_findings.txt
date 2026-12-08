@@ -1,0 +1,8 @@
+1. Hotspot data: 39,374 real theft reports, 158 neighbourhoods x 152 months (2014-01 to 2026-08); 2026-09 left out as incomplete.
+2. Validation (2021-2022) Poisson deviance: Rule: same as last month 2.708; Rule: same month last year 2.821; Rule: 12-month average 1.893; Poisson regression 1.327; Random Forest 1.383; Gradient Boosting (Poisson) 1.392. Chosen (one-SE rule): Poisson regression.
+3. TEST (2023-01 to 2026-08, 44 months, opened once): Poisson regression - the 16 neighbourhoods it flags each month (10% of 158) hold 52% of that month's thefts (random ~10%, best possible 61%); MAE 0.88 thefts per neighbourhood-month; rank correlation 0.57.
+4. vs 'Rule: same as last month': capture +0.063 (95% +0.046 to +0.082).
+5. vs 'Rule: same month last year': capture +0.073 (95% +0.055 to +0.092).
+6. vs 'Rule: 12-month average': capture +0.004 (95% -0.003 to +0.011).
+7. Riskiest hours (2014-2022): Wednesday 18:00 (2.0x the average hour); Friday 18:00 (1.8x the average hour); Tuesday 17:00 (1.7x the average hour). The hour-weekday pattern held in 2023+ (correlation 0.89).
+8. Forecast for 2026-09: top hotspots St Lawrence-East Bayfront-The Islands (166), Yonge-Bay Corridor (170), Downtown Yonge East (168), Kensington-Chinatown (78), Wellington Place (164).

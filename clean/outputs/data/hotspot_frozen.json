@@ -1,0 +1,95 @@
+{
+  "frozen_at": "2026-12-07T21:23:00",
+  "chosen": "Poisson regression",
+  "rule": "lowest mean Poisson deviance on validation months 2021-2022; simplest candidate within one paired standard error wins",
+  "candidates": [
+    "Rule: same as last month",
+    "Rule: same month last year",
+    "Rule: 12-month average",
+    "Poisson regression",
+    "Random Forest",
+    "Gradient Boosting (Poisson)"
+  ],
+  "features": [
+    "lag1",
+    "lag2",
+    "lag3",
+    "lag12",
+    "avg3",
+    "avg12",
+    "avg_all",
+    "same_month_avg",
+    "city_lag1",
+    "city_lag12",
+    "cal_month",
+    "km_from_downtown"
+  ],
+  "periods": {
+    "train": "2015-01..2020-12",
+    "validation": "2021-01..2022-12",
+    "test": "2023-01..2026-08"
+  },
+  "validation": [
+    {
+      "candidate": "Rule: same as last month",
+      "MAE": 1.26296,
+      "Poisson deviance": 2.70822,
+      "hotspot capture": 0.43695,
+      "best possible capture": 0.58116,
+      "rank correlation": 0.4776,
+      "dev_minus_best": 1.38162,
+      "paired_se": 0.11604
+    },
+    {
+      "candidate": "Rule: same month last year",
+      "MAE": 1.34512,
+      "Poisson deviance": 2.82079,
+      "hotspot capture": 0.40484,
+      "best possible capture": 0.58116,
+      "rank correlation": 0.47519,
+      "dev_minus_best": 1.49419,
+      "paired_se": 0.15024
+    },
+    {
+      "candidate": "Rule: 12-month average",
+      "MAE": 1.32848,
+      "Poisson deviance": 1.89308,
+      "hotspot capture": 0.48766,
+      "best possible capture": 0.58116,
+      "rank correlation": 0.59695,
+      "dev_minus_best": 0.56648,
+      "paired_se": 0.10801
+    },
+    {
+      "candidate": "Poisson regression",
+      "MAE": 1.02457,
+      "Poisson deviance": 1.3266,
+      "hotspot capture": 0.48894,
+      "best possible capture": 0.58116,
+      "rank correlation": 0.59838,
+      "dev_minus_best": 0.0,
+      "paired_se": 0.0
+    },
+    {
+      "candidate": "Random Forest",
+      "MAE": 1.06704,
+      "Poisson deviance": 1.38304,
+      "hotspot capture": 0.49399,
+      "best possible capture": 0.58116,
+      "rank correlation": 0.60494,
+      "dev_minus_best": 0.05644,
+      "paired_se": 0.01596
+    },
+    {
+      "candidate": "Gradient Boosting (Poisson)",
+      "MAE": 1.07175,
+      "Poisson deviance": 1.39163,
+      "hotspot capture": 0.49109,
+      "best possible capture": 0.58116,
+      "rank correlation": 0.60482,
+      "dev_minus_best": 0.06502,
+      "paired_se": 0.01338
+    }
+  ],
+  "counts_sha256": "6444777206115e017713d70a24e8a3bf9601466581351b8fafca7b3d66902ad8"
+}

@@ -1,0 +1,6 @@
+1. Rows: 41,411 raw -> 39,771 victim theft reports with a known outcome (290 recovered, 0.73%). Leaky rows removed: 136 found/seized + 294 police-initiated.
+2. UNKNOWN status: 652 rows (2014+); 412 are found/seized property and only 160 are victim reports (0.4% of kept rows) -> safe to remove. Labelling them 'not recovered' (as one team version did) would be wrong.
+3. Blank cost: 3.04% recovered vs 0.63% with a cost -> likely filled in after the bike was found. Blank and $0 both become 'unknown' (filled with the median); NO 'cost is missing' flag is created.
+4. BIKE_MAKE: 1,278 spellings -> 1,156 brands (18,486 bikes merged, e.g. GI -> GIANT). BIKE_COLOUR: 261 codes -> 24 colours.
+5. Location kept and cleaned: premises, location type, division, neighbourhood, latitude/longitude (+ km from downtown); 333 kept rows have no usable coordinates.
+6. Missing values are filled INSIDE the model pipeline from the training fold only (categories -> 'MISSING', numbers -> median). Most missing: BIKE_MAKE 18.3%, LOG_BIKE_COST 10.0%, BIKE_COLOUR 8.5%.

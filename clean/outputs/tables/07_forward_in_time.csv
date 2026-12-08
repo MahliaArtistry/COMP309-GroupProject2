@@ -1,0 +1,7 @@
+feature_set,model,roc_auc,low,high,top10_capture
+final,Logistic Regression,0.6451,0.573,0.718,0.2083
+final,Decision Tree,0.4918,0.4584,0.5338,0.0833
+final,Random Forest,0.6052,0.5233,0.6896,0.2292
+with detailed place,Logistic Regression,0.6338,0.5606,0.7064,0.1875
+with detailed place,Decision Tree,0.4918,0.4584,0.5338,0.0833
+with detailed place,Random Forest,0.6264,0.5433,0.712,0.2917

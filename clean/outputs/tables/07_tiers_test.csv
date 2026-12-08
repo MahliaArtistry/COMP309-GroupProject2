@@ -1,0 +1,4 @@
+tier,bikes,recovered,rate_%,low_%,high_%,times_average,share_of_recovered_%
+High,956,12,1.255,0.719,2.181,1.789,21.818
+Medium,1471,17,1.156,0.723,1.843,1.647,30.909
+Low,5411,26,0.481,0.328,0.703,0.685,47.273

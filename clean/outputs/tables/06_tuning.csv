@@ -1,0 +1,7 @@
+feature_set,model,best_cv_roc_auc,settings_tried,best_settings
+final,Logistic Regression,0.6533,5,{'C': 0.01}
+final,Decision Tree,0.5631,24,"{'criterion': 'entropy', 'max_depth': 12, 'min_samples_leaf': 100}"
+final,Random Forest,0.6664,9,"{'max_depth': 8, 'min_samples_leaf': 30}"
+with detailed place,Logistic Regression,0.6501,5,{'C': 0.01}
+with detailed place,Decision Tree,0.5635,24,"{'criterion': 'entropy', 'max_depth': 12, 'min_samples_leaf': 100}"
+with detailed place,Random Forest,0.6648,9,"{'max_depth': 8, 'min_samples_leaf': 60}"

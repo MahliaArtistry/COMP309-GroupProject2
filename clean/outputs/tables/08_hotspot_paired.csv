@@ -1,0 +1,11 @@
+chosen_minus,metric,better_if,difference,low_95,high_95
+Rule: same as last month,capture,higher,0.0627,0.046,0.0819
+Rule: same as last month,deviance,lower,-1.2365,-1.4356,-1.0535
+Rule: same month last year,capture,higher,0.0728,0.0554,0.092
+Rule: same month last year,deviance,lower,-1.2015,-1.3641,-1.0477
+Rule: 12-month average,capture,higher,0.0041,-0.0025,0.0106
+Rule: 12-month average,deviance,lower,-0.4063,-0.5212,-0.2895
+Random Forest,capture,higher,-0.0036,-0.0093,0.0013
+Random Forest,deviance,lower,0.01,-0.0092,0.0307
+Gradient Boosting (Poisson),capture,higher,-0.0004,-0.0067,0.0056
+Gradient Boosting (Poisson),deviance,lower,-0.0064,-0.0227,0.0107

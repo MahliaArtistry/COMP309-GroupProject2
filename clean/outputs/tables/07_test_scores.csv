@@ -1,0 +1,8 @@
+feature_set,model,roc_auc,roc_auc_low,roc_auc_high,avg_precision,top10_capture,cutoff,accuracy,precision,recall,f1,TN,FP,FN,TP
+final,Logistic Regression,0.6324,0.5573,0.7031,0.0132,0.2,0.6725,0.8912,0.0146,0.2182,0.0274,6973,810,43,12
+final,Decision Tree,0.5682,0.4997,0.6389,0.009,0.1636,0.7364,0.8955,0.0115,0.1636,0.0215,7010,773,46,9
+final,Random Forest,0.6145,0.5335,0.6905,0.0509,0.2,0.455,0.8514,0.0132,0.2727,0.0251,6658,1125,40,15
+with detailed place,Logistic Regression,0.6345,0.5594,0.7044,0.0132,0.1818,0.6749,0.8922,0.0135,0.2,0.0254,6982,801,44,11
+with detailed place,Decision Tree,0.5683,0.4999,0.6389,0.009,0.1636,0.7364,0.8955,0.0115,0.1636,0.0215,7010,773,46,9
+with detailed place,Random Forest,0.6282,0.5482,0.7005,0.0195,0.2182,0.4602,0.8551,0.0135,0.2727,0.0257,6687,1096,40,15
+baseline,always 'not recovered',0.5,0.5,0.5,0.007,0.1636,0.5,0.993,0.0,0.0,0.0,7783,0,55,0

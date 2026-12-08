@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toronto Bicycle Theft - predictions</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <h1>Toronto Bicycle Theft</h1>
+  <p class="sub">Two models built on Toronto Police open data (Jan 2014 to {{ hot.last_month }}), with leaky records removed.</p>
+</header>
+
+<main>
+<section class="card">
+  <h2>1. My bike was stolen: will it come back?</h2>
+  <p class="muted">Every field is optional. Give what you know. The model ({{ rec.model_name }}) was trained on
+     {{ "{:,}".format(rec.trained_on_rows) }} training bikes only.</p>
+  <form id="report">
+    <fieldset><legend>The bike</legend>
+      <label>Type<select name="BIKE_TYPE"><option value="">-</option>
+        {% for v in options.BIKE_TYPE %}<option>{{ v }}</option>{% endfor %}</select></label>
+      <label>Make<input name="BIKE_MAKE" list="makes" placeholder="e.g. GIANT"></label>
+      <datalist id="makes">{% for v in options.BIKE_MAKE %}<option>{{ v }}</option>{% endfor %}</datalist>
+      <label>Colour code<select name="BIKE_COLOUR"><option value="">-</option>
+        {% for v in options.BIKE_COLOUR %}<option>{{ v }}</option>{% endfor %}</select></label>
+      <label>Cost ($)<input name="BIKE_COST" type="number" min="0" max="100000"></label>
+      <label>Gears (or top speed in km/h for e-bikes)<input name="BIKE_SPEED" type="number" min="0" max="99"></label>
+    </fieldset>
+    <fieldset><legend>When</legend>
+      <label>Year<input name="OCC_YEAR" type="number" min="2014" max="2035" value="2026"></label>
+      <label>Month<select name="OCC_MONTH"><option value="">-</option>
+        {% for v in options.OCC_MONTH %}<option>{{ v }}</option>{% endfor %}</select></label>
+      <label>Day<select name="OCC_DOW"><option value="">-</option>
+        {% for v in options.OCC_DOW %}<option>{{ v }}</option>{% endfor %}</select></label>
+      <label>Hour (0-23)<input name="OCC_HOUR" type="number" min="0" max="23"></label>
+      <label>Days until reported<input name="REPORT_DELAY_DAYS" type="number" min="0" max="36500" value="0"></label>
+    </fieldset>
+    <fieldset><legend>Where</legend>
+      <label>Premises<select name="PREMISES_TYPE"><option value="">-</option>
+        {% for v in options.PREMISES_TYPE %}<option>{{ v }}</option>{% endfor %}</select></label>
+      <label>Neighbourhood<select name="NEIGHBOURHOOD_158"><option value="">-</option>
+        {% for v in options.NEIGHBOURHOOD_158 %}<option>{{ v }}</option>{% endfor %}</select></label>
+    </fieldset>
+    <button type="submit">Predict</button>
+  </form>
+  <div id="result" class="result" hidden></div>
+</section>
+
+<section class="card">
+  <h2>2. Where will bikes be stolen next? (forecast for {{ month }})</h2>
+  <p class="muted">{{ hot.chosen }}. On the sealed test months, the 10% of neighbourhoods it flagged held
+     {{ "%.0f"|format(hot.test_scores["hotspot capture"] * 100) }}% of that month's thefts (random: 10%).
+     It forecasts the <em>number</em> of reported thefts, not the risk per bike.</p>
+  <table>
+    <thead><tr><th>Rank</th><th>Neighbourhood</th><th class="num">Forecast thefts</th>
+      <th class="num">Avg / month, last 12</th><th>Level</th></tr></thead>
+    <tbody>
+    {% for r in hotspots %}
+      <tr><td>{{ r["rank"] }}</td><td>{{ r.NEIGHBOURHOOD }}</td><td class="num">{{ "%.1f"|format(r.forecast) }}</td>
+        <td class="num">{{ "%.1f"|format(r.avg_last_12_months) }}</td><td>{{ r.risk_level }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <h3>Riskiest hours of the week</h3>
+  <table>
+    <thead><tr><th>Day</th><th>Hour</th><th class="num">x the average hour</th></tr></thead>
+    <tbody>
+    {% for r in when %}
+      <tr><td>{{ r.OCC_DOW }}</td><td>{{ "%02d:00"|format(r.OCC_HOUR|int) }}</td>
+        <td class="num">{{ "%.1f"|format(r.times_average) }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="card">
+  <h2>3. Maps</h2>
+  <ul class="links">
+    <li><a href="/maps/hotspots" target="_blank" rel="noopener">Hotspot forecast map</a></li>
+    <li><a href="/maps/thefts" target="_blank" rel="noopener">Where thefts and recoveries happened</a></li>
+    <li><a href="/maps/recovery" target="_blank" rel="noopener">Predicted recovery chance by neighbourhood (test bikes)</a></li>
+  </ul>
+  <p class="muted">API: <code>GET /api/health</code>, <code>GET /api/model</code>, <code>GET /api/options</code>,
+     <code>POST /api/predict</code>, <code>GET /api/hotspots</code>, <code>GET /api/when</code></p>
+</section>
+</main>
+
+<script>
+const form = document.getElementById("report");
+const out = document.getElementById("result");
+
+function row(label, value) {
+  const p = document.createElement("p");
+  const b = document.createElement("strong");
+  b.textContent = label + ": ";
+  p.append(b, document.createTextNode(value));
+  return p;
+}
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const report = {};
+  for (const [k, v] of new FormData(form)) if (v !== "") report[k] = v;
+  out.hidden = false;
+  out.replaceChildren(row("Status", "asking the model..."));
+  try {
+    const res = await fetch("/api/predict", {method: "POST", headers: {"Content-Type": "application/json"},
+                                             body: JSON.stringify(report)});
+    const d = await res.json();
+    if (!res.ok) {
+      out.className = "result error";
+      out.replaceChildren(row("Error", (d.details || [d.error]).join("; ")));
+      return;
+    }
+    out.className = "result tier-" + d.priority_tier.toLowerCase();
+    out.replaceChildren(
+      row("Priority tier", d.priority_tier),
+      row("Chance of recovery", d["chance_of_recovery_%"] + "% (the average stolen bike: " + d["average_stolen_bike_%"] + "%)"),
+      row("Compared with the average bike", d.times_the_average_bike + " x"),
+      row("Track record of this tier", d.tier_track_record),
+      row("Fields used", d.fields_used.join(", ") || "none"));
+    const tip = document.createElement("p");
+    tip.className = "muted";
+    tip.textContent = "Recovery is rare for every bike. Report the theft the same day: same-day reports were recovered about twice as often.";
+    out.append(tip);
+  } catch (err) {
+    out.className = "result error";
+    out.replaceChildren(row("Error", "could not reach the API"));
+  }
+});
+</script>
+</body>
+</html>
