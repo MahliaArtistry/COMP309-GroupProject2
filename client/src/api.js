@@ -1,5 +1,13 @@
-// Every number in the app comes from the Flask API, which serves what the Python scripts calculated.
+// Every number in the app comes from the Flask API in pipeline/api/app.py, which serves what the
+// pipeline/ pipeline calculated (steps 1-9). Nothing is calculated here.
 import { useEffect, useState } from "react";
+
+// Chart data for one tab: overview, when, where, bikes, recovery, models, map, team, hotspots
+export const dash = (part) => `/api/dashboard/${part}`;
+
+// The API answers errors as {error, details: [...]}
+const message = (body, fallback) =>
+  [body.error || fallback, ...(body.details ?? [])].join(" - ");
 
 // Download one endpoint once and keep the result, so switching tabs does not download it again.
 const cache = {};
@@ -13,7 +21,7 @@ export function useApi(path) {
     fetch(path)
       .then(async (r) => {
         const body = await r.json();
-        if (!r.ok) throw new Error(body.error || `Request failed (${r.status})`);
+        if (!r.ok) throw new Error(message(body, `Request failed (${r.status})`));
         return body;
       })
       .then((data) => {
@@ -36,6 +44,6 @@ export async function predict(features) {
     body: JSON.stringify(features),
   });
   const body = await r.json();
-  if (!r.ok) throw new Error(body.error || "Prediction failed");
+  if (!r.ok) throw new Error(message(body, "Prediction failed"));
   return body;
 }

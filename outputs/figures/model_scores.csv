@@ -1,7 +1,0 @@
-Model,Owner,Cut-off,Accuracy,Precision,Recall,F1,ROC AUC,PR AUC,Top-10% found,Validation ROC AUC,CV ROC AUC,CV std
-Logistic Regression,Sahil,0.712,0.899,0.021,0.213,0.038,0.669,0.017,0.227,0.672,0.678,0.031
-Decision Tree,Sahil,0.51,0.898,0.023,0.24,0.042,0.668,0.02,0.24,0.625,0.599,0.044
-Random Forest (Reinaldo),Reinaldo,0.212,0.893,0.026,0.293,0.048,0.714,0.028,0.293,0.642,0.696,0.035
-Random Forest (Anthony),Anthony,0.293,0.896,0.029,0.32,0.054,0.714,0.026,0.32,0.642,0.702,0.027
-Gradient Boosting,Anthony,0.432,0.894,0.023,0.253,0.042,0.676,0.023,0.253,0.63,0.675,0.025
-KNN,Anthony,0.822,0.891,0.014,0.16,0.026,0.586,0.015,0.16,0.605,0.625,0.05
